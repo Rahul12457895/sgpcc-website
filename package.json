@@ -1,0 +1,46 @@
+{
+  "name": "spfcc-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "next dev -p 3001",
+    "build": "next build",
+    "prod": "next start",
+    "lint": "eslint",
+    "dev": "next dev -p 3001",
+    "qa:static": "node scripts/verify-static.mjs && node scripts/verify-icons.mjs",
+    "qa:icons": "node scripts/verify-icons.mjs",
+    "qa:browser": "playwright test",
+    "qa:lighthouse": "node scripts/audit-lighthouse.mjs"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.0",
+    "clsx": "^2.1.1",
+    "embla-carousel-react": "^8.6.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.26.0",
+    "motion": "^12.23.0",
+    "next": "16.2.11",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-hook-form": "^7.60.0",
+    "react-icons": "^5.5.0",
+    "sonner": "^2.0.0",
+    "tailwind-merge": "^3.3.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/eslintrc": "^3",
+    "@playwright/test": "^1.66.0",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.2.11",
+    "lighthouse": "^13.8.0",
+    "tailwindcss": "^4",
+    "typescript": "^5.9.0"
+  }
+}
