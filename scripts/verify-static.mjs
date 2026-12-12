@@ -8,7 +8,7 @@ let fails=0
 function check(value,label){console.log(`${value?'PASS':'FAIL'} ${label}`);if(!value)fails++}
 const srcServices=read('src/lib/services.ts'),srcImages=read('src/lib/images.ts'),home=read('src/app/page.js'),floor=read('src/app/epoxy-pu-uncrete-flooring/page.js'),layout=read('src/app/layout.js'),head=read('src/components/Header.jsx'),foot=read('src/components/Footer.jsx'),site=read('src/content/site.config.js')
 check(srcServices.includes("'/epoxy-pu-uncrete-flooring'"),'canonical flooring path')
-const priorityServices=srcServices.split('export const services: Service[] = [')[1].split(']')[0]
+const priorityServices=srcServices.split('export const services: Service[] = [')[1].split('\n]')[0]
 check((priorityServices.match(/slug:'/g)||[]).length===9,'nine prioritised services')
 check(head.includes('services.map(')&&foot.includes('services.map('),'header/footer shared service list')
 check(home.includes('<FlooringShowcase')&&home.includes('<Services'),'flooring homepage entry points')
