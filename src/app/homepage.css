@@ -1,0 +1,68 @@
+/* Scope shared navigation and footer adjustments to the homepage. */
+#office-map-panel .maplibregl-ctrl-group button,
+#office-map-panel .maplibregl-popup-close-button {
+  width: 44px;
+  height: 44px;
+}
+#office-map-panel .maplibregl-popup-close-button {
+  font-size: 22px;
+}
+#office-map-panel a,
+#office-map-credits a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+}
+
+@media (max-width: 639px) {
+  main nav[aria-label="Quick product categories"],
+  #partners [role="tablist"] {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    overflow: visible;
+  }
+  main nav[aria-label="Quick product categories"] a,
+  #partners [role="tab"] {
+    justify-content: center;
+    padding: 0.5rem;
+    text-align: center;
+    font-size: 0.8125rem;
+    line-height: 1.3;
+  }
+  #partners [role="tab"]:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  #locations :is(article a, #service-areas a),
+  #partners a[href="#quote"],
+  body:has(#locations) footer :is(nav a, li a, a[href="#main-content"]) {
+    display: inline-flex;
+    align-items: center;
+    min-width: 44px;
+    min-height: 44px;
+  }
+  #locations summary {
+    line-height: 44px;
+  }
+  body:has(#locations) footer address a {
+    min-height: 44px;
+    align-items: center;
+  }
+  body:has(#locations) footer :is(nav ul, address) > * {
+    margin-block: 0;
+  }
+  body:has(#locations) .action-item,
+  body:has(#locations) header a[href="/"] span span {
+    font-size: 12px;
+  }
+  body:has(#locations) .skip-link:focus {
+    min-height: 44px;
+  }
+  html:has(#locations) {
+    scroll-padding-bottom: 84px;
+  }
+}
+#office-map-panel .maplibregl-popup {
+  z-index: 3;
+}

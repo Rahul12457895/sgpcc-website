@@ -28,7 +28,7 @@ function PhoneLink({phone}) {
 
 function HeadOfficeLinks() {
   const [sales, ...otherPhones] = contacts.phones
-  return <div className="mt-3 text-xs font-semibold text-ink">
+  return <div className="mt-3 text-sm font-semibold text-ink">
     <div className="flex flex-wrap items-center gap-x-3">
       <PhoneLink phone={sales}/>
       <a className="text-[#075E54] hover:underline" target="_blank" rel="noopener noreferrer"
@@ -79,10 +79,15 @@ function MapPanel() {
     <h3 className="flex items-center justify-center gap-2 text-center text-xl font-extrabold text-ink sm:text-2xl">
       <MapPin size={22} className="text-brand-maroon" aria-hidden="true"/>Find Us — All Locations
     </h3>
-    <div ref={panel} id="office-map-panel" className="relative isolate mt-5 h-[300px] overflow-hidden rounded-2xl border border-brand-border bg-[#EFF3F8] sm:h-[420px]">
+    <div ref={panel} id="office-map-panel" className="relative isolate mx-auto mt-5 h-[260px] w-full max-w-[560px] rounded-2xl bg-[#EFF3F8] sm:h-[360px]">
       {visible && <OfficesMap markers={offices}/>}
     </div>
-    <p className="mt-2 text-center text-xs text-slate-copy">Markers show approximate city locations. Use Get directions for the full office address.</p>
+    <div id="office-map-credits" className="flex flex-wrap items-center justify-center gap-x-2 text-xs text-slate-copy">
+      <a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a>
+      <a href="https://openmaptiles.org/" target="_blank" rel="noopener noreferrer">© OpenMapTiles</a>
+      <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a>
+    </div>
+    <p className="text-center text-xs text-slate-copy">Markers show approximate city locations. Use Get directions for the full office address.</p>
   </div>
 }
 
@@ -91,7 +96,7 @@ export default function Contact() {
     <div className="container-responsive py-12 sm:py-16">
       <h2 className="text-center text-[clamp(1.75rem,3vw,2.5rem)] font-extrabold leading-tight text-ink" id="contact-title">Our Offices</h2>
       <p className="body-copy mx-auto mt-3 max-w-2xl text-center">Head office in Bhiwadi with branches in Gurugram, Pune and Delhi – supplying factories, warehouses and commercial projects across India.</p>
-      <div id="contact" className="mt-8 grid auto-rows-fr gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <div id="contact" className="mt-8 grid gap-5 sm:auto-rows-fr sm:grid-cols-2 lg:grid-cols-4">
         {offices.map(office => <OfficeCard key={office.city} office={office}/>)}
       </div>
       <MapPanel/>

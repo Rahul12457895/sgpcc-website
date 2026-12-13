@@ -1,3 +1,4 @@
+import './homepage.css'
 import Hero from '@/components/Hero'
 import StatsRow from '@/components/StatsRow'
 import Dealerships from '@/components/Dealerships'
