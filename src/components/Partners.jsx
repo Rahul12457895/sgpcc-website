@@ -14,7 +14,7 @@ function Logos({ duplicate = false }) {
     >
       <Image
         src={brand.logo}
-        alt={duplicate ? "" : brand.name}
+        alt={`${brand.name} logo`}
         width={144}
         height={72}
         sizes="140px"

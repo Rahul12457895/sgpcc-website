@@ -14,7 +14,7 @@ export type ImageRecord = {
 export const images: Record<string, ImageRecord> = {
   construction: {
     src: "/images/generated/hero-composite.png",
-    alt: "Illustration of illustrative construction materials and industrial flooring composition",
+    alt: "Construction materials stacked in a warehouse",
     width: 1600,
     height: 1100,
     illustration: "hero",

@@ -4,29 +4,71 @@ export type ServiceIcon = 'Truck' | 'Layers3' | 'FlaskConical' | 'Blocks' | 'Pan
 export type Service = {
   plywoodOptions?: { name: string; weightKg: number }[];
   title: string; slug: string; shortDescription: string; icon: ServiceIcon;
-  image: string; href: string; featured: boolean; hue: string;
+  seoTitle: string; seoDescription: string; imageAlt: string;
+  image: string; href: string; brands: string; hue: string;
 }
 export const services: Service[] = [
-  {title:'Cement, RMC & Dry Mix',slug:'cement-rmc',shortDescription:'OPC, PPC, ready-mix concrete, ready-mix plaster and block jointing mortar.',icon:'Truck',image:'cement',href:'/services/cement-rmc',featured:false,hue:'#FCA512'},
-  {title:'TMT Steel & Metal Products',slug:'steel-fibres',shortDescription:'TMT bars, structural steel, coils, sheets and binding wire for project requirements.',icon:'Layers3',image:'steel',href:'/services/steel-fibres',featured:false,hue:'#444791'},
-  {title:'Construction Chemicals',slug:'construction-chemicals',shortDescription:'Waterproofing systems, admixtures, grouts, repair and sealing materials.',icon:'FlaskConical',image:'chemicals',href:'/services/construction-chemicals',featured:false,hue:'#C82668'},
-  {title:'Waterproofing & Roofing',slug:'waterproofing-roofing',shortDescription:'Membranes, coatings, primers, PU injection and waterproofing chemicals.',icon:'PanelsTopLeft',image:'chemicals',href:'/services/waterproofing-roofing',featured:false,hue:'#32B088'},
-  {title:'Industrial Flooring',slug:'flooring',shortDescription:'Epoxy, PU, Ucrete, ESD systems, floor hardeners and densifiers.',icon:'Grid2X2',image:'flooring',href:FLOORING_PATH,featured:true,hue:'#11AA34'},
-  {title:'Shuttering Plywood & Pinewood',slug:'shuttering-plywood',shortDescription:'Film-faced plywood, pinewood and formwork accessories for project sites.',icon:'PanelsTopLeft',image:'plywood',href:'/services/shuttering-plywood',featured:false,hue:'#A1282F',
+  {
+    title:'Cement, RMC & Wall Finishes', slug:'cement-rmc-wall-finishes',
+    shortDescription:'OPC, PPC, ready-mix concrete, dry mix, white cement, wall putty and primers.',
+    seoTitle:'Cement, RMC & Wall Finishes Supplier in Bhiwadi | SGPCC',
+    seoDescription:'Order UltraTech cement and RMC, Birla White cement, wall putty and primers for bulk projects in Bhiwadi, Gurugram, Delhi NCR & Pune. Get a quote from SGPCC.',
+    imageAlt:'UltraTech ready-mix concrete truck – SGPCC supply',
+    brands:'UltraTech · Birla White', image:'/images/categories/cement.jpg',
+    href:'/services/cement-rmc-wall-finishes', icon:'Truck', hue:'#FCA512',
+  },
+  {
+    title:'TMT Steel & RCC Accessories', slug:'tmt-steel-rcc-accessories',
+    shortDescription:'TMT bars from all primary and secondary brands, binding wire, steel fibre, cover blocks and RCC accessories.',
+    seoTitle:'TMT Steel & RCC Accessories Dealer in Bhiwadi | SGPCC',
+    seoDescription:'Get Tata Tiscon, JSW and Jindal Panther TMT bars, Bekaert steel fibres and RCC accessories for projects in Bhiwadi, Gurugram, Delhi NCR & Pune.',
+    imageAlt:'TMT steel bars – SGPCC supply',
+    brands:'Tata Tiscon · JSW · Jindal Panther · Bekaert', image:'/images/categories/tmt-steel.jpg',
+    href:'/services/tmt-steel-rcc-accessories', icon:'Layers3', hue:'#444791',
+  },
+  {
+    title:'Shuttering Plywood, Pinewood & Site Materials', slug:'shuttering-plywood-pinewood',
+    shortDescription:'Film-faced shuttering plywood in both sizes and New Zealand imported pinewood in all sizes.',
+    seoTitle:'Shuttering Plywood & Pinewood Supplier | SGPCC',
+    seoDescription:'Source film-faced shuttering plywood from SGPCC Group Plywood and imported New Zealand pinewood for projects in Bhiwadi, Gurugram, Delhi NCR & Pune.',
+    imageAlt:'Film-faced shuttering plywood – SGPCC supply',
+    brands:'SGPCC Group Plywood', image:'/images/categories/plywood.jpg',
+    href:'/services/shuttering-plywood-pinewood', icon:'PanelsTopLeft', hue:'#A1282F',
     plywoodOptions: [
       {name:'Beyond Pro', weightKg:30},
       {name:'Beyond Pro Max', weightKg:34},
     ],
   },
-  {title:'Tile Adhesives, Grouts & Stone',slug:'tile-adhesives-grouts-stone',shortDescription:'Tile adhesives, epoxy grouts, tile spacers and stone for project finishes.',icon:'Grid2X2',image:'chemicals',href:'/services/tile-adhesives-grouts-stone',featured:false,hue:'#444791'},
-  {title:'Wall Putty, Primers & Finishes',slug:'wall-putty-primers-finishes',shortDescription:'Birla White putty, primers, plaster and textures for wall preparation and finishing.',icon:'FlaskConical',image:'chemicals',href:'/services/wall-putty-primers-finishes',featured:false,hue:'#FCA512'},
-  {title:'RCC Accessories & Joint Systems',slug:'rcc-accessories-joint-systems',shortDescription:'Cover blocks, dowels, fibres, backer rods and waterstops for concrete works.',icon:'Blocks',image:'steel',href:'/services/rcc-accessories-joint-systems',featured:false,hue:'#C82668'},
+  {
+    title:'Pipes & Plumbing', slug:'pipes-plumbing',
+    shortDescription:'CPVC, UPVC and SWR pipes and fittings for project plumbing.',
+    seoTitle:'Pipes & Plumbing Supplier in Bhiwadi | SGPCC',
+    seoDescription:'Order Finolex and Supreme CPVC, UPVC and SWR pipes and fittings for project plumbing in Bhiwadi, Gurugram, Delhi NCR & Pune. Get a bulk quote from SGPCC.',
+    imageAlt:'Finolex pipes and fittings – SGPCC supply',
+    brands:'Finolex · Supreme', image:'/images/categories/finolex-pipes.png',
+    href:'/services/pipes-plumbing', icon:'Blocks', hue:'#32B088',
+  },
+  {
+    title:'Construction Chemicals & Waterproofing', slug:'construction-chemicals-waterproofing',
+    shortDescription:'Admixtures, repair mortars, grouts, sealants, waterproofing, roofing and damp-proofing systems.',
+    seoTitle:'Construction Chemicals & Waterproofing | SGPCC',
+    seoDescription:'Buy Sika, Fosroc, Pidilite, MC-Bauchemie, Kryton and STP construction chemicals and waterproofing products in Bhiwadi, Gurugram, Delhi NCR & Pune.',
+    imageAlt:'Construction chemicals and waterproofing products – SGPCC supply',
+    brands:'Sika · Fosroc · Pidilite · MC-Bauchemie · Kryton · STP', image:'/images/categories/chemicals.png',
+    href:'/services/construction-chemicals-waterproofing', icon:'FlaskConical', hue:'#C82668',
+  },
+  {
+    title:'Industrial Flooring & Floor Treatment', slug:'industrial-flooring-floor-treatment',
+    shortDescription:'Epoxy and PU flooring, floor hardeners, tile adhesives and grouts.',
+    seoTitle:'Industrial Flooring & Floor Treatment | SGPCC',
+    seoDescription:'Source Flowcrete, Mapei, Cipy and MYK Laticrete flooring products, hardeners, adhesives and grouts for sites in Bhiwadi, Gurugram, Delhi NCR & Pune.',
+    imageAlt:'Power trowel finishing an industrial concrete floor',
+    brands:'Flowcrete · Mapei · Cipy · MYK Laticrete', image:'/images/categories/floor-treatment.png',
+    href:'/services/industrial-flooring-floor-treatment', icon:'Grid2X2', hue:'#11AA34',
+  },
 ]
-// Retain the previously published route without changing the priority list.
-export const legacyServices: Service[] = [
-  {title:'Insulation',slug:'insulation',shortDescription:'Thermal and acoustic insulation materials for buildings and facilities.',icon:'Thermometer',image:'insulation',href:'/services/insulation',featured:false,hue:'#32B088'},
-]
-export const allServices = [...services, ...legacyServices]
+export const buildingMaterials = services
+export const allServices = services
 export const flooringTypes = [
   {title:'Epoxy flooring',id:'epoxy',image:'warehouse',use:'Warehouse floors and cleanable industrial workspaces.'},
   {title:'PU flooring',id:'pu',image:'foodPlant',use:'Production areas requiring system-specific flexibility and resistance.'},

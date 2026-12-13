@@ -6,13 +6,14 @@ const config = {
   company: {
     name: 'Shree Ganesh Plywood & Construction Chemicals',
     shortName: 'SGPCC',
-    tagline: 'One stop solution for cement, steel, chemicals, shuttering plywood, pinewood, epoxy & industrial flooring.',
-    about: 'We support bulk construction material procurement and industrial flooring requirements for projects across India.',
+    brand: 'SGPCC Building Materials',
+    tagline: 'Building Materials for Industrial & Commercial Projects',
+    about: 'We supply and trade building materials for industrial, commercial and construction projects across India.',
     logo: '/logo.png',
   },
   contacts: {
     address: 'Ground Floor & First Floor, Khasra No. 770/684, Alwar Bypass Road, Samriddhi Raymond Showroom, Saidpur, Bhiwadi, Khairthal Tijara, Rajasthan - 301019',
-    streetAddress: 'Khasra No. 770/684, Alwar Bypass Road, Samriddhi Raymond Showroom, Saidpur',
+    streetAddress: 'Ground Floor & First Floor, Khasra No. 770/684, Alwar Bypass Road, Samriddhi Raymond Showroom, Saidpur',
     postalCode: '301019',
     gstin: '08ADAFS2300N1Z6',
     // TODO: Replace approximate map markers with verified office pin coordinates.
@@ -31,6 +32,7 @@ const config = {
       { city: 'Delhi', label: 'Branch Office', lines: ['A-1161, 2nd Floor', 'Mayur Vihar Phase-III', 'Delhi - 110096'], lat: 28.6096, lng: 77.2953 },
     ],
   },
+  partnerBrandMinimum: 25,
   partners: [
     { name: 'UltraTech Cement', logo: '/partners/ultratech.png', url: 'https://www.ultratechcement.com/' },
     { name: 'Pidilite', logo: '/partners/pidilite.png', url: 'https://www.pidilite.com/' },
@@ -46,6 +48,17 @@ const config = {
     { name: 'Bekaert', logo: '/partners/bekaert.png', url: 'https://www.bekaert.com/en/' },
     { name: 'Cipy', logo: '/partners/cipy.png', url: 'https://www.drcipy.com/' },
     { name: 'MYK Laticrete', logo: '/partners/myk-laticrete.png', url: 'https://myklaticrete.com/' },
+    { name: 'Tata Tiscon', logo: '/partners/tata-tiscon.png', url: 'https://www.tatatiscon.co.in/' },
+    { name: 'JSW', logo: '/partners/jsw.png', url: 'https://www.jsw.in/' },
+    { name: 'Jindal Panther', logo: '/partners/jindal-panther.png', url: 'https://www.jindalpanther.com/' },
+    { name: 'GSPL', logo: '/partners/gspl.png' },
+    { name: 'Rathi', logo: '/partners/rathi.png' },
+    { name: 'Rapid', logo: '/partners/rapid.png' },
+    { name: 'Kamdhenu', logo: '/partners/kamdhenu.png', url: 'https://www.kamdhenulimited.com/' },
+    { name: 'Prime Gold', logo: '/partners/prime-gold.png' },
+    { name: 'Kalika Steel', logo: '/partners/kalika.png' },
+    { name: 'SGPCC Group Plywood', logo: '/partners/sgpcc-plywood.png' },
+    { name: 'Finolex', logo: '/partners/finolex.png', url: 'https://www.finolexpipes.com/' },
   ],
   cta: {
     heading: 'Tell us what your project needs.',
@@ -53,14 +66,18 @@ const config = {
   },
   nav: [
     { label: 'Home', href: '/' },
-    { label: 'Services', href: '/#services' },
+    { label: 'Services', href: '/#products' },
     { label: 'Partners', href: '/#partners' },
     { label: 'Contact', href: '/#contact' },
   ],
   seo: {
-    title: 'SGPCC | Building Material Supplier & Industrial Flooring',
-    description: 'Bulk cement, steel, plywood and construction chemicals across India. Industrial epoxy, PU and cementitious flooring in Bhiwadi and Delhi NCR.',
+    title: 'SGPCC Building Materials | Construction Material Supplier in Bhiwadi',
+    description: 'Authorised dealer of 25+ brands since 1999 – UltraTech cement, Tata Tiscon & JSW TMT, Sika, Fosroc, Finolex and more. Bulk building materials for industrial & commercial projects across India.',
   },
+}
+
+export function branchName({city, label}) {
+  return `${config.company.shortName} ${city.split(',')[0]} ${label}`
 }
 
 export function whatsappHref(message = '') {

@@ -1,7 +1,124 @@
 import Link from 'next/link'
 import Image from 'next/image'
-import {Phone,Mail,MapPin,ArrowUpRight} from 'lucide-react'
+import {ArrowUpRight, Mail, MapPin, Phone} from 'lucide-react'
 import {FaWhatsapp} from 'react-icons/fa'
-import config,{whatsappHref} from '@/content/site.config'
-import {services} from '@/lib/services'
-export default function Footer(){return <footer className="bg-[#22254E] pb-20 text-[#EEF0FA] lg:pb-0"><div className="rainbow-divider" aria-hidden="true"/><div className="container-responsive grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1.2fr]"><div><Link href="/" className="inline-flex items-center gap-3 text-2xl font-extrabold text-white"><Image src="/logo.png" alt="" width={53} height={53} className="h-12 w-12 rounded-xl bg-white object-contain"/>SGPCC</Link><p className="mt-4 max-w-xs text-sm leading-7 text-[#E5E7F1]">{config.company.about}</p><p className="mt-5 inline-flex rounded-lg border border-white/30 px-3 py-2 text-xs font-bold text-[#FDE68A]">Authorized UltraTech dealer</p></div><nav aria-label="Footer services"><h2 className="text-base font-bold text-white">Services</h2><ul className="mt-4 space-y-2">{services.map(s=><li key={s.slug}><Link href={s.href} className="inline-flex min-h-9 items-center text-sm text-[#E4E5F2] hover:text-white hover:underline">{s.title}</Link></li>)}</ul></nav><nav aria-label="Footer company links"><h2 className="text-base font-bold text-white">Company</h2><ul className="mt-4 space-y-2">{[['Home','/'],['All products','/#services'],['Dealers & Distributors','/#partners'],['Locations','/#locations'],['Service Areas','/#service-areas'],['Request a quote','/#quote']].map(([label,url])=><li key={url}><Link href={url} className="inline-flex min-h-9 items-center text-sm text-[#E4E5F2] hover:text-white hover:underline">{label}</Link></li>)}</ul></nav><div><h2 className="text-base font-bold text-white">Contact</h2><div className="mt-4 space-y-2 text-sm">{config.contacts.phones.map(p=><a key={p.number} className="flex min-h-11 items-center gap-2 tabular-nums hover:underline" href={`tel:${p.number.replace(/\s/g,'')}`}><Phone size={16} className="shrink-0 text-[#FDE68A]"/>{p.number}<span className="sr-only">{p.label}</span></a>)}<a className="flex min-h-11 items-center gap-2 break-all hover:underline" href={`mailto:${config.contacts.email}`}><Mail size={16} className="shrink-0 text-[#FDE68A]"/>{config.contacts.email}</a><a href={whatsappHref('Hi SGPCC, I need a quote for Building Materials.')} className="mt-1 flex min-h-11 items-center gap-2 text-[#76F1A6] hover:underline" target="_blank" rel="noopener noreferrer"><FaWhatsapp size={20}/>WhatsApp enquiry</a><p className="flex items-start gap-2 leading-6"><MapPin size={16} className="mt-1 shrink-0 text-[#FDE68A]"/>{config.contacts.address}</p><p className="text-xs text-[#E4E5F2]">GSTIN: {config.contacts.gstin}</p></div></div></div><div className="border-t border-white/20"><div className="container-responsive flex flex-wrap items-center justify-between gap-2 py-5 text-xs text-[#E4E5F2]"><span>© {new Date().getFullYear()} {config.company.name}. All rights reserved.</span><Link href="/#quote" className="inline-flex items-center gap-1 text-[#FDE68A]">Discuss a project <ArrowUpRight size={15}/></Link></div></div></footer>}
+import config, {whatsappHref} from '@/content/site.config'
+import {serviceAreas} from '@/content/service-areas'
+import {buildingMaterials as services} from '@/lib/services'
+
+const {company, contacts} = config
+const flooringUrl = process.env.NEXT_PUBLIC_FLOORING_URL?.trim()
+const companyLinks = [
+  ['Home', '/'],
+  ['Brands', '/#partners'],
+  ['Clients', '/#clients'],
+  ['Locations', '/#locations'],
+  ['Industrial areas', '/#service-areas'],
+]
+const headOffice = serviceAreas.find(area => area.office === 'head')
+const offices = [
+  {city: headOffice.name, state: headOffice.region, slug: headOffice.slug, head: true},
+  ...contacts.offices.map(office => {
+    const [city, state = city] = office.city.split(', ')
+    return {city, state, slug: serviceAreas.find(area => area.office === office.city)?.slug}
+  }),
+]
+const phoneLabels = {
+  'Sales Enquiries': 'Sales',
+  'Customer Support': 'Customer support',
+  'Project Enquiries': 'Projects',
+}
+const heading = 'mb-4 text-base font-extrabold text-white'
+const link = 'transition-colors hover:text-[#F9DB69] focus-visible:text-[#F9DB69]'
+
+function FooterContact() {
+  return <div>
+    <h3 className={heading}>Contact</h3>
+    <address className="space-y-3 not-italic">
+      {contacts.phones.map(({number, label}) =>
+        <a key={number} href={`tel:${number.replace(/\s/g, '')}`} className={`flex items-start gap-2.5 ${link}`}>
+          <Phone size={15} className="mt-0.5 shrink-0 text-[#F9DB69]" aria-hidden="true"/>
+          <span className="flex flex-1 flex-wrap justify-between gap-x-2 lg:max-xl:text-xs">
+            <span>{phoneLabels[label] ?? label}</span>
+            <span className="whitespace-nowrap font-semibold tabular-nums">{number}</span>
+          </span>
+        </a>
+      )}
+      <a href={`mailto:${contacts.email}`} className={`flex items-center gap-2.5 ${link}`}>
+        <Mail size={15} className="shrink-0 text-[#F9DB69]" aria-hidden="true"/>{contacts.email}
+      </a>
+      <a href={whatsappHref('Hi SGPCC, I need a quote for Building Materials.')} target="_blank" rel="noopener noreferrer"
+        className={`flex items-center gap-2.5 ${link}`}>
+        <FaWhatsapp size={16} className="shrink-0 text-[#F9DB69]" aria-hidden="true"/>WhatsApp
+      </a>
+      <p className="flex items-start gap-2.5 pt-1 text-xs leading-5 text-slate-300">
+        <MapPin size={15} className="mt-0.5 shrink-0 text-[#F9DB69]" aria-hidden="true"/>{contacts.address}
+      </p>
+    </address>
+  </div>
+}
+
+export default function Footer() {
+  return <footer className="border-t-2 border-[#F4C20D] bg-[#171A39] pt-14 pb-8 text-sm leading-5 text-slate-200">
+    <h2 className="sr-only">Footer</h2>
+    <div className="container-responsive">
+      <div className="grid grid-cols-1 gap-x-6 gap-y-9 sm:grid-cols-2 lg:grid-cols-[1.15fr_1.15fr_.8fr_.85fr_1.35fr] xl:gap-x-10">
+        <div>
+          <Link href="/" className={`inline-flex items-center gap-3 text-xl font-extrabold leading-tight text-white ${link}`}>
+            <Image src={company.logo} alt={`${company.brand} logo`} sizes="48px" width={48} height={48}
+              className="size-12 shrink-0 rounded-xl bg-white object-contain"/>
+            <span className="leading-tight">{company.shortName}{' '}
+              <span className="mt-0.5 block text-sm font-semibold">{company.brand.replace(company.shortName, '').trim()}</span>
+            </span>
+          </Link>
+          <p className="mt-4 max-w-sm leading-6 text-slate-300">Authorised dealer of {config.partnerBrandMinimum}+ building material brands since 1999, supplying industrial and commercial projects across India.</p>
+          <p className="mt-5 inline-flex rounded-lg border border-[#F9DB69]/25 bg-[#F9DB69]/5 px-3 py-1.5 text-xs font-semibold text-[#F9DB69]">Authorised UltraTech dealer</p>
+        </div>
+
+        <nav aria-label="Footer products">
+          <h3 className={heading}>Products</h3>
+          <ul className="space-y-3">
+            {services.map(service => <li key={service.slug}>
+              <Link href={service.href} className={link}>{service.title}</Link>
+            </li>)}
+          </ul>
+        </nav>
+
+        <nav aria-label="Footer company links">
+          <h3 className={heading}>Company</h3>
+          <ul className="space-y-3">
+            {companyLinks.map(([label, href]) => <li key={href}><Link href={href} className={link}>{label}</Link></li>)}
+            <li>
+              {flooringUrl
+                ? <a className={`inline-flex items-center gap-1 ${link}`} href={flooringUrl} target="_blank" rel="noopener noreferrer">
+                    SGPCC Flooring <ArrowUpRight size={14} aria-hidden="true"/>
+                  </a>
+                : <span aria-disabled="true" className="text-slate-400" title="Flooring website coming soon">SGPCC Flooring</span>}
+            </li>
+            <li><Link href="/#quote" className={link}>Request a quote</Link></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h3 className={heading}>Offices</h3>
+          <ul className="space-y-4">
+            {offices.map(({city, state, slug, head}) => <li key={city}>
+              {slug ? <Link href={`/locations/${slug}`} className={`font-semibold ${link}`}>{city}</Link> : city}
+              {head && <span className="text-xs"> (Head Office)</span>}
+              <span className="mt-0.5 block text-xs text-slate-400">{state}</span>
+            </li>)}
+          </ul>
+        </div>
+
+        <FooterContact/>
+      </div>
+      <div className="mt-10 flex flex-col gap-3 border-t border-white/15 pt-6 pb-[calc(4rem+env(safe-area-inset-bottom))] text-xs leading-5 text-slate-300 lg:flex-row lg:items-center lg:justify-between lg:gap-5 lg:pr-44 lg:pb-0">
+        <p>© {new Date().getFullYear()} {company.name}. All rights reserved.</p>
+        <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:gap-6">
+          <span>GSTIN: {contacts.gstin}</span>
+          <a href="#main-content" className={`inline-flex w-fit items-center gap-1.5 font-semibold text-white ${link}`}>Back to top ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+}

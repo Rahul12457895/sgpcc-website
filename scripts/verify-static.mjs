@@ -9,9 +9,9 @@ function check(value,label){console.log(`${value?'PASS':'FAIL'} ${label}`);if(!v
 const srcServices=read('src/lib/services.ts'),srcImages=read('src/lib/images.ts'),home=read('src/app/page.js'),floor=read('src/app/epoxy-pu-uncrete-flooring/page.js'),layout=read('src/app/layout.js'),head=read('src/components/Header.jsx'),foot=read('src/components/Footer.jsx'),site=read('src/content/site.config.js')
 check(srcServices.includes("'/epoxy-pu-uncrete-flooring'"),'canonical flooring path')
 const priorityServices=srcServices.split('export const services: Service[] = [')[1].split('\n]')[0]
-check((priorityServices.match(/slug:'/g)||[]).length===9,'nine prioritised services')
+check((priorityServices.match(/slug:'/g)||[]).length===6,'six building material categories')
 check(head.includes('services.map(')&&foot.includes('services.map('),'header/footer shared service list')
-check(home.includes('<FlooringShowcase')&&home.includes('<Services'),'flooring homepage entry points')
+check(!home.includes('<FlooringShowcase')&&home.includes('<Services')&&site.includes('SGPCC Building Materials'),'building materials homepage positioning')
 check(floor.includes('flooring-quote')&&floor.includes('related-heading')&&floor.includes('BreadcrumbList'),'flooring contact and breadcrumbs')
 check(layout.includes('LocalBusiness')&&layout.includes('services.map('),'structured business schema')
 check(site.includes('https://www.sgpcc.in')&&!site.includes('sgpcc.com'),'canonical www domain')
