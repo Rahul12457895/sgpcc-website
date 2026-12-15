@@ -64,6 +64,9 @@ const websiteSchema = {
 }
 export default function RootLayout({children}){return <html lang="en-IN"><body className={`${bodyFont.variable} ${headingFont.variable} bg-canvas text-ink antialiased`}><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(businessSchema).replace(/</g,'\\u003c')}}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(websiteSchema)}}/><MotionProvider><Header/><main id="main-content" className="min-h-[calc(100vh-76px)]">{children}</main><Footer/><MobileActions/></MotionProvider>
   {process.env.VERCEL === '1' && (
-    <Script src="/_vercel/insights/script.js" strategy="lazyOnload"/>
+    <>
+      <Script src="/_vercel/insights/script.js" strategy="lazyOnload"/>
+      <Script src="/_vercel/speed-insights/script.js" strategy="lazyOnload"/>
+    </>
   )}
 </body></html>}
