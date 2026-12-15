@@ -3,7 +3,6 @@ export { FLOORING_PATH, allServices, flooringTypes, getService } from '@/lib/ser
 
 // The separate flooring page filters its related links by these original IDs.
 const flooringRelatedIds = {
-  'cement-rmc-wall-finishes': 'cement-rmc',
   'tmt-steel-rcc-accessories': 'steel-fibres',
   'construction-chemicals-waterproofing': 'construction-chemicals',
 }

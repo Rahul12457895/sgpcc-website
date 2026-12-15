@@ -79,7 +79,7 @@ function MapPanel() {
     <h3 className="flex items-center justify-center gap-2 text-center text-xl font-extrabold text-ink sm:text-2xl">
       <MapPin size={22} className="text-brand-maroon" aria-hidden="true"/>Find Us — All Locations
     </h3>
-    <div ref={panel} id="office-map-panel" className="relative isolate mx-auto mt-5 h-[260px] w-full max-w-[560px] rounded-2xl bg-[#EFF3F8] sm:h-[360px]">
+    <div ref={panel} id="office-map-panel" className="relative isolate mx-auto mt-5 h-[260px] w-full rounded-2xl bg-[#EFF3F8] sm:h-[360px]">
       {visible && <OfficesMap markers={offices}/>}
     </div>
     <div id="office-map-credits" className="flex flex-wrap items-center justify-center gap-x-2 text-xs text-slate-copy">

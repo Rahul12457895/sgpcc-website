@@ -1,3 +1,4 @@
+import {brands} from '@/content/brands'
 import Link from 'next/link'
 import {BadgeCheck,Phone,ArrowUpRight,Truck,Layers3,FlaskConical,PanelsTopLeft} from 'lucide-react'
 import config from '@/content/site.config'
@@ -14,7 +15,7 @@ const chips=[
 
 // Brands shown in the hero. Names must match `name` in src/content/site.config.js exactly.
 const HERO_BRANDS=['UltraTech Cement','Sika','Fosroc','Pidilite','Bekaert']
-const heroBrands=config.partners.filter(p=>HERO_BRANDS.includes(p.name))
+const heroBrands=config.partners.filter(p=>HERO_BRANDS.includes(p.name)).map(p=>brands.find(b=>b.name===p.name))
 const moreBrands=config.partners.length-heroBrands.length
 
 export default function Hero(){return <section className="hero-warm relative isolate overflow-hidden border-b border-[#F1E7BB]">
@@ -31,17 +32,17 @@ export default function Hero(){return <section className="hero-warm relative iso
 
 {/* 3. Buttons – unchanged */}
 <div className="mt-4 sm:mt-7 flex flex-col gap-2 sm:gap-3 sm:flex-row sm:flex-wrap"><WhatsAppButton service="Building Materials"/><a className="btn-secondary border-[#777BA7]" href={`tel:${config.contacts.phones[0].number.replace(/\s/g,'')}`}><Phone size={18}/> Call Sales</a></div>
-<Link href="#products" className="mt-1 sm:mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-extrabold text-brand-maroon underline decoration-2 underline-offset-4 hover:text-ink">Explore Building Materials <ArrowUpRight size={17}/></Link>
+<Link href="/#products" className="mt-1 sm:mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-extrabold text-brand-maroon underline decoration-2 underline-offset-4 hover:text-ink">Explore Building Materials <ArrowUpRight size={17}/></Link>
 
 {/* 2. Brand logo row – replaces the old "Authorized dealer / 15+ brands / Pan-India" text row */}
 <div className="mt-4 sm:mt-9 border-t border-[#E3DAB5] pt-5">
 <p className="mb-3 text-xs font-extrabold uppercase tracking-[0.14em] text-[#46546C]">Authorised dealer for</p>
 <ul className="flex flex-wrap items-center gap-2 sm:gap-3">
-{heroBrands.map(b=><li key={b.name} className="flex h-12 w-24 items-center justify-center rounded-lg border border-[#E3DAB5] bg-white p-2 sm:h-14 sm:w-28">
+{heroBrands.map(b=><li key={b.name}><Link href={b.href} className="flex h-12 w-24 items-center justify-center rounded-lg border border-[#E3DAB5] bg-white p-2 sm:h-14 sm:w-28">
 <span className="relative block h-8 w-full sm:h-10">
  <Image src={b.logo} alt={`${b.name} logo`} sizes="(min-width: 640px) 94px, 78px" fill className="object-contain"/>
-</span></li>)}
-{moreBrands>0&&<li><Link href="#partners" className="inline-flex min-h-11 items-center px-1 text-sm font-extrabold text-brand-maroon underline decoration-2 underline-offset-4 hover:text-ink">+{moreBrands} more brands</Link></li>}
+</span></Link></li>)}
+{moreBrands>0&&<li><Link href="/#partners" className="inline-flex min-h-11 items-center px-1 text-sm font-extrabold text-brand-maroon underline decoration-2 underline-offset-4 hover:text-ink">+{moreBrands} more brands</Link></li>}
 </ul>
 </div>
 

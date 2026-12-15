@@ -62,7 +62,7 @@ export default function SupplyAreas() {
       </div>
       <p className="mt-10 text-center text-sm leading-7 text-slate-200">
         …and project sites anywhere in India. Tell us your site location and we&apos;ll confirm delivery.{' '}
-        <Link href="#quote" className="inline-block font-bold text-[#F9DB69] underline-offset-4 hover:underline sm:ml-2">Request a quote →</Link>
+        <Link href="/#quote" className="inline-block font-bold text-[#F9DB69] underline-offset-4 hover:underline sm:ml-2">Request a quote →</Link>
       </p>
     </div>
   </div>

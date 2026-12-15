@@ -1,14 +1,13 @@
 import Image from "next/image";
-import config from "@/content/site.config";
+import Link from "next/link";
+import {brands} from "@/content/brands";
 
 function Logos({ duplicate = false }) {
-  return config.partners.map((brand) => (
-    <a
+  return brands.map((brand) => (
+    <Link
       aria-hidden={duplicate ? "true" : undefined}
       tabIndex={duplicate ? -1 : undefined}
-      href={brand.url}
-      target="_blank"
-      rel="noopener noreferrer"
+      href={brand.href}
       key={`${brand.name}-${duplicate ? "copy" : "original"}`}
       className="mx-2 flex h-[90px] w-[158px] shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white p-5 transition-colors hover:border-amber-400 sm:w-[180px]"
     >
@@ -20,7 +19,7 @@ function Logos({ duplicate = false }) {
         sizes="140px"
         className="h-[62px] w-[130px] object-contain"
       />
-    </a>
+    </Link>
   ));
 }
 

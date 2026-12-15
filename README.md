@@ -23,14 +23,14 @@ npm run build
 
 - `src/content/site.config.js`: all verified business information, office addresses, GSTINs, phone numbers, partner logos, map coordinates and canonical domain. Existing data preserved exactly.
 - `src/lib/services.ts`: nine prioritised service categories plus the legacy insulation route, labels, icon map, brand category hues, featured flooring entry point.
-- `src/lib/images.ts`: 12 local generated-photo paths with original SVG fallbacks and alt text. Add `public/images/generated/*.webp` when ready.
+- `src/lib/images.ts` lists the flooring photographs and their alt text.
 - `src/data/testimonials.ts`: typed, strictly placeholder sample entries. Hidden automatically in production if there are no genuine testimonials. Only non-placeholder entries with supplied ratings/dates are used for Review JSON-LD.
 - `src/app/globals.css`: design tokens, Tailwind v4 theme mapping, scale, focus states and motion preferences.
 - `public/patterns/pinwheel-pattern.svg`: logo-inspired low-contrast motif.
 
 ## Imagery
 
-No commercial stock photographs or remote hosts are used by the new image config. Existing UltraTech assets and partner logos remain unchanged. Twelve original code-generated WebP concept illustrations are included. The `StockImage` component still falls back to original SVG artwork if any individual WebP is missing. These illustrations are not photographs of actual SGPCC projects. Refer to `SGPCC_12_IMAGE_PROMPTS.md` to create each one.
+Use only verified manufacturer or SGPCC product photos. See [AGENTS.md](AGENTS.md) for the publication checklist.
 
 ## Contact workflow
 

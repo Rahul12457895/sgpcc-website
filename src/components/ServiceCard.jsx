@@ -1,11 +1,10 @@
-import Image from 'next/image'
+import CategoryPhoto from './CategoryPhoto'
 import Link from 'next/link'
 
 export default function ServiceCard({service}){
  return <Link href={service.href} className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E7E0CF] bg-white transition-colors hover:border-brand-maroon">
   <div className="relative aspect-[4/3] w-full">
-   <Image src={service.image} alt={service.imageAlt} loading="lazy" fill className="object-cover"
-    sizes="(min-width: 1280px) 400px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"/>
+   <CategoryPhoto service={service} card/>
   </div>
   <div className="flex flex-1 flex-col p-5">
    <h3 className="text-xl font-extrabold leading-tight text-ink">{service.title}</h3>

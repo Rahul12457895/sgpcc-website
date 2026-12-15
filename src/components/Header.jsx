@@ -6,7 +6,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import {ChevronDown,Menu,X,ArrowUpRight,Phone,Truck,Layers3,FlaskConical,Blocks,PanelsTopLeft,Grid2X2,Thermometer} from 'lucide-react'
 import config from '@/content/site.config'
-import {buildingMaterials as services,FLOORING_PATH} from '@/lib/services'
+import {buildingMaterials as services} from '@/lib/services'
 
 const flooringUrl=process.env.NEXT_PUBLIC_FLOORING_URL?.trim()
 
@@ -26,14 +26,59 @@ function ServiceIcon({service}){
 
 export default function Header(){
  const pathname=usePathname()
- return <HeaderNavigation key={pathname} pathname={pathname}/>
+ useEffect(()=>{
+  if(pathname!=='/') return
+  let frame
+  function scrollToSection(id,smooth){
+   cancelAnimationFrame(frame)
+   const deadline=performance.now()+1000
+   function scroll(){
+    // The outgoing category page can still have its own #quote while Home streams in.
+    const home=document.getElementById('locations')?.closest('main')
+    const target=home?.querySelector('#'+CSS.escape(id))
+    if(target?.getClientRects().length){
+     const animate=smooth&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches
+     target.scrollIntoView({behavior:animate?'smooth':'instant',block:'start'})
+    }else if(performance.now()<deadline){
+     frame=requestAnimationFrame(scroll)
+    }
+   }
+   frame=requestAnimationFrame(scroll)
+  }
+
+  function followHash(){
+   // Recover links already bookmarked with multiple fragments.
+   const id=window.location.hash.split('#').at(-1)
+   if(!id) return
+   if(window.location.hash!=='#'+id) history.replaceState(null,'','/#'+id)
+   scrollToSection(id,false)
+  }
+  function onSectionClick(event){
+   if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey) return
+   const link=event.target.closest('a[href^="/#"]')
+   if(!link||link.target==='_blank'||!link.hash) return
+   event.preventDefault()
+   history.replaceState(null,'','/'+link.hash)
+   scrollToSection(link.hash.slice(1),true)
+  }
+
+  followHash()
+  window.addEventListener('hashchange',followHash)
+  // Handle homepage fragments before Next Link starts a second navigation.
+  document.addEventListener('click',onSectionClick,true)
+  return()=>{
+   cancelAnimationFrame(frame)
+   window.removeEventListener('hashchange',followHash)
+   document.removeEventListener('click',onSectionClick,true)
+  }
+ },[pathname])
+ return <HeaderNavigation key={pathname}/>
 }
 
-function HeaderNavigation({pathname}){
+function HeaderNavigation(){
  const [open,setOpen]=useState(false),[servicesOpen,setServicesOpen]=useState(false)
  const headerRef=useRef(null),servicesRef=useRef(null),servicesButtonRef=useRef(null),mobileButtonRef=useRef(null)
  const reduced=useReducedMotion()
- const quoteHref=pathname===FLOORING_PATH?'#flooring-quote':pathname?.startsWith('/services/')||pathname?.startsWith('/locations/')?'#quote':'/#quote'
  const transition={duration:reduced?0:.22,ease:[.22,1,.36,1]}
  const close=()=>{setOpen(false);setServicesOpen(false)}
  useEffect(()=>{
@@ -71,18 +116,18 @@ function HeaderNavigation({pathname}){
  <Link className="nav-link" href="/" onClick={close}>Home</Link>
  <div ref={servicesRef} className="relative">
  <button ref={servicesButtonRef} type="button" className="nav-link cursor-pointer gap-1" onClick={()=>setServicesOpen(v=>!v)} aria-expanded={servicesOpen} aria-controls="desktop-services">Products <ChevronDown size={16} aria-hidden="true" className={`transition-transform duration-200 motion-reduce:transition-none ${servicesOpen?'rotate-180':''}`}/></button>
- <AnimatePresence>{servicesOpen&&<motion.div id="desktop-services" key="desktop-services" initial={{opacity:0,y:reduced?0:-8,scale:reduced?1:.98}} animate={{opacity:1,y:0,scale:1}} exit={{opacity:0,y:reduced?0:-8,scale:reduced?1:.98}} transition={transition} className="absolute left-1/2 top-full z-50 max-h-[calc(100dvh-100px)] w-[520px] max-w-[calc(100vw-32px)] origin-top -translate-x-1/2 overflow-y-auto overscroll-contain rounded-2xl border border-brand-border bg-white p-3 shadow-xl">
- <div className="grid grid-cols-2 gap-1">{services.map(s=><Link href={s.href} key={s.slug} onClick={close} className="flex min-h-14 items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-medium leading-5 text-ink transition-colors hover:bg-[#FFF7D9] focus-visible:bg-[#FFF7D9]"><ServiceIcon service={s}/><span className="min-w-0">{s.title}</span></Link>)}</div>
+ <AnimatePresence>{servicesOpen&&<motion.div id="desktop-services" key="desktop-services" initial={{opacity:0,y:reduced?0:-8,scale:reduced?1:.98}} animate={{opacity:1,y:0,scale:1}} exit={{opacity:0,y:reduced?0:-8,scale:reduced?1:.98}} transition={transition} className="absolute left-1/2 top-full z-50 max-h-[calc(100dvh-100px)] w-[680px] max-w-[calc(100vw-2rem)] origin-top -translate-x-1/2 overflow-x-hidden overflow-y-auto overscroll-contain whitespace-normal rounded-2xl border border-brand-border bg-white p-3 shadow-xl">
+ <div className="grid grid-cols-2 gap-x-6 gap-y-1">{services.map(s=><Link href={s.href} key={s.slug} onClick={close} className="flex min-h-14 min-w-0 items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm font-medium leading-5 text-ink transition-colors hover:bg-[#FFF7D9] focus-visible:bg-[#FFF7D9]"><ServiceIcon service={s}/><span className="min-w-0 whitespace-normal leading-snug">{s.title}</span></Link>)}</div>
  <Link href="/#products" onClick={close} className="mt-2 flex min-h-11 items-center justify-between border-t border-brand-border px-3 py-3 text-sm font-bold text-brand-maroon">All building materials <ArrowUpRight size={17} aria-hidden="true"/></Link>
  </motion.div>}</AnimatePresence></div>
  <FlooringLink/>
- <Link className="nav-link" href="/#partners" onClick={close}>Brands</Link><Link className="nav-link" href="/#locations" onClick={close}>Locations</Link><Link className="nav-link" href="/#contact" onClick={close}>Contact</Link><Link href={quoteHref} onClick={close} className="btn-primary shrink-0">Request quote <ArrowUpRight size={17}/></Link></nav>
+ <Link className="nav-link" href="/#partners" onClick={close}>Brands</Link><Link className="nav-link" href="/#locations" onClick={close}>Locations</Link><Link className="nav-link" href="/#contact" onClick={close}>Contact</Link><Link href="/#quote" onClick={close} className="btn-primary shrink-0">Request quote <ArrowUpRight size={17}/></Link></nav>
  <div className="flex shrink-0 gap-2 lg:hidden"><a href={`tel:${config.contacts.phones[0].number.replace(/\s/g,'')}`} className="icon-button border border-brand-border" aria-label="Call SGPCC sales"><Phone size={19}/></a><button ref={mobileButtonRef} aria-expanded={open} aria-controls="mobile-nav" aria-label={open?'Close menu':'Open menu'} onClick={()=>{setOpen(v=>!v);setServicesOpen(false)}} type="button" className="icon-button border border-brand-border">{open?<X size={23}/>:<Menu size={23}/>}</button></div></div>
  <AnimatePresence>{open&&<motion.div key="mobile-nav" initial={{opacity:0,height:0}} animate={{opacity:1,height:'auto'}} exit={{opacity:0,height:0}} transition={transition} className="absolute inset-x-0 top-full overflow-hidden shadow-xl lg:hidden">
  <nav id="mobile-nav" aria-label="Mobile navigation" className="max-h-[calc(100dvh-158px)] overflow-y-auto overscroll-contain border-t border-brand-border bg-white px-4 pb-8 pt-3">
  <Link onClick={close} className="mobile-link" href="/">Home</Link><button type="button" onClick={()=>setServicesOpen(v=>!v)} aria-expanded={servicesOpen} aria-controls="mobile-services" className="mobile-link flex w-full items-center justify-between">Products <ChevronDown size={17} aria-hidden="true" className={`transition-transform duration-200 motion-reduce:transition-none ${servicesOpen?'rotate-180':''}`}/></button>
  <AnimatePresence>{servicesOpen&&<motion.div id="mobile-services" key="mobile-services" initial={{height:0,opacity:0}} animate={{height:'auto',opacity:1}} exit={{height:0,opacity:0}} transition={transition} className="ml-2 overflow-hidden border-l-2 border-brand-yellow pl-2 sm:pl-3">
- <div className="grid gap-1 py-1 sm:grid-cols-2">{services.map(s=><Link key={s.slug} href={s.href} onClick={close} className="mobile-link gap-2.5 text-sm leading-5"><ServiceIcon service={s}/><span className="min-w-0">{s.title}</span></Link>)}</div><Link href="/#products" onClick={close} className="mobile-link justify-between text-sm text-brand-maroon">All building materials <ArrowUpRight size={17} aria-hidden="true"/></Link>
- </motion.div>}</AnimatePresence><FlooringLink mobile/><Link href="/#partners" onClick={close} className="mobile-link">Authorised Dealers & Distributors</Link><Link href="/#locations" onClick={close} className="mobile-link">Our locations</Link><Link href="/#contact" onClick={close} className="mobile-link">Contact</Link><Link href={quoteHref} onClick={close} className="btn-primary mt-3 w-full">Request quote <ArrowUpRight size={17}/></Link>
+ <div className="grid gap-1 py-1 sm:grid-cols-2">{services.map(s=><Link key={s.slug} href={s.href} onClick={close} className="mobile-link min-w-0 gap-2.5 text-sm leading-5"><ServiceIcon service={s}/><span className="min-w-0 whitespace-normal leading-snug">{s.title}</span></Link>)}</div><Link href="/#products" onClick={close} className="mobile-link justify-between text-sm text-brand-maroon">All building materials <ArrowUpRight size={17} aria-hidden="true"/></Link>
+ </motion.div>}</AnimatePresence><FlooringLink mobile/><Link href="/#partners" onClick={close} className="mobile-link">Authorised Dealers & Distributors</Link><Link href="/#locations" onClick={close} className="mobile-link">Our locations</Link><Link href="/#contact" onClick={close} className="mobile-link">Contact</Link><Link href="/#quote" onClick={close} className="btn-primary mt-3 w-full">Request quote <ArrowUpRight size={17}/></Link>
  </nav></motion.div>}</AnimatePresence></header></>
 }

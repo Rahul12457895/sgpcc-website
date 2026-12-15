@@ -1,74 +1,24 @@
 'use client'
 import {useState} from 'react'
-import Image from 'next/image'
-import {useTrimmedLogo} from '@/lib/useTrimmedLogo'
+import BrandTiles from './catalogue/BrandTiles'
+import {brands} from '@/content/brands'
 import Link from 'next/link'
 import {ArrowUpRight} from 'lucide-react'
-import config from '@/content/site.config'
-
-// Order shown on the wall (biggest names first) and each brand's category.
-// Names must match `name` in src/content/site.config.js (partners list) exactly.
-const BRANDS=[
- ['UltraTech Cement','cement'],
- ['Tata Tiscon','steel'],
- ['JSW','steel'],
- ['Jindal Panther','steel'],
- ['Sika','chemicals'],
- ['Fosroc','chemicals'],
- ['Pidilite','chemicals'],
- ['Finolex','pipes'],
- ['Supreme','pipes'],
- ['Bekaert','steel'],
- ['Birla White','cement'],
- ['Mapei','flooring'],
- ['MYK Laticrete','flooring'],
- ['Flowcrete','flooring'],
- ['MC-Bauchemie','chemicals'],
- ['Kryton','chemicals'],
- ['STP Limited','chemicals'],
- ['Cipy','flooring'],
- ['SGPCC Group Plywood','plywood'],
- ['GSPL','steel'],
- ['Rathi','steel'],
- ['Rapid','steel'],
- ['Kamdhenu','steel'],
- ['Prime Gold','steel'],
- ['Kalika Steel','steel'],
-]
 
 const TABS=[
  ['all','All brands'],
- ['cement','Cement & Wall Finishes'],
+ ['cement','Cement & RMC'],
  ['steel','TMT & Steel'],
  ['plywood','Plywood & Pinewood'],
  ['pipes','Pipes'],
  ['chemicals','Chemicals & Waterproofing'],
- ['flooring','Flooring'],
+ ['flooring','Wall Finishes & Flooring'],
 ]
-
-const byName=Object.fromEntries((config.partners??[]).map(p=>[p.name,p]))
-const brands=BRANDS.map(([name,cat])=>({...(byName[name]??{name}),cat}))
-
-function Logo({b}){
- const {src,height,onLoad,onError}=useTrimmedLogo(b.logo)
- const box='flex h-24 items-center justify-center rounded-xl border border-[#E7E0CF] bg-white transition-colors hover:border-brand-maroon sm:h-28'
- const inner=src
-  ?<span className="relative block w-[85%] [--logo-h:52px] sm:[--logo-h:62px]"
-    style={{height}}>
-    <Image src={src} alt={`${b.name} logo`} fill unoptimized loading="lazy"
-      sizes="(min-width: 1280px) 198px, (min-width: 1024px) 17vw, (min-width: 640px) 28vw, 42vw"
-      className="object-contain" onLoad={onLoad} onError={onError}/>
-   </span>
-  :<span className="px-3 text-center text-sm font-bold leading-tight text-ink">{b.name}</span>
- return b.url
-  ?<a href={b.url} target="_blank" rel="noopener noreferrer" title={b.name} className={box}>{inner}</a>
-  :<div className={box} title={b.name}>{inner}</div>
-}
 
 export default function Dealerships(){
  const [tab,setTab]=useState('all')
- const shown=tab==='all'?brands:brands.filter(b=>b.cat===tab)
- return <section id="partners" className="scroll-mt-24 bg-canvas py-16 text-ink sm:py-24">
+ const shown=tab==='all'?brands:brands.filter(b=>b.category===tab)
+ return <section id="partners" className="bg-canvas py-16 text-ink sm:py-24">
  <div className="container-responsive">
 
   <p className="type-overline text-brand-maroon">Manufacturers &amp; product brands</p>
@@ -86,13 +36,11 @@ export default function Dealerships(){
   </div>
 
   {/* Logo wall */}
-  <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-   {shown.map(b=><Logo key={b.name} b={b}/>)}
-  </div>
+  <div className="mt-6"><BrandTiles brands={shown}/></div>
 
   <p className="mt-6 text-center text-sm leading-6 text-[#46546C] sm:text-base">
    Plus all primary &amp; secondary TMT brands, New Zealand imported pinewood in all sizes and more.{' '}
-   <Link href="#quote" className="inline-flex items-center gap-1 font-extrabold text-brand-maroon underline decoration-2 underline-offset-4 hover:text-ink">Need a brand not listed? Ask our team <ArrowUpRight size={16} aria-hidden="true"/></Link>
+   <Link href="/#quote" className="inline-flex items-center gap-1 font-extrabold text-brand-maroon underline decoration-2 underline-offset-4 hover:text-ink">Need a brand not listed? Ask our team <ArrowUpRight size={16} aria-hidden="true"/></Link>
   </p>
 
  </div>

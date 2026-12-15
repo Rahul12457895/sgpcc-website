@@ -1,3 +1,11 @@
+/* The sticky header is 78px tall. Offset the target only once. */
+html:has(#locations) {
+  scroll-padding-top: 0;
+}
+main:has(#locations) :is(#partners, #products, #clients, #locations, #contact, #service-areas, #quote) {
+  scroll-margin-top: 94px;
+}
+
 /* Scope shared navigation and footer adjustments to the homepage. */
 #office-map-panel .maplibregl-ctrl-group button,
 #office-map-panel .maplibregl-popup-close-button {
@@ -35,7 +43,7 @@
   }
 
   #locations :is(article a, #service-areas a),
-  #partners a[href="#quote"],
+  #partners a[href="/#quote"],
   body:has(#locations) footer :is(nav a, li a, a[href="#main-content"]) {
     display: inline-flex;
     align-items: center;
