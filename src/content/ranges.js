@@ -494,18 +494,27 @@ const ranges = [
   ]},
   {brand:'sgpcc-group-plywood', products:[
     {
-      hidden: true,
-      slug:"shuttering-plywood", name:"Film-faced shuttering plywood (8x4 ft, 12/18 mm)", group:"Formwork",
-      description:"Choose 12 mm or 18 mm film-faced sheets for the contact surface of concrete forms.",
-      uses:["Slab formwork", "Wall shutters"],
+      slug:"shuttering-plywood", name:"Beyond Film Faced Shuttering Plywood", group:"Formwork",
+      description:"Our own red film-faced shuttering plywood, marketed by SGPCC Group since 1999. All glue line, 100% waterproof bonding and IS 4990 marked, for clean concrete finishes and repeated pours. Supplied pan-India in 8x4 ft sheets.",
+      uses:["RCC slab & beam formwork", "Column & wall shutters", "Repeated concrete pours"],
+      sizes:["12 mm", "18 mm"],
       source:"https://www.sgpcc.in/",
+      images:[
+        "/products/sgpcc-group-plywood/beyond-film-faced-shuttering-plywood-1.webp",
+        "/products/sgpcc-group-plywood/beyond-film-faced-shuttering-plywood-2.webp",
+      ],
     },
     {
-      hidden: true,
-      slug:"pinewood", name:"New Zealand imported pinewood (all sizes)", group:"Site timber",
-      description:"Imported pinewood is supplied to the section sizes and lengths on your site cutting list.",
-      uses:["Site carpentry", "Formwork framing"],
+      slug:"pinewood", name:"Imported Pinewood Battens & Runners (all sizes)", group:"Site timber",
+      description:"Seasoned New Zealand imported pinewood in all section sizes and lengths, cut to your site list. Bulk stock is kept at our warehouse and loaded straight onto trucks for delivery anywhere in India.",
+      uses:["Shuttering runners & formwork framing", "Props support & scaffolding", "Site carpentry & packaging"],
       source:"https://www.sgpcc.in/",
+      images:[
+        "/products/sgpcc-group-plywood/pinewood-batten-sgpcc-main.webp",
+        "/products/sgpcc-group-plywood/pinewood-batten-sgpcc-2.webp",
+        "/products/sgpcc-group-plywood/pinewood-batten-sgpcc-3.webp",
+        "/products/sgpcc-group-plywood/pinewood-batten-sgpcc-4.webp",
+      ],
     },
   ]},
 ]
