@@ -1,6 +1,6 @@
 // Keep unpublished products here until an approved product photo is available.
 const ranges = [
-  {brand:'sika', category:'construction-chemicals-waterproofing', products:[
+  {brand:'sika', products:[
     {
       slug:"anchorfix-3030", name:"Sika AnchorFix-3030", group:"Anchoring",
       description:"A two-part epoxy adhesive bonds reinforcing bars and threaded anchor rods inside drilled concrete holes.",
@@ -191,7 +191,7 @@ const ranges = [
       source:"https://ind.sika.com/dms/getdocument.get/44a9f15b-18d0-4059-87a8-39a8361ca5e9/pds-sika-ucrete-ud200.pdf",
     },
   ]},
-  {brand:'pidilite', category:'construction-chemicals-waterproofing', products:[
+  {brand:'pidilite', products:[
     {
       slug:"lw-plus", name:"Dr. Fixit Pidiproof LW+", group:"Waterproofing",
       description:"LW+ goes into the mix during batching to reduce seepage through concrete and plaster.",
@@ -298,7 +298,7 @@ const ranges = [
       photo:"https://www.roff.in/wp-content/uploads/2023/12/Roff-Rainbow-Tile-Mate-Epoxy-Product.webp",
     },
   ]},
-  {brand:'kryton', category:'construction-chemicals-waterproofing', products:[
+  {brand:'kryton', products:[
     {
       slug:"krystol-kim", name:"Krystol Internal Membrane (KIM)", group:"Admixtures",
       description:"Added at batching, KIM promotes crystal growth inside concrete pores when moisture is present.",
@@ -328,7 +328,7 @@ const ranges = [
       photo:"https://www.kryton.in/wp-content/uploads/2022/05/Hard-Cem_Bag_2022_1.png",
     },
   ]},
-  {brand:'finolex', category:'pipes-plumbing', products:[
+  {brand:'finolex', products:[
     {
       slug:"cpvc", name:"Finolex CPVC Pipes and Fittings", group:"CPVC plumbing",
       description:"The CPVC range combines pipe lengths with matching bends and connectors for hot and cold water distribution.",
@@ -365,7 +365,7 @@ const ranges = [
       photo:"https://www.finolexpipes.com/site/assets/files/1135/agri_pipe_v4_new_solvent_1.png",
     },
   ]},
-  {brand:'supreme', category:'pipes-plumbing', products:[
+  {brand:'supreme', products:[
     {
       slug:"lifeline", name:"Supreme Lifeline C-PVC Pipes and Fittings", group:"CPVC plumbing",
       description:"The Lifeline CTS system routes heated and ambient water through a coordinated range of C-PVC pipes and fittings.",
@@ -402,7 +402,7 @@ const ranges = [
       photo:"https://www.supreme.co.in/uploads/images/pONVxCU7IGHkLrcqc3ixmEeLjI12oVI4dJgyJdFM.jpg",
     },
   ]},
-  {brand:'birla-white', category:'wall-finishes-flooring', products:[
+  {brand:'birla-white', products:[
     {
       slug:"white-cement", name:"Birla White Cement", group:"White cement",
       description:"White Portland cement provides a bright base for architectural details and coloured cement finishes.",
@@ -439,7 +439,7 @@ const ranges = [
       photo:"https://cms.birlawhite.com/uploads/Textura_Catagory_Page_Mobile_840x1100_1_11e1094504.jpg",
     },
   ]},
-  {brand:'myk-laticrete', category:'wall-finishes-flooring', products:[
+  {brand:'myk-laticrete', products:[
     {
       slug:"latafix-305", name:"MYK Laticrete Latafix 305", group:"Tile adhesives",
       description:"This thin-bed adhesive fixes ceramic tiles to prepared cement surfaces in interior spaces.",
@@ -469,7 +469,7 @@ const ranges = [
       photo:"https://media.myklaticrete.com/mykl/2024/08/Group-1000006165-6.webp",
     },
   ]},
-  {brand:'cipy', category:'wall-finishes-flooring', products:[
+  {brand:'cipy', products:[
     {
       hidden: true,
       slug:"cipoxy-fc-110", name:"Cipy Cipoxy FC 110", group:"Epoxy flooring",
@@ -492,7 +492,7 @@ const ranges = [
       source:"https://www.drcipy.com/wp-content/uploads/2023/09/DECKFLOOR-PU-24.pdf",
     },
   ]},
-  {brand:'sgpcc-group-plywood', category:'shuttering-plywood-pinewood', products:[
+  {brand:'sgpcc-group-plywood', products:[
     {
       hidden: true,
       slug:"shuttering-plywood", name:"Film-faced shuttering plywood (8x4 ft, 12/18 mm)", group:"Formwork",
@@ -510,9 +510,9 @@ const ranges = [
   ]},
 ]
 
-export const rangeProducts = ranges.flatMap(({brand, category, products}) =>
+export const rangeProducts = ranges.flatMap(({brand, products}) =>
   products.map(({slug, photo, ...details}) => ({
-    ...details, brand, category, slug:brand + '-' + slug,
+    ...details, brand, slug:brand + '-' + slug,
     type:details.group, image:photo,
   }))
 )

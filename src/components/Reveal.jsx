@@ -1,6 +1,17 @@
 'use client'
-import {motion, useReducedMotion} from 'motion/react'
-export default function Reveal({children,className='',delay=0,as='div'}){
- const reduced=useReducedMotion();const M=motion[as]||motion.div
- return <M className={className} initial={reduced?false:{opacity:0,y:16}} whileInView={reduced?undefined:{opacity:1,y:0}} viewport={{once:true,amount:.1}} transition={{duration:.42,delay}}>{children}</M>
+import {useEffect, useRef} from 'react'
+
+export default function Reveal({children,className='',delay=0,as:Tag='div'}){
+ const ref=useRef(null)
+ useEffect(()=>{
+   if(!matchMedia('(min-width:768px) and (prefers-reduced-motion:no-preference)').matches)return
+   const observer=new IntersectionObserver(([entry])=>{
+     if(!entry.isIntersecting)return
+     observer.disconnect()
+     entry.target.animate([{transform:'translateY(16px)'},{transform:'none'}],{duration:420,delay:delay*1000,easing:'ease-out'})
+   })
+   observer.observe(ref.current)
+   return ()=>observer.disconnect()
+ },[delay])
+ return <Tag ref={ref} className={className}>{children}</Tag>
 }

@@ -1,19 +1,18 @@
-import products from '@/content/products'
+import products, {allProducts} from '@/content/products'
 import {brands} from '@/content/brands'
 import {getService} from '@/lib/services'
 
-// Accept both the catalogue's short keys and full service slugs.
-const categorySlugs = {
-  'tmt-steel': 'tmt-steel-rcc-accessories',
-  plywood: 'shuttering-plywood-pinewood',
-  pipes: 'pipes-plumbing',
-  chemicals: 'construction-chemicals-waterproofing',
-  'finishes-flooring': 'wall-finishes-flooring',
-}
+export const brandDirectory = brands.map(brand => {
+  const records = allProducts.filter(p=>p.brand===brand.slug)
+  const categories = [...new Set(records.map(p=>p.category))]
+  const count = products.filter(p=>p.brand===brand.slug).length
+  const enquiryCount = records.length - count
+  return {...brand, categories, count, enquiryCount}
+})
 
 export const catalogue = products.map(product => {
   const partner = brands.find(b => b.slug === product.brand)
-  const service = getService(categorySlugs[product.category] ?? product.category)
+  const service = getService(product.category)
   if (!partner || !service) throw new Error('Unknown brand or category for ' + product.slug)
   return {
     ...product, partner, service,
@@ -28,7 +27,7 @@ export function brandsForType(type) {
 
 // Send only the fields used by the interactive cards and carousels.
 export function displayItem({service, partner, ...item}) {
-  const {slug, name, href, logo} = partner
+  const {slug, name, href, logo, order} = partner
   delete item.source
-  return {...item, partner:{slug, name, href, logo}}
+  return {...item, categoryTitle:service.title, partner:{slug, name, href, logo, order}}
 }

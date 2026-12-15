@@ -1,3 +1,4 @@
+import {supplyDescription} from '@/content/supply-seo'
 import Link from 'next/link'
 import {notFound} from 'next/navigation'
 import {ArrowUpRight, MapPin, Phone} from 'lucide-react'
@@ -16,12 +17,13 @@ export async function generateMetadata({params}) {
   const area = getServiceArea(slug)
   if (!area) return {}
   const url = `${config.siteUrl}/locations/${area.slug}`
+  const description = supplyDescription(area.description)
   const title = `${area.title} | SGPCC`
   return {
-    title: {absolute: title}, description: area.description,
+    title: {absolute: title}, description,
     alternates: {canonical: url},
-    openGraph: {title, description: area.description, url, images: [{url: '/og-image.png', width: 1200, height: 630, alt: 'SGPCC building materials and industrial flooring'}]},
-    twitter: {card: 'summary_large_image', title, description: area.description, images: ['/og-image.png']},
+    openGraph: {title, description, url, images: [{url: '/og-image.png', width: 1200, height: 630, alt: 'SGPCC building materials and industrial flooring'}]},
+    twitter: {card: 'summary_large_image', title, description, images: ['/og-image.png']},
   }
 }
 

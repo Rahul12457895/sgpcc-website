@@ -1,3 +1,5 @@
+import BrandLinks from './BrandLinks'
+import {publishedCities} from '@/content/cities'
 import Link from 'next/link'
 import Image from 'next/image'
 import {ArrowUpRight, Mail, MapPin, Phone} from 'lucide-react'
@@ -65,7 +67,7 @@ export default function Footer() {
       <div className="grid grid-cols-1 gap-x-6 gap-y-9 sm:grid-cols-2 lg:grid-cols-[1.15fr_1.15fr_.8fr_.85fr_1.35fr] xl:gap-x-10">
         <div>
           <Link href="/" className={`inline-flex items-center gap-3 text-xl font-extrabold leading-tight text-white ${link}`}>
-            <Image src={company.logo} alt={`${company.brand} logo`} sizes="48px" width={48} height={48}
+            <Image src={company.logo} alt={`${company.brand} logo`} unoptimized loading="lazy" width={512} height={512}
               className="size-12 shrink-0 rounded-xl bg-white object-contain"/>
             <span className="leading-tight">{company.shortName}{' '}
               <span className="mt-0.5 block text-sm font-semibold">{company.brand.replace(company.shortName, '').trim()}</span>
@@ -112,6 +114,15 @@ export default function Footer() {
 
         <FooterContact/>
       </div>
+      <BrandLinks dark/>
+      {publishedCities.length>0 && <nav aria-labelledby="supply-cities" className="mt-9 border-t border-white/15 pt-6">
+        <h3 id="supply-cities" className="text-base font-extrabold text-white">We supply across India</h3>
+        <ul className="mt-3 flex flex-wrap gap-x-5">
+          {publishedCities.map(city=><li key={city.slug}>
+            <Link href={'/supply/'+city.slug} prefetch={false} className={'inline-flex min-h-11 items-center '+link}>{city.name}</Link>
+          </li>)}
+        </ul>
+      </nav>}
       <div className="mt-10 flex flex-col gap-3 border-t border-white/15 pt-6 pb-[calc(4rem+env(safe-area-inset-bottom))] text-xs leading-5 text-slate-300 lg:flex-row lg:items-center lg:justify-between lg:gap-5 lg:pr-44 lg:pb-0">
         <p>© {new Date().getFullYear()} {company.name}. All rights reserved.</p>
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:gap-6">

@@ -68,7 +68,7 @@ h4 {
 }
 
 :lang(hi) {
-    font-family: var(--font-devanagari), system-ui, sans-serif
+    font-family: system-ui, sans-serif
 }
 
 .type-display {
@@ -277,7 +277,7 @@ h4 {
     }
 }
 
-@media(max-width:639px) {
+@media(max-width:767px), (prefers-reduced-motion:reduce) {
     .marquee {
         overflow-x: auto;
         scroll-snap-type: x mandatory;
@@ -337,4 +337,13 @@ h4 {
     .wa-float {
         animation: none
     }
+}
+
+[data-loop]:not([data-playing]),
+[data-loop]:not([data-playing])::after,
+[data-loop]:not([data-playing]) .marquee-track {
+    animation-play-state: paused !important;
+}
+@media (max-width: 767px), (prefers-reduced-motion: reduce) {
+    [data-loop], [data-loop]::after, .marquee-track { animation: none !important; }
 }

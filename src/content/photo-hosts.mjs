@@ -9,6 +9,7 @@ export const photoHosts = [
   'docs.jindalsteel.in',
   'drfixit-stg.s3.ap-south-1.amazonaws.com',
   'dynamicmedia.sika.com',
+  '*.imimg.com',
   'jsw.in',
   'lntsufin.com',
   'media.myklaticrete.com',

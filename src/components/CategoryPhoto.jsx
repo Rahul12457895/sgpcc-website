@@ -1,21 +1,16 @@
-import {existsSync} from 'node:fs'
-import path from 'node:path'
 import Image from 'next/image'
-import {brands} from '@/content/brands'
 
-export function hasCategoryPhoto(service) {
-  return service.category !== 'plywood' || existsSync(path.join(process.cwd(), 'public', service.image))
+const sizes = {
+  hero: '(min-width:1280px) 550px, (min-width:1024px) 45vw, 95vw',
+  card: '(min-width:1280px) 25vw, (min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw',
+  menu: '48px',
 }
+const padding = {hero:'p-4', card:'p-3', menu:'p-1'}
 
-export default function CategoryPhoto({service, card=false}) {
-  const missing = !hasCategoryPhoto(service)
-  if (missing && !card) return null
-  const logo = missing && brands.find(brand => brand.slug === 'sgpcc-group-plywood')
-  const fit = logo ? 'bg-[#faf9f6] object-contain p-[12%]'
-    : ['chemicals','pipes'].includes(service.category) ? 'bg-white object-contain'
-    : service.category === 'cement' ? 'object-cover object-[73%_center]'
-    : 'object-cover'
-  return <Image fill quality={85} sizes="(max-width:768px) 100vw, 33vw"
-    src={logo ? logo.logo : service.image} alt={logo ? logo.name + ' logo' : service.imageAlt}
-    className={fit}/>
+export default function CategoryPhoto({service, variant='hero'}) {
+  const pack = ['cement','tile-adhesives','wall-finishes','pipes-plumbing'].includes(service.slug)
+  const fit = pack ? 'bg-white object-contain '+padding[variant] : 'object-cover'
+  return <Image fill priority={variant==='hero'} quality={85} sizes={sizes[variant]}
+    src={service.image} alt={variant==='menu' ? '' : service.imageAlt}
+    className={fit+(variant==='hero' ? '' : ' motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-[1.04]')}/>
 }

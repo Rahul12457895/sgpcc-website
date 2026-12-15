@@ -1,3 +1,4 @@
+import {brandDirectory} from '@/lib/catalogue'
 import './homepage.css'
 import Hero from '@/components/Hero'
 import StatsRow from '@/components/StatsRow'
@@ -25,4 +26,4 @@ const faqLd={
   '@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a},
  })),
 }
-export default function Home(){return <>{reviewLd&&<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(reviewLd).replace(/</g,'<')}}/>}<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faqLd).replace(/</g,'\\u003c')}}/><Hero/><StatsRow/><Dealerships/><Services/><WhySGPCC/><Clients/><HowItWorks/><FAQ id="home-faq" items={homeFaqs} title="Frequently Asked Questions" description="Quick answers for contractors, builders and procurement teams." dark/><Contact/><QuoteSection homepage/></>}
+export default function Home(){return <>{reviewLd&&<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(reviewLd).replace(/</g,'<')}}/>}<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faqLd).replace(/</g,'\\u003c')}}/><Hero/><StatsRow/><Dealerships brands={brandDirectory}/><Services/><WhySGPCC/><Clients/><HowItWorks/><FAQ id="home-faq" items={homeFaqs} title="Frequently Asked Questions" description="Quick answers for contractors, builders and procurement teams." dark/><Contact/><QuoteSection homepage/></>}

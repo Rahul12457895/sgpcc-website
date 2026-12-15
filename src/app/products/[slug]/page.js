@@ -1,3 +1,4 @@
+import {supplyDescription, productOffer} from '@/content/supply-seo'
 import Link from 'next/link'
 import {notFound} from 'next/navigation'
 import BrandGrid from '@/components/BrandGrid'
@@ -19,29 +20,11 @@ async function getProduct(params) {
   return product
 }
 
-function productDescription({name, partner, uses}) {
-  const label = name.startsWith(partner.name.split(' ')[0]) ? name : partner.name + ' ' + name
-  const start = `Order ${label} from SGPCC, an authorised dealer.`
-  const use = uses[0].replace(/^[A-Z][a-z]/, match => match.toLowerCase())
-  const base = `${start} Suitable for ${use}.`
-  const endings = [
-    'Request bulk pricing and delivery details for your project site across India.',
-    'Request a bulk quote and delivery details for your project.',
-    'Get a bulk quote for your project site.',
-    'Get a project quote.',
-    '',
-  ]
-  return endings.map(end => (base + ' ' + end).trim()).find(text => text.length <= 160)
-    ?? `${label} for ${use}. Request pricing from SGPCC, an authorised dealer.`
-}
-
 export async function generateMetadata({params}) {
   const product = await getProduct(params)
-  const {name, partner, image, href} = product
-  const title = product.seoTitle ?? [' Dealer in Bhiwadi, Delhi NCR & Pune | SGPCC', ' Dealer in Bhiwadi & Delhi NCR | SGPCC',
-    ' Dealer in Bhiwadi | SGPCC', ' Dealer | SGPCC', ' | SGPCC', '']
-    .map(suffix => name + suffix).find(value => value.length <= 60) ?? name.slice(0,60)
-  const description = productDescription(product)
+  const {name, image, href} = product
+  const title = `${name} – Buy at Dealer Price, Pan-India Delivery | SGPCC`
+  const description = supplyDescription(`Get a quote for ${name} from SGPCC, an authorised dealer and distributor.`)
   const url = config.siteUrl + href
   const photo = new URL(image, config.siteUrl).href
   return {
@@ -57,12 +40,12 @@ export default async function ProductPage({params}) {
   const url = config.siteUrl + href
   const schema = {
       '@context':'https://schema.org', '@type':'Product', '@id':url+'#product',
-      name, description, url, sku:slug, category:service.title,
+      name, description, url, offers:productOffer(config.siteUrl, href), sku:slug, category:service.title,
       brand:{'@type':'Brand', name:partner.name},
       ...(product.keywords && {keywords:product.keywords}),
       ...(product.packs && {additionalProperty:{'@type':'PropertyValue', name:'Pack sizes', value:product.packs}}),
       manufacturer:{'@type':'Organization', name:partner.name, url:partner.url},
-      image:new URL(image, config.siteUrl).href,
+      image:product.images.length>1 ? product.images.map(src=>new URL(src, config.siteUrl).href) : new URL(image, config.siteUrl).href,
   }
   const related = catalogue.filter(p => p.brand === product.brand && p.slug !== slug)
     .sort((a,b) => Number(b.group === group) - Number(a.group === group)).slice(0,3).map(displayItem)
@@ -81,7 +64,7 @@ export default async function ProductPage({params}) {
         <h2 className="mb-5 text-3xl font-extrabold">Related products</h2>
         <Cards items={related}/>
       </section>}
-      <BrandGrid category={partner.category} exclude={partner.slug} heading="Other brands for this product type"
+      <BrandGrid category={product.category} exclude={partner.slug} heading="Other brands for this product type"
         allowed={brandsForType(type ?? product.category)}/>
     </div>
     <CTAStrip subject={product.quoteName}/>

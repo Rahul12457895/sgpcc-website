@@ -1,4 +1,4 @@
-import Image from "next/image";
+import BrandLogo from './BrandLogo'
 import Link from "next/link";
 import {brands} from "@/content/brands";
 
@@ -11,14 +11,7 @@ function Logos({ duplicate = false }) {
       key={`${brand.name}-${duplicate ? "copy" : "original"}`}
       className="mx-2 flex h-[90px] w-[158px] shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white p-5 transition-colors hover:border-amber-400 sm:w-[180px]"
     >
-      <Image
-        src={brand.logo}
-        alt={`${brand.name} logo`}
-        width={144}
-        height={72}
-        sizes="140px"
-        className="h-[62px] w-[130px] object-contain"
-      />
+      <BrandLogo brand={brand} badge/>
     </Link>
   ));
 }
@@ -41,7 +34,7 @@ export default function Partners() {
         </p>
       </div>
       <div
-        className="marquee mt-9"
+        data-loop className="marquee mt-9"
         aria-label="Brand logo strip; swipe on mobile"
       >
         <div className="marquee-track py-3">

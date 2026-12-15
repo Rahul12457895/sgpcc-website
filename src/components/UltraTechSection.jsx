@@ -3,7 +3,8 @@ import Image from 'next/image'
 import Link from 'next/link'
 import {useCallback, useEffect, useState} from 'react'
 import useEmblaCarousel from 'embla-carousel-react'
-import {useReducedMotion} from 'motion/react'
+import {useRef} from 'react'
+import {usePlayback} from '@/lib/usePlayback'
 import {ArrowUpRight, Check, ChevronLeft, ChevronRight, Pause, Play} from 'lucide-react'
 
 const photos = [
@@ -14,7 +15,8 @@ const photos = [
 const benefits = ['Building Products Division', 'Grey Cement Supply', 'Ready Mix Concrete (RMC)', 'Pan-India Delivery', 'Serving Project-Based Orders']
 
 export default function UltraTechSection() {
-  const reducedMotion = useReducedMotion()
+  const section = useRef(null)
+  const reducedMotion = !usePlayback(section)
   const [viewportRef, carousel] = useEmblaCarousel({loop: photos.length > 1})
   const [selected, setSelected] = useState(0)
   const [paused, setPaused] = useState(false)
@@ -40,7 +42,7 @@ export default function UltraTechSection() {
     else carousel?.scrollNext()
   }
 
-  return <section className="bg-gradient-to-r from-[#F5C518] to-[#D6A317] py-12 text-[#162C65] sm:py-16" aria-labelledby="ultratech-heading">
+  return <section ref={section} className="bg-gradient-to-r from-[#F5C518] to-[#D6A317] py-12 text-[#162C65] sm:py-16" aria-labelledby="ultratech-heading">
     <div className="container-responsive">
       <div className="grid items-center gap-8 lg:grid-cols-2 lg:gap-10">
         <div className="order-2 lg:order-1">
@@ -49,7 +51,7 @@ export default function UltraTechSection() {
           <p className="mt-5 max-w-xl text-lg leading-8">Authorised Dealer of Non-Trade UltraTech Grey Cement & RMC for Projects Across India</p>
           <ul className="mt-5 space-y-3">{benefits.map(item => <li key={item} className="flex items-center gap-3 text-base font-semibold"><span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#162C65] text-white"><Check size={15} aria-hidden="true"/></span>{item}</li>)}</ul>
           <p className="mt-4 text-sm leading-6">Availability, freight and RMC plant serviceability are confirmed for each project.</p>
-          <Link href="/services/cement-rmc#quote" className="mt-7 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#162C65] px-5 py-3 font-bold text-white hover:bg-[#243E83]">Get UltraTech Quote <ArrowUpRight size={18} aria-hidden="true"/></Link>
+          <Link href="/categories/cement#quote" className="mt-7 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#162C65] px-5 py-3 font-bold text-white hover:bg-[#243E83]">Get UltraTech Quote <ArrowUpRight size={18} aria-hidden="true"/></Link>
         </div>
         <div className="relative order-1 pb-20 pr-3 sm:pr-6 lg:order-2">
           <div className="relative overflow-hidden rounded-2xl bg-white shadow-2xl sm:rounded-3xl" role="region" aria-roledescription="carousel" aria-label="UltraTech Cement Photos" onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)} onFocusCapture={() => setFocused(true)} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) setFocused(false) }}>

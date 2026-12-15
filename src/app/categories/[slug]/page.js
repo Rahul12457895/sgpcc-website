@@ -1,5 +1,5 @@
-import BrandGrid from '@/components/BrandGrid'
-import {brands} from '@/content/brands'
+import {brandDirectory as brands} from '@/lib/catalogue'
+import {allProducts} from '@/content/products'
 import Link from 'next/link'
 import {notFound} from 'next/navigation'
 import config from '@/content/site.config'
@@ -9,7 +9,7 @@ import Hero, {CTAStrip} from '@/components/catalogue/Hero'
 import CategoryProducts from '@/components/catalogue/CategoryProducts'
 import ProductListSchema from '@/components/catalogue/ProductListSchema'
 import ServiceCard from '@/components/ServiceCard'
-import CategoryPhoto, {hasCategoryPhoto} from '@/components/CategoryPhoto'
+import CategoryPhoto from '@/components/CategoryPhoto'
 
 export const dynamicParams = false
 
@@ -19,8 +19,8 @@ export async function generateMetadata({ params }) {
   const s = getService(slug)
   if (!s) return {}
   const {seoTitle:title,seoDescription:description}=s
-  const image = hasCategoryPhoto(s) ? s.image : '/og-image.png'
-  const imageAlt = hasCategoryPhoto(s) ? s.imageAlt : 'SGPCC Building Materials'
+  const image = s.image
+  const imageAlt = s.imageAlt
   const url = `${config.siteUrl}${s.href}`
   return {
     title:{absolute:title}, description, alternates:{canonical:url},
@@ -34,29 +34,28 @@ export default async function ServicePage({ params }) {
   if (!service) notFound()
   const pageUrl = `${config.siteUrl}${service.href}`
   const items = catalogue
-    .filter(item => item.service.slug === slug || item.additionalSections?.[slug])
-    .map(item => ({...displayItem(item), section: item.additionalSections?.[slug]}))
-  const enquiryBrands = new Set(brands.filter(b=>b.category===service.category &&
-    !items.some(item=>item.brand===b.slug)).map(b=>b.slug))
+    .filter(item => item.category === slug)
+    .sort((a,b)=>a.partner.order-b.partner.order)
+    .map(displayItem)
+  const enquiries = allProducts.filter(p=>p.category===slug && !p.image)
+    .map(p=>({...p,partner:brands.find(b=>b.slug===p.brand)}))
+    .sort((a,b)=>a.partner.order-b.partner.order)
   const schema = {
-    '@context':'https://schema.org', '@type':'Service', '@id':pageUrl+'#service',
+    '@context':'https://schema.org', '@type':'CollectionPage', '@id':pageUrl+'#service',
     name:service.title, description:service.shortDescription, url:pageUrl,
-    provider:{'@id':config.siteUrl+'/#business'}, areaServed:{'@type':'Country',name:'India'},
+    publisher:{'@id':config.siteUrl+'/#business'}, areaServed:{'@type':'Country',name:'India'},
   }
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/>
     <ProductListSchema items={items} heading="Products in this category"/>
-    <Hero service={service} items={items} fallback={hasCategoryPhoto(service) ? <CategoryPhoto service={service}/> : null}/>
+    <Hero service={service} items={items} fallback={<CategoryPhoto service={service}/>}/>
     <div className="container-responsive py-12 sm:py-16">
-      {items.length>0 && <CategoryProducts key={slug} items={items}/>}
-      {enquiryBrands.size>0 && <div className={items.length ? 'mt-12' : undefined}>
-        <BrandGrid category={service.category} allowed={enquiryBrands} heading="Brands available on enquiry"/>
-      </div>}
+      <CategoryProducts key={slug} items={items} enquiries={enquiries}/>
     </div>
     <CTAStrip subject={service.title}/>
     <nav aria-labelledby="other-categories" className="container-responsive py-12 sm:py-16">
       <h2 id="other-categories" className="mb-6 text-3xl font-extrabold text-ink">Other categories</h2>
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {allServices.filter(s=>s.slug!==slug).map(s=><ServiceCard key={s.slug} service={s}/>)}
       </div>
       <div className="mt-6 flex flex-wrap gap-5 font-bold text-brand-maroon">
