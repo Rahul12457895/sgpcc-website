@@ -1,3 +1,4 @@
+import Script from 'next/script'
 import {Source_Sans_3,Manrope} from 'next/font/google'
 import {brands} from '@/content/brands'
 import config, {branchName} from '@/content/site.config'
@@ -61,4 +62,8 @@ const websiteSchema = {
  '@context':'https://schema.org','@type':'WebSite',name:'SGPCC Building Materials',url:config.siteUrl,
  potentialAction:{'@type':'SearchAction',target:'https://sgpcc.in/search?q={search_term_string}','query-input':'required name=search_term_string'},
 }
-export default function RootLayout({children}){return <html lang="en-IN"><body className={`${bodyFont.variable} ${headingFont.variable} bg-canvas text-ink antialiased`}><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(businessSchema).replace(/</g,'\\u003c')}}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(websiteSchema)}}/><MotionProvider><Header/><main id="main-content" className="min-h-[calc(100vh-76px)]">{children}</main><Footer/><MobileActions/></MotionProvider></body></html>}
+export default function RootLayout({children}){return <html lang="en-IN"><body className={`${bodyFont.variable} ${headingFont.variable} bg-canvas text-ink antialiased`}><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(businessSchema).replace(/</g,'\\u003c')}}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(websiteSchema)}}/><MotionProvider><Header/><main id="main-content" className="min-h-[calc(100vh-76px)]">{children}</main><Footer/><MobileActions/></MotionProvider>
+  {process.env.VERCEL === '1' && (
+    <Script src="/_vercel/insights/script.js" strategy="lazyOnload"/>
+  )}
+</body></html>}
