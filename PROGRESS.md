@@ -1,0 +1,15 @@
+# SGPCC local upgrade · 16 December 2026
+
+On sgpcc-full-upgrade, starting from c31f5e2 including the owner's two Beyond/timber additions. No tracked changes on arrival. No push, merge or deployment.
+
+## Baseline and implementation plan
+
+Next.js 16 App Router, static params with a dynamic search page, Tailwind, Vercel project sgpcc-website. The live HTTPS www home returned 200. HTTPS apex and HTTP www reached it in one hop. HTTP apex took two. The first redirect happens before Next at the host. No production changes authorised.
+
+- npm run build, npm run lint and npm run qa:static passed. Playwright against next start passed 82 of 85. Two viewport tests still expected an empty plywood catalogue and one expected an enquiry label despite the two new items.
+- scripts/check-pages.py found 338 unique sitemap paths with titles, descriptions, self canonicals, one H1 and no missing internal page destinations. robots.js allows public pages and lists the sitemap. Existing business, website, FAQ, product, list, service and breadcrumb schemas. Locations are contact/address pages. Supply pages cover procurement, industrial areas and city FAQs.
+- Phase 1. Update app/layout.js, site.config.js, home copy, location labels, QuoteForm.jsx and a shared bulk panel. Keep the WhatsApp draft workflow.
+- Phase 2. Extend content/products.js and lib/catalogue.js with reviewed data. Update products/[slug]/page.js, category and brand lists, HTML links and schema.
+- Phases 3–4. Record official sources and dates per item, use Sika India Chapdur as the worked example and keep unsubstantiated candidates offline.
+- Phase 5. Extend cities.js through regional data, supply/[city], supply/state/[state], industrial-supply-india, services.ts, category routes and sitemap.js.
+- Phase 6. Keep unapproved projects offline. Recheck links, form handoff, layout, tests and production build locally.
