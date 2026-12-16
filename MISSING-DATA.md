@@ -154,3 +154,11 @@ Manufacturer reference https://www.supreme.co.in/
 - Check outstanding sizes, test values and packing against India sheet — Supreme Lifeline C-PVC Pipes and Fittings, Supreme AquaGold uPVC Pipes and Fittings, Supreme SWR Drainage System, Supreme DURABOARDHD100 Expansion Joint Filler, Supreme DURAvapourbarrier, Supreme uPVC High Pressure Pipes – ASTM Threaded, Supreme LifelinePlus CPVC Hot & Cold Water System (IPS), Supreme Indo Green PPR Pipes – Hot & Cold Water, Supreme Silbond Solvent Cement, Supreme uPVC Pressure Pipes & Fittings, Supreme FlameGuard CPVC Fire Sprinkler System, Supreme Serene – PP Low Noise Drainage System, Supreme Skyrise Low Noise SWR Drainage, Supreme Nu-Drain Readymade Inspection Chambers, Supreme Ultra Manhole Chambers, Supreme UltraGard Composite Manhole Covers & Gratings, Supreme Safegard Plastic Septic Tanks, Supreme Siltank Overhead & Loft Water Tanks, Supreme Amrutam Underground Water Tanks, Supreme PVC Column Pipes for Submersible Pumps, Supreme Casing Pipes, Supreme Rainbow Rainwater Gutter System, Supreme Cableshield Electrical Conduit Pipes
 - Exact model or India data sheet still needed — Supreme Silpaulin HDPE Construction Sheet (Underlay / Polythene Sheet), Supreme PVC Drain Pipe – Structured Wall
 - Model text located. Confirm variant and outstanding technical fields — Supreme HDPE Pipes
+
+### Kryton 
+
+Manufacturer reference https://www.kryton.in/ 
+
+- Check outstanding sizes, test values and packing against India sheet — Krystol Internal Membrane (KIM), Krystol T1, Krystol Plug, Kryton Hard-Cem, Kryton KMA, Krystol Broadcast
+- Exact model or India data sheet still needed — Kryton Con-Fume, Kryton Hydrostop Sealer, Krystol Leak Repair Kit, Krystol Repair Grout, Kryton Krystol Waterstop System, Krystol Waterstop Treatment
+- Model text located. Confirm variant and outstanding technical fields — Krystol Waterstop Grout
