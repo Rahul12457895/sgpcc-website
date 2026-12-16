@@ -1484,5 +1484,43 @@
     "sourceCheckedOn": "2026-12-16",
     "officialSourceUrl": "https://www.jswneosteel.in/products/jsw-neostrands-lrpc",
     "specifications": []
+  },
+  "jindal-panther-wire-mesh": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.jindalpanther.com/welded-wiremesh",
+    "specifications": []
+  },
+  "jindal-panther-binding-wire": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.jindalpanther.com/binding-wire",
+    "specifications": [
+      [
+        "Diameters",
+        "0.61, 0.71, 0.91 and 2.00 mm"
+      ],
+      [
+        "Packaging",
+        "25 kg bundles or 5 kg packs in a 30 kg bundle"
+      ]
+    ]
+  },
+  "jindal-panther-tmt": {
+    "officialSourceUrl": "https://www.jindalpanther.com/tmt-bar",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Range",
+        "6–50 mm"
+      ],
+      [
+        "Grades",
+        "Fe 500D, Fe 550D, Fe 600 and CRS"
+      ]
+    ]
+  },
+  "jindal-panther-cut-bend": {
+    "officialSourceUrl": "https://www.jindalpanther.com/cut-and-bend-rebar",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
   }
 }
