@@ -3701,5 +3701,178 @@
     ],
     "hidden": false,
     "availability": "Availability confirmed on enquiry"
+  },
+  {
+    "name": "Emcekrete",
+    "slug": "mc-bauchemie-emcekrete",
+    "brand": "mc-bauchemie",
+    "category": "grouts-repair",
+    "group": "Precision grouts",
+    "type": "Precision grouts",
+    "description": "A cement-based grout that flows under machine bases and compensates for shrinkage as it sets.",
+    "uses": [
+      "Machine foundations",
+      "Rigid precast joints"
+    ],
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.mc-bauchemie.in/products/grouts/universal-grouts/emcekrete.html",
+    "datasheetUrl": "https://www.mc-bauchemie.in/assets/downloads/products/en-IN/technical_datasheet/Emcekrete_IN_IN_EN_TDS.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Form",
+        "Grey powder"
+      ],
+      [
+        "Pack",
+        "30 kg sack"
+      ],
+      [
+        "Water per sack",
+        "3.6–4.2 L"
+      ],
+      [
+        "Application temperature",
+        "5–35 °C for air and substrate"
+      ],
+      [
+        "Grout height",
+        "Over 15 mm and under 100 mm"
+      ],
+      [
+        "Working time",
+        "60 minutes at 5 °C"
+      ],
+      [
+        "Maximum grain size",
+        "About 4.75 mm"
+      ],
+      [
+        "Wet bulk density",
+        "About 2.3 g/cm³"
+      ],
+      [
+        "Compressive strength",
+        "20 N/mm² at 24 h, 35 at 72 h, 45 at 7 days and 50 at 28 days",
+        "ASTM C109/109M:2016a"
+      ],
+      [
+        "Slump flow",
+        "At least 210 mm",
+        "EN 445 spread method"
+      ],
+      [
+        "Storage",
+        "At least six months unopened in cool, dry conditions"
+      ]
+    ],
+    "coverage": [
+      [
+        "Calculated yield",
+        "About 14.5 L per sack"
+      ]
+    ],
+    "steps": [
+      "Prepare the substrate and pre-wet it for 24 hours.",
+      "Install rigid, leakproof forms before mixing with the specified water.",
+      "Follow the manufacturer’s placing and curing instructions for the application."
+    ],
+    "limits": "Review the India sheet for restrictions involving galvanised steel outdoors."
+  },
+  {
+    "name": "MC-PowerFlow 2239",
+    "slug": "mc-bauchemie-mc-powerflow-2239",
+    "brand": "mc-bauchemie",
+    "category": "admixtures-curing",
+    "group": "Superplasticisers",
+    "type": "Superplasticisers",
+    "description": "A water-reducing admixture that helps concrete flow into congested sections. Confirm the addition rate in trials with the actual cement.",
+    "uses": [
+      "Precast production",
+      "Self-compacting concrete"
+    ],
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.mc-bauchemie.in/products/admixtures-and-additives/superplasticizers/mc-powerflow-2239.html",
+    "datasheetUrl": "https://www.mc-bauchemie.in/assets/downloads/products/en-IN/technical_datasheet/MC-PowerFlow%202239%20-%20TDS.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Base",
+        "Polycarboxylate ether"
+      ],
+      [
+        "Packaging",
+        "30 kg cans or 250 kg barrels"
+      ],
+      [
+        "Density",
+        "About 1.05 kg/dm³"
+      ],
+      [
+        "Shelf life",
+        "12 months from manufacture"
+      ],
+      [
+        "Storage",
+        "Keep sealed and protect from rain, sun, heat and frost"
+      ]
+    ]
+  },
+  {
+    "name": "MC-Proof one",
+    "slug": "mc-bauchemie-mc-proof-one",
+    "brand": "mc-bauchemie",
+    "category": "waterproofing",
+    "group": "Building waterproofing",
+    "type": "Building waterproofing",
+    "description": "A flexible coating for new waterproofing and refurbishment. Its elastomer hybrid bridges small cracks in the substrate.",
+    "uses": [
+      "Building waterproofing",
+      "Refurbishment of existing waterproof layers"
+    ],
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.mc-bauchemie.in/products/masonry-systems/masonry-waterproofing/mc-proof-one.html",
+    "datasheetUrl": "",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Components",
+        "Two"
+      ],
+      [
+        "Base",
+        "Bitumen-free elastomer hybrid"
+      ],
+      [
+        "Crack bridging",
+        "Up to 2 mm"
+      ],
+      [
+        "Application",
+        "By hand"
+      ],
+      [
+        "Solvent content",
+        "Solvent-free"
+      ]
+    ]
   }
 ]
