@@ -1621,5 +1621,21 @@
     "specifications": [],
     "name": "Prime Gold TMT Bars",
     "sizes": []
+  },
+  "gspl-tmt-bars": {
+    "officialSourceUrl": "https://geetaisteels.com/",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Product",
+        "GSPL TMT TMX"
+      ],
+      [
+        "Diameter range",
+        "8–32 mm"
+      ]
+    ],
+    "name": "GSPL TMT Bars",
+    "sizes": []
   }
 }

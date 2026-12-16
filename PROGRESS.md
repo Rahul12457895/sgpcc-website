@@ -37,3 +37,4 @@ Checked counts include source searches with no exact match and Appendix A overla
 | Rathi | 1 | 1 | 1 | 1 | 0 |
 | Rapid | 1 | 1 | 1 | 1 | 0 |
 | Prime Gold | 1 | 1 | 1 | 0 | 1 |
+| GSPL | 1 | 1 | 1 | 0 | 1 |
