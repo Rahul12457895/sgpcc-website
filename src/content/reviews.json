@@ -1430,5 +1430,59 @@
         "GFX coating"
       ]
     ]
+  },
+  "jsw-neosteel-550d": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.jswneosteel.in/products/jsw-neosteel-550-d",
+    "specifications": [
+      [
+        "Grade",
+        "Fe 550D"
+      ]
+    ]
+  },
+  "jsw-neosteel-eds": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.jswneosteel.in/products/jsw-neosteel-eds",
+    "specifications": [
+      [
+        "Grade",
+        "Fe 550D"
+      ],
+      [
+        "Reference",
+        "IS 1786:2008"
+      ]
+    ]
+  },
+  "jsw-neosteel-600": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.jswneosteel.in/products/jsw-neosteel-600",
+    "specifications": []
+  },
+  "jsw-neosteel-crs": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.jswneosteel.in/products/jsw-neosteel-crs",
+    "specifications": [
+      [
+        "Grades",
+        "Fe 500D CRS, Fe 550D CRS, Fe 600 CRS and Fe 650 CRS"
+      ]
+    ]
+  },
+  "jsw-neosteel-fastbuild": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.jswneosteel.in/products/jsw-neosteel-fastbuild",
+    "specifications": [
+      [
+        "Grades",
+        "Fe 500D and Fe 550D"
+      ]
+    ]
+  },
+  "jsw-neostrands": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.jswneosteel.in/products/jsw-neostrands-lrpc",
+    "specifications": []
   }
 }

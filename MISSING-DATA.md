@@ -85,3 +85,9 @@ Manufacturer reference https://www.sgpcc.in/
 Manufacturer reference https://tatatiscon.co.in/ 
 
 - Check outstanding sizes, test values and packing against India sheet — Tata Tiscon 550SD TMT Rebar, Tata Tiscon CRS550D, Tata Tiscon Superlinks, Tata Tiscon GFX Superlinks
+
+### JSW 
+
+Manufacturer reference https://www.jswneosteel.in/ 
+
+- Check outstanding sizes, test values and packing against India sheet — JSW Neosteel 550D, JSW Neosteel EDS, JSW Neosteel 600, JSW Neosteel CRS, JSW Neosteel Fastbuild, JSW Neostrands
