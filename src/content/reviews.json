@@ -2365,5 +2365,44 @@
         "IS 15328"
       ]
     ]
+  },
+  "birla-white-white-cement": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.birlawhite.com/en/products/white-cement",
+    "specifications": [
+      [
+        "Packaging",
+        "1 kg, 5 kg, 25 kg and 50 kg"
+      ]
+    ]
+  },
+  "birla-white-wall-putty": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.birlawhite.com/en/products/wall-putty/wallcare-putty",
+    "specifications": []
+  },
+  "birla-white-textures": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.birlawhite.com/en/products/textures",
+    "specifications": [
+      [
+        "Finishes",
+        "Trowel and roller"
+      ],
+      [
+        "Packaging",
+        "20 kg and 25 kg"
+      ]
+    ]
+  },
+  "birla-white-activcoat-interior": {
+    "officialSourceUrl": "https://www.birlawhite.com/en/products/primer",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "birla-white-activcoat-exterior": {
+    "officialSourceUrl": "https://www.birlawhite.com/en/products/primer",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
   }
 }

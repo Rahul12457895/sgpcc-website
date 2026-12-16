@@ -168,3 +168,10 @@ Manufacturer reference https://www.kryton.in/
 Manufacturer reference https://www.finolexpipes.com/ 
 
 - Check outstanding sizes, test values and packing against India sheet — Finolex CPVC Pipes and Fittings, Finolex uPVC ASTM Pipes and Fittings, Finolex SWR Pipes and Fittings, Finolex PVC-U Column Pipes, Finolex PVC-U Agriculture Pipes and Fittings, Finolex Sewerage Pipes, Finolex Solvent Cement, Lubricant & Primer, Finolex Casing Pipes
+
+### Birla White 
+
+Manufacturer reference https://www.birlawhite.com/en/ 
+
+- Check outstanding sizes, test values and packing against India sheet — Birla White Cement, Birla White WallCare Putty, Birla White ActivCoat Interior Primer, Birla White ActivCoat Exterior Primer, Birla White Textura
+- Product listed. Obtain product-specific technical sheet — Birla White Ever White Cement Wash
