@@ -18,5 +18,941 @@
   "ultratech-rmc-standard": {
     "sourceCheckedOn": "2026-12-16",
     "officialSourceUrl": "https://www.ultratechcement.com/products/ready-mixed-concrete"
+  },
+  "sika-anchorfix-3030": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/anchoring-fixing/sika-anchorfix-3030.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/i/sika_anchorfix_-3030.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy resin"
+      ],
+      [
+        "Packaging",
+        "385 ml dual cartridge"
+      ],
+      [
+        "Shelf life",
+        "24 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Layer thickness",
+        "~8 mm max"
+      ],
+      [
+        "Storage temperature",
+        "+10 °C to +25 °C"
+      ]
+    ]
+  },
+  "sika-sikadur-20-crack-seal": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-repair/crack-repair/sikadur-20-crackseal.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/5/sikadur-20-crackseal.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy resin"
+      ],
+      [
+        "Colour",
+        "Yellowish"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~1.05 kg/L (Part A+B mixed)"
+      ]
+    ]
+  },
+  "sika-latex-super": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/repair-mortars/additives-for-mortars/sikalatex-super.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/7/sikalatex-super.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Styrene butadiene rubber emulsion"
+      ],
+      [
+        "Packaging",
+        "1 kg, 5 kg, 10 kg, 20 kg, 50 kg container"
+      ],
+      [
+        "Appearance / Colour",
+        "Liquid / Milky white"
+      ],
+      [
+        "Shelf life",
+        "18 months from date of production (see storage requirements)"
+      ],
+      [
+        "pH-value",
+        "8 ± 1"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max."
+      ]
+    ]
+  },
+  "sika-latex-power": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/repair-mortars/additives-for-mortars/sikalatex-power.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/2/sikalatex_power.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Styrene butadiene rubber (latex) emulsion"
+      ],
+      [
+        "Packaging",
+        "250 g, 500 g, 1 kg, 5 kg, 10 kg, 20 kg, 50 kg, 100 kg container"
+      ],
+      [
+        "Appearance / Colour",
+        "Liquid / Milky white"
+      ],
+      [
+        "Shelf life",
+        "18 months from date of production (see storage requirements)"
+      ],
+      [
+        "pH-value",
+        "8 ± 1"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max."
+      ]
+    ]
+  },
+  "sika-107-seal-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/waterproofing-systems/waterproofing-mortar/sikatop-107-sealplusin.html",
+    "datasheetUrl": "https://ind.sika.com/dms/getdocument.get/a95b7f0c-15f3-434b-800f-2ef904dbfe07/sikatop-107-sealplusin.pdf"
+  },
+  "sika-108-water-plug": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/waterproofing-systems/waterproofing-mortar/sika-monotop-108waterplugin.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/r/sika-monotop-108waterplugin.pdf"
+  },
+  "sika-cemcrete": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/waterproofing-systems/waterproofing-polymeradmixture/sika-cemcrete.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/o/sika_cemcrete.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Acrylic polymer and special additives"
+      ],
+      [
+        "Packaging",
+        "1 kg, 5 kg, 20 kg, 50 kg, 200 kg container"
+      ],
+      [
+        "Appearance / Colour",
+        "Liquid / Milky white"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~1.04 kg/L at +27 °C"
+      ],
+      [
+        "pH-value",
+        "~8"
+      ],
+      [
+        "Ambient air temperature",
+        "+10 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10 °C min. / +40 °C max."
+      ]
+    ]
+  },
+  "sika-coolcoat": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/roofing-systems/cool-roof/sika-coolcoat.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/8/sika_coolcoat.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Acrylic polymer dispersion"
+      ],
+      [
+        "Packaging",
+        "Sika® CoolCoat :10 kg x 1, 5kgx 2, 2kgx 2"
+      ],
+      [
+        "Colour",
+        "White & Grey Shade."
+      ],
+      [
+        "Density",
+        "~ 1.35 kg/l @ 27°C"
+      ],
+      [
+        "Ambient air temperature",
+        "+10 °C min/ +45 °C max"
+      ],
+      [
+        "Substrate temperature",
+        "+10 °C min/ +45 °C max"
+      ]
+    ]
+  },
+  "sika-coolcoat-primer": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/roofing-systems/cool-roof/sika-coolcoat-primer.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/k/sika_coolcoat_primer.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "1 kg X 2 and 2kg X 2 Pack"
+      ],
+      [
+        "Appearance / Colour",
+        "White Emulsion, Colourless after drying"
+      ],
+      [
+        "Density",
+        "1.05 kg/l"
+      ],
+      [
+        "Ambient air temperature",
+        "+ 8 °C min / + 45 °C min"
+      ],
+      [
+        "Substrate temperature",
+        "+ 8 °C min / + 45 °C min"
+      ]
+    ]
+  },
+  "sika-sikaflex-construction-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/joint-sealing/building-envelopesealants/sikaflex-construction.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/u/sikaflex_construction.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Sika i-Cure® polyurethane"
+      ],
+      [
+        "Packaging",
+        "300 ml cartridge"
+      ],
+      [
+        "Shelf life",
+        "15 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "(1.4 ± 0.1) kg/l"
+      ],
+      [
+        "Product declaration",
+        "EN 15651-1:2012"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +30 °C"
+      ]
+    ]
+  },
+  "sika-boom": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/joint-sealing/interior-joint-sealing/sika-boom.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/3/sika_boom_.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "1-Component polyurethane"
+      ],
+      [
+        "Packaging",
+        "250 ml can with rubber valve, 20 cans per box"
+      ],
+      [
+        "Colour",
+        "Light yellow"
+      ],
+      [
+        "Density",
+        "~20 kg/m3"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +25 °C"
+      ]
+    ]
+  },
+  "sika-sikaflex-pro-3": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/joint-sealing/floor-road-jointsealant/sikaflex-pro-3.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/7/sikaflex_pro-3.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Polyurethane i-Cure® Technology"
+      ],
+      [
+        "Packaging",
+        "300 ml cartridge"
+      ],
+      [
+        "Colour",
+        "Concrete grey"
+      ],
+      [
+        "Shelf life",
+        "15 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~1.35 kg/L"
+      ],
+      [
+        "Product declaration",
+        "EN 15651-4: PW EXT-INT CC 25 HM"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max. Minimum +3 °C above dew point temperature"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +25 °C"
+      ]
+    ]
+  },
+  "sika-multiseal-ap": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/joint-sealing/tapes-and-other-accessories/sika-multiseal-ap.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/b/sika-multiseal-ap.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Rubber modified bituminous tape"
+      ],
+      [
+        "Appearance / Colour",
+        "Matt grey, Terracotta"
+      ],
+      [
+        "Shelf life",
+        "24 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +45 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +45 °C max. Min. 3 °C above dew point temperature"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +25 °C"
+      ]
+    ]
+  },
+  "sika-sikasil-multiplus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/joint-sealing/tapes-and-other-accessories/sikasil-multiplus-t.html"
+  },
+  "sika-multiseal-t": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/joint-sealing/tapes-and-other-accessories/sika-multiseal-t.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/9/sika_multiseal_t.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified bitumen and aluminium film"
+      ],
+      [
+        "Appearance / Colour",
+        "Top (aluminium film side)"
+      ],
+      [
+        "Shelf life",
+        "24 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +25 °C"
+      ]
+    ]
+  },
+  "sika-bond-124-instant-nails": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/joint-sealing/bonding/sikabond-124-instantnails.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/p/sikabond-124-instantnails.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Synthetic rubber"
+      ],
+      [
+        "Packaging",
+        "333 g cartridge, 12 cartridges per box"
+      ],
+      [
+        "Colour",
+        "Wood Brown"
+      ],
+      [
+        "Shelf life",
+        "18 months from the date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~1.20 kg/L"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +30 °C"
+      ]
+    ]
+  },
+  "sika-sikaflex-11-fc-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/joint-sealing/bonding/1671.html",
+    "datasheetUrl": "https://ind.sika.com/dms/getdocument.get/82399958-a00a-4f28-aba2-3c2f08b04c4f/sikaflex_-11_fc_.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "i -Cure technology polyurethane"
+      ],
+      [
+        "Packaging",
+        "300 ml cartridge"
+      ],
+      [
+        "Colour",
+        "concrete grey"
+      ],
+      [
+        "Shelf life",
+        "15 months from the date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~1.35 kg/L"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max. Minimum +3 °C above dew point temperature"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +25 °C"
+      ]
+    ]
+  },
+  "sika-107-seal": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/waterproofing-systems/waterproofing-mortar/sikatop-107-sealin.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/p/sikatop_seal-107in.pdf",
+    "specifications": [
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+10 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10 °C min. / +40 °C max."
+      ]
+    ]
+  },
+  "sika-sikament-2004-ns": {
+    "name": "Sikament-2004 NS",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "Sikament-2004 NS uses modified napthalene formaldehyde sulphonate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sika-sikament-2004-ns",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified Napthalene Formaldehyde Sulphonate"
+      ],
+      [
+        "Packaging",
+        "275 kg/ Bulk supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Dark Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.18 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/k/sikament_-2004_ns.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  "sika-viscocrete-20-he": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/water-reducers/sika-viscocrete-20he.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/i/sika_viscocrete_-20he.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Aqueous solution of modified polycarboxylates"
+      ],
+      [
+        "Packaging",
+        "255 Kg Drum"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~1,09 kg/l at +20 °C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10 °C to +40 °C"
+      ]
+    ]
+  },
+  "sika-grout-214-in": {
+    "name": "SikaGrout-214 IN",
+    "group": "High-strength non-shrink precision grout",
+    "type": "High-strength non-shrink precision grout",
+    "description": "SikaGrout-214 IN is a high-strength non-shrink precision grout. Its project applications include bearing seats and machine bases.",
+    "uses": [
+      "Bearing seats and machine bases"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sika-grout-214-in",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Portland cement, special additives and aggregates"
+      ],
+      [
+        "Packaging",
+        "30 kg bag"
+      ],
+      [
+        "Appearance / Colour",
+        "Grey powder"
+      ],
+      [
+        "Shelf life",
+        "6 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "Mixed density : 2.15 kg/L"
+      ],
+      [
+        "Maximum grain size",
+        "Dmax: 2.36 mm"
+      ],
+      [
+        "Product declaration",
+        "ASTM C1107"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Layer thickness",
+        "100 mm max."
+      ],
+      [
+        "Mixing ratio",
+        "Application"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/cementitious-grouting.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/2/sikagrout_-214_in.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  "sika-chapdur-in": {
+    "name": "Sika Chapdur (IN) Floor Hardener",
+    "group": "Floor hardeners",
+    "type": "Floor hardeners",
+    "description": "Spread this non-metallic dry shake over fresh concrete and trowel it into the slab. It produces a harder wearing surface that sheds less dust.",
+    "uses": [
+      "Warehouses and factories",
+      "Parking areas, garages and service stations",
+      "Shopping malls and public spaces"
+    ],
+    "category": "industrial-flooring",
+    "brand": "sika",
+    "slug": "sika-chapdur-in",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Type",
+        "Non-metallic mineral dry shake floor hardener"
+      ],
+      [
+        "Packaging",
+        "30 kg bag"
+      ],
+      [
+        "Colour",
+        "Natural concrete grey"
+      ],
+      [
+        "Bulk density",
+        "1.5 ± 0.1 kg/L at 27 °C"
+      ],
+      [
+        "Compressive strength",
+        "At least 70 N/mm²",
+        "IS 4031 Part 6"
+      ],
+      [
+        "Abrasion resistance",
+        "About 1.70 mm wear loss",
+        "IS 1237"
+      ],
+      [
+        "Surface hardness",
+        "8 to 9 Mohs",
+        "IS 13630 Part 13"
+      ],
+      [
+        "Application temperature",
+        "+5 °C to +35 °C"
+      ],
+      [
+        "Shelf life",
+        "12 months from production in the sealed original pack"
+      ],
+      [
+        "Storage",
+        "Dry, between +10 °C and +30 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/flooring/concrete-floor-screed.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/p/sika_chapdur_in_.pdf",
+    "seoName": "Sika Chapdur Floor Hardener",
+    "metaDescription": "Bulk Sika Chapdur (IN) non-metallic dry shake floor hardener in 30 kg bags for warehouses, factories and parking areas. Request a project quote from SGPCC.",
+    "coverage": [
+      [
+        "Light duty",
+        "3.5 to 4.0 kg/m²",
+        "117 to 134 bags of 30 kg per 1,000 m²"
+      ],
+      [
+        "Medium duty",
+        "4.5 to 5.0 kg/m²",
+        "150 to 167 bags of 30 kg per 1,000 m²"
+      ],
+      [
+        "Heavy duty",
+        "5.5 to 6.0 kg/m²",
+        "184 to 200 bags of 30 kg per 1,000 m²"
+      ]
+    ],
+    "coverageNote": "Bag counts are calculated from the data sheet consumption and rounded up, without wastage. Confirm the rate with your project engineer.",
+    "steps": [
+      "Allow bleed water to evaporate or remove it.",
+      "Distribute about 60% evenly and work it in.",
+      "Repeat with the remaining 40%.",
+      "Finish with a hand or power trowel.",
+      "Begin curing immediately."
+    ],
+    "limits": "For experienced professionals. Avoid air-entrained concrete and strong winds. Never wet the treated surface. Slight colour differences are normal.",
+    "quoteDetails": "floor area in m², duty level and concrete pour schedule",
+    "faqs": [
+      [
+        "How many bags are needed for 1,000 m²?",
+        "For medium duty at 4.5 to 5.0 kg/m², allow 150 to 167 bags before wastage."
+      ],
+      [
+        "Can it be used on an old concrete floor?",
+        "This dry shake needs fresh concrete. For an existing floor ask about a repair or coating system."
+      ]
+    ],
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  "sika-antisol-a4": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/concrete-essentials/curing-compounds/sika-antisol-a-4.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/2/sika_antisol_a-4.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Water-dispersed, acrylic copolymer"
+      ],
+      [
+        "Packaging",
+        "230kg"
+      ],
+      [
+        "Appearance / Colour",
+        "Milky white liquid"
+      ],
+      [
+        "Density",
+        "~ 1.01 kg/l @ 25°C"
+      ]
+    ]
+  },
+  "sika-separol": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/concrete-essentials/mould-release-agents/sika-separol.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/h/sika_separol_.pdf",
+    "specifications": [
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~0,830 kg/l at 25°C"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +40 °C"
+      ]
+    ]
+  },
+  "sika-proof-312": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/waterproofing-systems/preformed-membrane/sikaproof-312-hdpesgin.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/e/sikaproof-312-hdpesgin.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "HDPE sheet membrane with adhesive layer and sand topping"
+      ],
+      [
+        "Appearance / Colour",
+        "HDPE side"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max"
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +30 °C"
+      ]
+    ]
+  },
+  "sika-ucrete-ud-200": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/dms/getdocument.get/44a9f15b-18d0-4059-87a8-39a8361ca5e9/pds-sika-ucrete-ud200.pdf",
+    "datasheetUrl": "https://ind.sika.com/dms/getdocument.get/44a9f15b-18d0-4059-87a8-39a8361ca5e9/pds-sika-ucrete-ud200.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Water-based polyurethane cement hybrid"
+      ],
+      [
+        "Layer thickness",
+        "~6–12 mm"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +30 °C"
+      ]
+    ]
+  },
+  "sika-raintite": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/waterproofing-systems/waterproofing-polymeradmixture/sika-raintite-i.html",
+    "datasheetUrl": "https://ind.sika.com/dms/getdocument.get/5134e409-c54f-4409-9d00-9e1a7f510117/sika_raintite_i.pdf"
+  },
+  "sika-rustoff-100": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-protection/reinforcement-corrosionprotection/sika-rustoff-100.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/x/sika_rustoff-100.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "0.250 kg, 1 kg, 20 kg container"
+      ],
+      [
+        "Appearance / Colour",
+        "Clear liquid"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~1.17 kg/L at +30 °C"
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +50 °C max."
+      ]
+    ]
+  },
+  "sika-top-122-hs": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/repair-mortars/cementitious-mortars/sikatop-122-hs.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/8/sikatop_-122_hs.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "30 kg Bag"
+      ],
+      [
+        "Appearance / Colour",
+        "Grey Powder"
+      ],
+      [
+        "Bulk density",
+        "~ 1.3 kg/l @ 27 °C"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min/ +40 °C max"
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min/ +40 °C max"
+      ],
+      [
+        "Storage temperature",
+        "+5°C to +40°C"
+      ]
+    ]
+  },
+  "sika-hibond": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/structural-bonding/epoxy-bonding-agent/sika-hibond.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/x/sika_hibond.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Chemical Base : Epoxy"
+      ],
+      [
+        "Packaging",
+        "600g System"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "Mixed Density 1.68 kg/l at 30ºC"
+      ],
+      [
+        "Storage temperature",
+        "+5°C to +40°C"
+      ]
+    ]
   }
 }

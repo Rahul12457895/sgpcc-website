@@ -282,5 +282,3113 @@
       "/images/categories/bekaert-floor.jpg"
     ],
     "hidden": false
+  },
+  {
+    "name": "Sikafloor CureHard-24",
+    "group": "Sodium silicate surface hardener and densifier",
+    "type": "Sodium silicate surface hardener and densifier",
+    "description": "Sikafloor CureHard-24 is a sodium silicate surface hardener and densifier. Its project applications include dust control on horizontal concrete.",
+    "uses": [
+      "Dust control on horizontal concrete"
+    ],
+    "category": "industrial-flooring",
+    "brand": "sika",
+    "slug": "sikafloor-curehard-24",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Sodium silicate water dilution"
+      ],
+      [
+        "Packaging",
+        "10 kg container"
+      ],
+      [
+        "Appearance / Colour",
+        "Clear liquid"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~1.15 kg/L (at +27 °C)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +35 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +35 °C max."
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/flooring/concrete-floor-screed.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/j/sikafloor_curehard-24.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikafloor SynTop-410",
+    "group": "Non-metallic dry shake hardener",
+    "type": "Non-metallic dry shake hardener",
+    "description": "Sikafloor SynTop-410 is a non-metallic dry shake hardener. Its project applications include factory and workshop floors.",
+    "uses": [
+      "Factory and workshop floors"
+    ],
+    "category": "industrial-flooring",
+    "brand": "sika",
+    "slug": "sikafloor-syntop-410",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Packaging",
+        "25 kg bag"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Bulk density",
+        "1.5 ± 0.1 kg/l at +27 °C"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +35 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +35 °C max."
+      ],
+      [
+        "Storage temperature",
+        "+10 °C to +30 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/flooring.html",
+    "datasheetUrl": "https://ind.sika.com/dms/getdocument.get/50bfff81-c757-46be-bf6f-759079070ce7/pds-sikafloor-syntop-410.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikafloor QuartzTop-100",
+    "group": "Mineral dry shake hardener",
+    "type": "Mineral dry shake hardener",
+    "description": "Sikafloor QuartzTop-100 is a mineral dry shake hardener. Its project applications include light industrial floors.",
+    "uses": [
+      "Light industrial floors"
+    ],
+    "category": "industrial-flooring",
+    "brand": "sika",
+    "slug": "sikafloor-quartztop-100",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Packaging",
+        "25 kg bag."
+      ],
+      [
+        "pH-value",
+        "> 12"
+      ],
+      [
+        "Surface hardness",
+        "7-8"
+      ],
+      [
+        "Storage temperature",
+        "+5°C to +30°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/flooring.html",
+    "datasheetUrl": "https://ind.sika.com/dms/getdocument.get/d4dd9a4f-78c4-4563-8a04-33eb5ec465a8/pds-sikafloor-quartztop-100.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikafloor-290 Primer",
+    "group": "Two-part epoxy primer",
+    "type": "Two-part epoxy primer",
+    "description": "Sikafloor-290 Primer is a two-part epoxy primer. Its project applications include promoting adhesion to new concrete.",
+    "uses": [
+      "Promoting adhesion to new concrete"
+    ],
+    "category": "industrial-flooring",
+    "brand": "sika",
+    "slug": "sikafloor-290-primer",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Density",
+        "Part A:          ~ 1.10 kg/l (at +27°C)"
+      ],
+      [
+        "Ambient air temperature",
+        "+10°C min. / +35°C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10°C min. / +35°C max."
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +35 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/flooring/production-and-processingareas-dryareas.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/t/sikafloor_-290_primer.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikafloor-161 HC",
+    "group": "Epoxy primer and screed binder",
+    "type": "Epoxy primer and screed binder",
+    "description": "Sikafloor-161 HC is an epoxy primer and screed binder. Its project applications include priming concrete and cement screeds.",
+    "uses": [
+      "Priming concrete and cement screeds"
+    ],
+    "category": "industrial-flooring",
+    "brand": "sika",
+    "slug": "sikafloor-161-hc",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy"
+      ],
+      [
+        "Ambient air temperature",
+        "+10 °C min. / +30 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10 °C min. / +30 °C max."
+      ],
+      [
+        "Storage temperature",
+        "+10 °C to +30 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/flooring/production-and-processingareas-dryareas.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/a/sikafloor_-161_hc.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikafloor-390 N",
+    "group": "Crack-bridging, chemical-resistant epoxy coating",
+    "type": "Crack-bridging, chemical-resistant epoxy coating",
+    "description": "Sikafloor-390 N is a crack-bridging, chemical-resistant epoxy coating. Its project applications include sealing concrete floors.",
+    "uses": [
+      "Sealing concrete floors"
+    ],
+    "category": "industrial-flooring",
+    "brand": "sika",
+    "slug": "sikafloor-390-n",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Solvent free epoxy"
+      ],
+      [
+        "Shelf life",
+        "24 months from date of production (see storage requirements)"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +30 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/flooring/production-and-processingareas-dryareas.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/k/sikafloor_-390_n.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikafloor-291",
+    "group": "Three-part self-smoothing epoxy underlay screed",
+    "type": "Three-part self-smoothing epoxy underlay screed",
+    "description": "Sikafloor-291 is a three-part self-smoothing epoxy underlay screed. Its project applications include levelling before resin finishes.",
+    "uses": [
+      "Levelling before resin finishes"
+    ],
+    "category": "industrial-flooring",
+    "brand": "sika",
+    "slug": "sikafloor-291",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Density",
+        "Part A: ~ 1.05 kg/l (at +20°C)"
+      ],
+      [
+        "Ambient air temperature",
+        "+10°C min. / +30°C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10°C min. / +30°C max."
+      ],
+      [
+        "Layer thickness",
+        "1.5 mm min. / 3.0 mm max."
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +35 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/flooring/production-and-processingareas-dryareas.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/m/sikafloor_-291.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikafloor-264 HC N",
+    "group": "Self-smoothing epoxy flooring and coating resin",
+    "type": "Self-smoothing epoxy flooring and coating resin",
+    "description": "Sikafloor-264 HC N is a self-smoothing epoxy flooring and coating resin. Its project applications include coating cement-based industrial floors.",
+    "uses": [
+      "Coating cement-based industrial floors"
+    ],
+    "category": "industrial-flooring",
+    "brand": "sika",
+    "slug": "sikafloor-264-hc-n",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+10 °C min. / +35 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10 °C min. / +35 °C max."
+      ],
+      [
+        "Storage temperature",
+        "+10 °C to +30 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/flooring/production-and-processingareas-dryareas.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/l/sikafloor_-264_hcn.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikafloor-315",
+    "group": "Abrasion-resistant polyurethane seal coat",
+    "type": "Abrasion-resistant polyurethane seal coat",
+    "description": "Sikafloor-315 is an abrasion-resistant polyurethane seal coat. Its project applications include sealing Sikafloor finishes.",
+    "uses": [
+      "Sealing Sikafloor finishes"
+    ],
+    "category": "industrial-flooring",
+    "brand": "sika",
+    "slug": "sikafloor-315",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "PUR"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+10°C min. / +30°C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10°C min. / +30°C max."
+      ],
+      [
+        "Storage temperature",
+        "+5°C to +30°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/flooring/production-and-processingareas-dryareas.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/m/sikafloor_-315.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikafloor-80 EpoCem Primer",
+    "group": "Water-based epoxy primer",
+    "type": "Water-based epoxy primer",
+    "description": "Sikafloor-80 EpoCem Primer is a water-based epoxy primer. Its project applications include preparing concrete for subsequent layers.",
+    "uses": [
+      "Preparing concrete for subsequent layers"
+    ],
+    "category": "industrial-flooring",
+    "brand": "sika",
+    "slug": "sikafloor-80-epocem-primer",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Water based epoxy"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+10 °C min. / +35 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10 °C min. / +35 °C max."
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +30 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/flooring/production-and-processingareas-extremeexposure.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/0/sikafloor_-80_epocemprimer.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikafloor-81 EpoCem",
+    "group": "Epoxy-cement screed, 1.5 to 3 mm",
+    "type": "Epoxy-cement screed, 1.5 to 3 mm",
+    "description": "Sikafloor-81 EpoCem is an epoxy-cement screed, 1.5 to 3 mm. Its project applications include interior industrial flooring.",
+    "uses": [
+      "Interior industrial flooring"
+    ],
+    "category": "industrial-flooring",
+    "brand": "sika",
+    "slug": "sikafloor-81-epocem",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy modified cementitious mortar"
+      ],
+      [
+        "Packaging",
+        "Pre-batched 21 kg × 2 units."
+      ],
+      [
+        "Appearance / Colour",
+        "Final floor appearance: Smooth, matt finish"
+      ],
+      [
+        "Ambient air temperature",
+        "+8 °C min. / +30 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+8 °C min. / +30 °C max."
+      ],
+      [
+        "Layer thickness",
+        "Temporary moisture barrier (TMB)"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +30 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/flooring/production-and-processingareas-extremeexposure.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/i/sikafloor_-81_epocem.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikafloor-82 EpoCem",
+    "group": "Epoxy-cement screed, 3 to 7 mm",
+    "type": "Epoxy-cement screed, 3 to 7 mm",
+    "description": "Sikafloor-82 EpoCem is an epoxy-cement screed, 3 to 7 mm. Its project applications include temporary moisture barriers.",
+    "uses": [
+      "Temporary moisture barriers"
+    ],
+    "category": "industrial-flooring",
+    "brand": "sika",
+    "slug": "sikafloor-82-epocem",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy modified cementitious mortar"
+      ],
+      [
+        "Appearance / Colour",
+        "Final floor appearance: Smooth, matt finish"
+      ],
+      [
+        "Layer thickness",
+        "Maximum"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +30 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/flooring/production-and-processingareas-extremeexposure.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/v/sikafloor_-82_epocem.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaGrout-104",
+    "group": "Non-shrink pourable grout",
+    "type": "Non-shrink pourable grout",
+    "description": "SikaGrout-104 is a non-shrink pourable grout. Its project applications include bearing seats and machine bases.",
+    "uses": [
+      "Bearing seats and machine bases"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sikagrout-104",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Cement, selected fillers and aggregates, special additives"
+      ],
+      [
+        "Packaging",
+        "30 kg bag"
+      ],
+      [
+        "Appearance / Colour",
+        "Grey powder"
+      ],
+      [
+        "Shelf life",
+        "6 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5°C min. / +40°C max"
+      ],
+      [
+        "Substrate temperature",
+        "+5°C min. / +40°C max"
+      ],
+      [
+        "Layer thickness",
+        "20 mm min. / 100 mm max."
+      ],
+      [
+        "Mixing ratio",
+        "Consistency"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/cementitious-grouting.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/y/sikagrout_-104.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaGrout-214 IN S",
+    "group": "Shrinkage-compensated precision grout",
+    "type": "Shrinkage-compensated precision grout",
+    "description": "SikaGrout-214 IN S is a shrinkage-compensated precision grout. Its project applications include bearing seats and machine bases.",
+    "uses": [
+      "Bearing seats and machine bases"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sikagrout-214-in-s",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Cement, special additives, and aggregates"
+      ],
+      [
+        "Packaging",
+        "30 kg bag"
+      ],
+      [
+        "Appearance / Colour",
+        "Grey powder"
+      ],
+      [
+        "Shelf life",
+        "6 months from date of production (see storage requirements)"
+      ],
+      [
+        "Bulk density",
+        "1.15–1.60 kg/L (dry powder density) at +27 °C"
+      ],
+      [
+        "Maximum grain size",
+        "2.36 mm"
+      ],
+      [
+        "Product declaration",
+        "ASTM C1107"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Layer thickness",
+        "100 mm max."
+      ],
+      [
+        "Mixing ratio",
+        "Flowable"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/cementitious-grouting.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/j/sikagrout_-214_ins.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaGrout-214 TR",
+    "group": "Heat-resistant precision grout",
+    "type": "Heat-resistant precision grout",
+    "description": "SikaGrout-214 TR is a heat-resistant precision grout. Its project applications include furnace and chimney grouting.",
+    "uses": [
+      "Furnace and chimney grouting"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sikagrout-214-tr",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Cement, selected fillers and aggregates, special additives"
+      ],
+      [
+        "Packaging",
+        "30 kg bag"
+      ],
+      [
+        "Appearance / Colour",
+        "Grey Powder"
+      ],
+      [
+        "Shelf life",
+        "6 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5°C min. / +40°C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5°C min. / +40°C max."
+      ],
+      [
+        "Layer thickness",
+        "20 mm min. / 100 mm max"
+      ],
+      [
+        "Mixing ratio",
+        "Consistency"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/cementitious-grouting.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/s/sikagrout_-214_tr.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaGrout VHS",
+    "group": "High-strength cementitious grout",
+    "type": "High-strength cementitious grout",
+    "description": "SikaGrout VHS is a high-strength cementitious grout. Its project applications include structural grouting.",
+    "uses": [
+      "Structural grouting"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sikagrout-vhs",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Cement, micro silica, selected fillers, aggregates and special additives"
+      ],
+      [
+        "Packaging",
+        "30kg bag"
+      ],
+      [
+        "Appearance / Colour",
+        "Grey powder"
+      ],
+      [
+        "Shelf life",
+        "6 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "Bulk Density : ~1.25 kg/l (of fresh grout)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5°C min/+40°C max"
+      ],
+      [
+        "Layer thickness",
+        "20 mm min. / 100 mm max."
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/cementitious-grouting.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/m/sikagrout_vhs.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaGrout-295 IN",
+    "group": "Ultra-high-strength precision grout",
+    "type": "Ultra-high-strength precision grout",
+    "description": "SikaGrout-295 IN is an ultra-high-strength precision grout. Its project applications include renewable energy structures.",
+    "uses": [
+      "Renewable energy structures"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sikagrout-295-in",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Cement, selected fillers and aggregates, special additives"
+      ],
+      [
+        "Packaging",
+        "30 kg and 500 kg bag"
+      ],
+      [
+        "Appearance / Colour",
+        "Grey powder"
+      ],
+      [
+        "Shelf life",
+        "6 months from date of production (see storage requirements)"
+      ],
+      [
+        "Maximum grain size",
+        "Dmax: ~3 mm"
+      ],
+      [
+        "Ambient air temperature",
+        "+10 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10 °C min. / +40 °C max."
+      ],
+      [
+        "Layer thickness",
+        "10 mm min. / 200 mm max."
+      ],
+      [
+        "Mixing ratio",
+        "~11–12 %"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +30 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/cementitious-grouting.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/2/sikagrout_-295_in.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaGrout-3200 IN",
+    "group": "Grout for onshore wind towers",
+    "type": "Grout for onshore wind towers",
+    "description": "SikaGrout-3200 IN is a grout for onshore wind towers. Its project applications include wind tower joints.",
+    "uses": [
+      "Wind tower joints"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sikagrout-3200-in",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Special cement, selected aggregates and additives"
+      ],
+      [
+        "Packaging",
+        "25 kg and 500 kg bags"
+      ],
+      [
+        "Appearance / Colour",
+        "Grey powder"
+      ],
+      [
+        "Shelf life",
+        "6 months from date of production (see storage requirements)"
+      ],
+      [
+        "Maximum grain size",
+        "Dmax: ~3 mm"
+      ],
+      [
+        "Ambient air temperature",
+        "+10 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10 °C min. / +40 °C max."
+      ],
+      [
+        "Layer thickness",
+        "10 mm min. / 300 mm max."
+      ],
+      [
+        "Mixing ratio",
+        "~11–12 %"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +30 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/cementitious-grouting.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/h/sikagrout-3200-in.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikadur-42 IN",
+    "group": "Three-part pourable epoxy grout",
+    "type": "Three-part pourable epoxy grout",
+    "description": "Sikadur-42 IN is a three-part pourable epoxy grout. Its project applications include starter bars and anchors.",
+    "uses": [
+      "Starter bars and anchors"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sikadur-42-in",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy resin"
+      ],
+      [
+        "Shelf life",
+        "12 months from the date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "2.00 ± 0.05 kg/L at +27 °C (Part A+B+C mixed)"
+      ],
+      [
+        "Ambient air temperature",
+        "+10 °C min. / +35 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10 °C min. / +35 °C max."
+      ],
+      [
+        "Layer thickness",
+        "Minimum grout depth"
+      ],
+      [
+        "Storage temperature",
+        "+10 °C to +35 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/epoxy-grouts.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/x/sikadur_-42_in.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikadur-42 HES IN",
+    "group": "Three-part high-performance epoxy grout",
+    "type": "Three-part high-performance epoxy grout",
+    "description": "Sikadur-42 HES IN is a three-part high-performance epoxy grout. Its project applications include bedding machinery.",
+    "uses": [
+      "Bedding machinery"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sikadur-42-hes-in",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy resin, selected fillers and aggregates"
+      ],
+      [
+        "Appearance / Colour",
+        "Concrete grey flowable paste"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~2.0 kg/L (Part A+B+C mixed, +30 °C)"
+      ],
+      [
+        "Layer thickness",
+        "Minimum"
+      ],
+      [
+        "Storage temperature",
+        "+10 °C to +35 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/epoxy-grouts.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/p/sikadur_-42_hes_in.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikadur-42 MP IN",
+    "group": "Three-part multipurpose epoxy grout",
+    "type": "Three-part multipurpose epoxy grout",
+    "description": "Sikadur-42 MP IN is a three-part multipurpose epoxy grout. Its project applications include anchor and starter bar fixing.",
+    "uses": [
+      "Anchor and starter bar fixing"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sikadur-42-mp-in",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy resin"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "Part A+B+C mixed : 2.2 ± 0.1 kg/liter (at +30°C)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5°C min. / +35°C max"
+      ],
+      [
+        "Substrate temperature",
+        "+5°C min. / +35°C max"
+      ],
+      [
+        "Layer thickness",
+        "Minimum grout depth"
+      ],
+      [
+        "Storage temperature",
+        "+20°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/epoxy-grouts.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/e/sikadur_-42_mp_in.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikadur-53 UF Grout",
+    "group": "Moisture-insensitive flowable epoxy grout",
+    "type": "Moisture-insensitive flowable epoxy grout",
+    "description": "Sikadur-53 UF Grout is a moisture-insensitive flowable epoxy grout. Its project applications include fixing starter bars and fasteners.",
+    "uses": [
+      "Fixing starter bars and fasteners"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sikadur-53-uf-grout",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy resin and selected fillers and aggregates"
+      ],
+      [
+        "Appearance / Colour",
+        "Concrete grey flowable mortar"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+10 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10 °C min. / +40 °C max."
+      ],
+      [
+        "Layer thickness",
+        "Maximum"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +40 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/epoxy-grouts.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/7/sikadur_-53_uf_grout.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sika AnchorFix-2+ Tropical",
+    "group": "Anchoring adhesive for medium to high loads",
+    "type": "Anchoring adhesive for medium to high loads",
+    "description": "Sika AnchorFix-2+ Tropical is an anchoring adhesive for medium to high loads. Its project applications include reinforcement anchorage.",
+    "uses": [
+      "Reinforcement anchorage"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sika-anchorfix-2-tropical",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Packaging",
+        "380 ml standard cartridge"
+      ],
+      [
+        "Shelf life",
+        "15 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~1.60–1.75 kg/l (component A)"
+      ],
+      [
+        "Ambient air temperature",
+        "+15 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+15 °C min. / +40 °C max."
+      ],
+      [
+        "Layer thickness",
+        "~5 mm max."
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +25 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/anchoring-fixing.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/h/sika_anchorfix_-2tropical.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Rokkon R (FS)",
+    "group": "Polyester resin capsule for rock stabilisation",
+    "type": "Polyester resin capsule for rock stabilisation",
+    "description": "Rokkon R (FS) is a polyester resin capsule for rock stabilisation. Its project applications include rock strata stabilisation.",
+    "uses": [
+      "Rock strata stabilisation"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "rokkon-r-fs",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Polyester resin"
+      ],
+      [
+        "Colour",
+        "Yellowish grey paste"
+      ],
+      [
+        "Shelf life",
+        "6 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "1.90±0.05 kg/liter"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/anchoring-fixing.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/9/rokkon_r_fs_.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sika MonoTop-3400 Abraroc",
+    "group": "Abrasion-resistant concrete repair mortar",
+    "type": "Abrasion-resistant concrete repair mortar",
+    "description": "Sika MonoTop-3400 Abraroc is an abrasion-resistant concrete repair mortar. Its project applications include surfaces exposed to hydraulic wear.",
+    "uses": [
+      "Surfaces exposed to hydraulic wear"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sika-monotop-3400-abraroc",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Packaging",
+        "25 kg bag"
+      ],
+      [
+        "Appearance / Colour",
+        "Grey powder"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Maximum grain size",
+        "Dmax: 2,6 mm"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C minimum / +30 °C maximum"
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C minimum / +30 °C maximum"
+      ],
+      [
+        "Layer thickness",
+        "min. 10 mm / max. 50 mm"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +35 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/repair-mortars.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/v/sika_monotop_-3400abraroc.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sika MonoTop-122 F",
+    "group": "Fibre-reinforced thixotropic repair mortar",
+    "type": "Fibre-reinforced thixotropic repair mortar",
+    "description": "Sika MonoTop-122 F is a fibre-reinforced thixotropic repair mortar. Its project applications include repairing spalled concrete.",
+    "uses": [
+      "Repairing spalled concrete"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sika-monotop-122-f",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Packaging",
+        "30 kg bag."
+      ],
+      [
+        "Appearance / Colour",
+        "Grey powder."
+      ],
+      [
+        "Bulk density",
+        "~1.3 kg/l  at 27 °C"
+      ],
+      [
+        "Ambient air temperature",
+        "+10°C min. / +40°C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10°C min. / +40°C max."
+      ],
+      [
+        "Storage temperature",
+        "+5°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/repair-mortars.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/1/sika_monotop_-122f.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikadur-53 UF Mortar",
+    "group": "Moisture-insensitive epoxy mortar",
+    "type": "Moisture-insensitive epoxy mortar",
+    "description": "Sikadur-53 UF Mortar is a moisture-insensitive epoxy mortar. Its project applications include damp concrete repairs.",
+    "uses": [
+      "Damp concrete repairs"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sikadur-53-uf-mortar",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy resin"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "Part A+B+C Mixed :  2.1 ± 0.1 kg/L (at +27°C)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5°C min. / +40°C max"
+      ],
+      [
+        "Substrate temperature",
+        "+5°C min. / +40°C max"
+      ],
+      [
+        "Layer thickness",
+        "60 mm max."
+      ],
+      [
+        "Storage temperature",
+        "+5°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/repair-mortars.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/l/sikadur_-53_uf_mortar.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikagard-720 EpoCem IN",
+    "group": "Pore filler and levelling mortar",
+    "type": "Pore filler and levelling mortar",
+    "description": "Sikagard-720 EpoCem IN is a pore filler and levelling mortar. Its project applications include filling concrete pores.",
+    "uses": [
+      "Filling concrete pores"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sikagard-720-epocem-in",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy modified cementitious mortar"
+      ],
+      [
+        "Shelf life",
+        "9 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+10 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10 °C min. / +40 °C max."
+      ],
+      [
+        "Layer thickness",
+        "Temporary moisture barrier (TMB)"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +40 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/repair-mortars.html",
+    "datasheetUrl": "https://ind.sika.com/dms/getdocument.get/d1059fb8-765e-4a7e-9c4e-c8da2af66bd6/sikagard_-720_epocemin.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikadur-43 HE (h)",
+    "group": "Epoxy patch repair and filling mortar",
+    "type": "Epoxy patch repair and filling mortar",
+    "description": "Sikadur-43 HE (h) is an epoxy patch repair and filling mortar. Its project applications include bedding concrete elements.",
+    "uses": [
+      "Bedding concrete elements"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sikadur-43-he-h",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Chemical Base : Epoxy Resin"
+      ],
+      [
+        "Packaging",
+        "25.2 kg (A+B+C) Pre-batched unit"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "Mixed Density : 2.2 ± 0.1 kg/l (Part A+B+C mixed) (at +27°C) (evacuated)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5°C min. / +40°C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5°C min. / +40°C max."
+      ],
+      [
+        "Layer thickness",
+        "50 mm max."
+      ],
+      [
+        "Storage temperature",
+        "+5°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/repair-mortars.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/7/sikadur_-43_he_h.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikadur-41 IN",
+    "group": "Epoxy patching mortar",
+    "type": "Epoxy patching mortar",
+    "description": "Sikadur-41 IN is an epoxy patching mortar. Its project applications include concrete bonding.",
+    "uses": [
+      "Concrete bonding"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sikadur-41-in",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy Resin"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "2.00 ± 0.05 kg/liter (Part A+B+C mixed) (At +27°C)"
+      ],
+      [
+        "Ambient air temperature",
+        "+10°C min. / +40°C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10°C min. / +40°C max."
+      ],
+      [
+        "Layer thickness",
+        "30mm max."
+      ],
+      [
+        "Storage temperature",
+        "+5°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/repair-mortars.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/t/sikadur_-41_in.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikadur-52 IN SLV Mortar",
+    "group": "Epoxy patch repair mortar",
+    "type": "Epoxy patch repair mortar",
+    "description": "Sikadur-52 IN SLV Mortar is an epoxy patch repair mortar. Its project applications include bonding repairs.",
+    "uses": [
+      "Bonding repairs"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sikadur-52-in-slv-mortar",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy Resin"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+4°C min. / +45°C max."
+      ],
+      [
+        "Substrate temperature",
+        "+4°C min. / +45°C max."
+      ],
+      [
+        "Storage temperature",
+        "+4°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/repair-mortars.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/w/sikadur_-52_in_slv-mortar.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaLatex SBR",
+    "group": "SBR polymer for waterproofing, repair and bonding",
+    "type": "SBR polymer for waterproofing, repair and bonding",
+    "description": "SikaLatex SBR is a sBR polymer for waterproofing, repair and bonding. Its project applications include bonding and waterproof coatings.",
+    "uses": [
+      "Bonding and waterproof coatings"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sikalatex-sbr",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Styrene butadiene rubber (latex) emulsion"
+      ],
+      [
+        "Packaging",
+        "250 g, 500 g, 1 kg, 5 kg, 10 kg, 20 kg, 100 kg container"
+      ],
+      [
+        "Appearance / Colour",
+        "Liquid / Milky white"
+      ],
+      [
+        "Shelf life",
+        "18 months from date of production (see storage requirements)"
+      ],
+      [
+        "pH-value",
+        "8 ± 1"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max."
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/repair-mortars.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/f/sikalatex_sbr.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaPlast-5203 NS",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "SikaPlast-5203 NS uses modified polycarboxylate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sikaplast-5203-ns",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified Polycarboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg HDPE carboy or Tanker supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Light Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.11 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/m/sikaplast_-5203_ns.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaPlast-4233 NS",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "SikaPlast-4233 NS uses modified polycarboxylate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sikaplast-4233-ns",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified Polycarboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg HDPE carboy or Tanker supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Light  Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.09 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/8/sikaplast_-4233_ns.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaPlast-5201 NS",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "SikaPlast-5201 NS uses modified polycarboxylate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sikaplast-5201-ns",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified Polycarboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg / Bulk supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Light Brown liquid"
+      ],
+      [
+        "Density",
+        "~1.08 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "> 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/n/sikaplast_-5201_ns.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaPlast-5202 NS",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "SikaPlast-5202 NS uses modified polycarboxylate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sikaplast-5202-ns",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified Polycarboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg HDPE carboy /Bulk supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Dark Brown Liquid"
+      ],
+      [
+        "Density",
+        "~ 1.08 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/g/sikaplast_-5202_ns.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sika ViscoCrete-2004 NS",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "Sika ViscoCrete-2004 NS uses aqueous solution of modified poly carboxylate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sika-viscocrete-2004-ns",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Aqueous solution of modified poly carboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg drums /Bulk supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.12 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/q/sika_viscocrete_-2004ns.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sika ViscoCrete-5138",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "Sika ViscoCrete-5138 uses aqueous solution of modified poly carboxylate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sika-viscocrete-5138",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Aqueous solution of modified poly carboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg drums /Bulk supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Light Brown Liquid"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/y/sika_viscocrete_-5138.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sika ViscoCrete-5227 NS",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "Sika ViscoCrete-5227 NS uses aqueous solution of modified poly carboxylate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sika-viscocrete-5227-ns",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Aqueous solution of modified poly carboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg drums /Bulk supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Brown Liquid"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/w/sika_viscocrete_-5227ns.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sika ViscoFlow-5263 NS",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "Sika ViscoFlow-5263 NS uses light brown liquid for retaining workability during concrete placement.",
+    "uses": [
+      "Retaining workability during concrete placement"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sika-viscoflow-5263-ns",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Light Brown Liquid"
+      ],
+      [
+        "Packaging",
+        "255 kg drums /Bulk supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Light Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.11 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/z/sika_viscoflow_-5263ns.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sika ViscoFlow-50 H",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "Sika ViscoFlow-50 H uses aqueous solution of modified poly carboxylate for retaining workability during concrete placement.",
+    "uses": [
+      "Retaining workability during concrete placement"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sika-viscoflow-50-h",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Aqueous solution of modified poly carboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg drums /Bulk supply"
+      ],
+      [
+        "Density",
+        "~1.09 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/g/sika_viscoflow_-50h.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikament-3007 NS",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "Sikament-3007 NS uses modified napthalene formaldehyde sulphonate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sikament-3007-ns",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified Napthalene Formaldehyde Sulphonate"
+      ],
+      [
+        "Packaging",
+        "275 kg / Bulk supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Dark Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.21 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/g/sikament_-3007_ns.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sikament-4101 NS",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "Sikament-4101 NS uses modified napthalene formaldehyde sulphonate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sikament-4101-ns",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified Napthalene Formaldehyde Sulphonate"
+      ],
+      [
+        "Packaging",
+        "275 kg / Bulk supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Dark Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.17 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/f/sikament_-4101_ns.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaPlast-5202 NS-1",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "SikaPlast-5202 NS-1 uses modified polycarboxylate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sikaplast-5202-ns-1",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified Polycarboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg HDPE carboy or Tanker supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Light  Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.07 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/q/sikaplast_-5202_ns-1.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaPlast-348 X",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "SikaPlast-348 X uses modified polycarboxylate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sikaplast-348-x",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified Polycarboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg HDPE carboy or Tanker supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Light Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.09 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/g/sikaplast-348-x.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaPlast-5132 NS",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "SikaPlast-5132 NS uses modified polycarboxylate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sikaplast-5132-ns",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified Polycarboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg HDPE carboy or Tanker supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Light Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.07 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/m/sikaplast_-5132_ns.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaPlast-3001 NS",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "SikaPlast-3001 NS uses modified polycarboxylate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sikaplast-3001-ns",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified Polycarboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg HDPE carboy or Tanker supply."
+      ],
+      [
+        "Appearance / Colour",
+        "Light Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.09 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/9/sikaplast_-3001_ns.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaPlast-355 X",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "SikaPlast-355 X uses modified polycarboxylate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sikaplast-355-x",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified Polycarboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg HDPE carboy or Tanker supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Light Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.09 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/t/sikaplast-355-x.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaPlast-376 X",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "SikaPlast-376 X uses modified polycarboxylate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sikaplast-376-x",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified Polycarboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg HDPE carboy or Tanker supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.11 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/y/sikaplast-376-x.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaPlast-309 PR",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "SikaPlast-309 PR uses modified polycarboxylate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sikaplast-309-pr",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified Polycarboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg HDPE carboy or Tanker supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.07 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/3/sikaplast_-309_pr.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sika ViscoCrete-5201 NS",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "Sika ViscoCrete-5201 NS uses aqueous solution of modified poly carboxylate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sika-viscocrete-5201-ns",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Aqueous solution of modified poly carboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg drums /Bulk supply"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/2/sika_viscocrete_-5201ns.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sika ViscoCrete-735 PR",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "Sika ViscoCrete-735 PR uses aqueous solution of modified poly carboxylate for water reduction in high-strength concrete.",
+    "uses": [
+      "Water reduction in high-strength concrete"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sika-viscocrete-735-pr",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Aqueous solution of modified poly carboxylate"
+      ],
+      [
+        "Packaging",
+        "255 Kg HDPE Drum/ Bulk supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.12 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/q/sika-viscocrete-735pr.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sika ViscoCrete-730 PR",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "Sika ViscoCrete-730 PR uses aqueous solution of modified poly carboxylate for water reduction in high-strength concrete.",
+    "uses": [
+      "Water reduction in high-strength concrete"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sika-viscocrete-730-pr",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Aqueous solution of modified poly carboxylate"
+      ],
+      [
+        "Packaging",
+        "255 Kg HDPE Drum/ Bulk supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.10 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/g/sika-viscocrete-730pr.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sika ViscoFlow-903 X M",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "Sika ViscoFlow-903 X M uses polycarboxylate ether for retaining workability during concrete placement.",
+    "uses": [
+      "Retaining workability during concrete placement"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sika-viscoflow-903-x-m",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "PolyCarboxylate Ether"
+      ],
+      [
+        "Packaging",
+        "255 kg drums /Bulk supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Light Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.10 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/l/sika-viscoflow-903xm.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Sika ViscoFlow-6262 NS",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "Sika ViscoFlow-6262 NS uses aqueous solution of modified poly carboxylate for retaining workability during concrete placement.",
+    "uses": [
+      "Retaining workability during concrete placement"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sika-viscoflow-6262-ns",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Aqueous solution of modified poly carboxylate"
+      ],
+      [
+        "Packaging",
+        "255 kg drums /Bulk supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Brown Hazy Liquid"
+      ],
+      [
+        "Density",
+        "~1.08 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/m/sika_viscoflow_-6262ns.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaCeram-155 Wet Room",
+    "group": "Tile adhesive",
+    "type": "Tile adhesive",
+    "description": "SikaCeram-155 Wet Room is a tile adhesive. Its project applications include fixing ceramic and vitrified tiles.",
+    "uses": [
+      "Fixing ceramic and vitrified tiles"
+    ],
+    "category": "tile-adhesives",
+    "brand": "sika",
+    "slug": "sikaceram-155-wet-room",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg bag and 40 kg bag"
+      ],
+      [
+        "Appearance / Colour",
+        "Grey powder"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +35 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +35 °C max."
+      ],
+      [
+        "Mixing ratio",
+        "Packing"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +35 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/dam/dms/in01/0/sikaceram-155-wetroom.pdf",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/0/sikaceram-155-wetroom.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaCeram-888 Tile Grout EP",
+    "group": "Epoxy grout",
+    "type": "Epoxy grout",
+    "description": "SikaCeram-888 Tile Grout EP is an epoxy grout. Its project applications include epoxy grouting of tiles.",
+    "uses": [
+      "Epoxy grouting of tiles"
+    ],
+    "category": "tile-adhesives",
+    "brand": "sika",
+    "slug": "sikaceram-888-tile-grout-ep",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy resin, quartz aggregates and special additives"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max."
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/dam/dms/in01/3/sikaceram-888-tilegroutep.pdf",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/3/sikaceram-888-tilegroutep.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaCeram-50 Tilofix",
+    "group": "Tile adhesive",
+    "type": "Tile adhesive",
+    "description": "SikaCeram-50 Tilofix is a tile adhesive. Its project applications include floor and wall tile installation.",
+    "uses": [
+      "Floor and wall tile installation"
+    ],
+    "category": "tile-adhesives",
+    "brand": "sika",
+    "slug": "sikaceram-50-tilofix",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Portland cement, polymers and selected aggregates"
+      ],
+      [
+        "Packaging",
+        "20 kg bag and 40 kg bag"
+      ],
+      [
+        "Appearance / Colour",
+        "Grey powder"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +45 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +45 °C max."
+      ],
+      [
+        "Layer thickness",
+        "3 mm min."
+      ],
+      [
+        "Mixing ratio",
+        "Packing"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +35 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/dam/dms/in01/7/sikaceram-50-tilofix.pdf",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/7/sikaceram-50-tilofix.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaCeram-212 Non-Slip",
+    "group": "Tile adhesive",
+    "type": "Tile adhesive",
+    "description": "SikaCeram-212 Non-Slip is a tile adhesive. Its project applications include fixing tiles where vertical slip is a concern.",
+    "uses": [
+      "Fixing tiles where vertical slip is a concern"
+    ],
+    "category": "tile-adhesives",
+    "brand": "sika",
+    "slug": "sikaceram-212-non-slip",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg, 25 kg, 40 kg bag"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +35 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +35 °C max."
+      ],
+      [
+        "Mixing ratio",
+        "Packing"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +35 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/dam/dms/in01/6/sikaceram-212-non-slip.pdf",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/6/sikaceram-212-non-slip.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaCeram-125 Easy Fix IN",
+    "group": "Tile adhesive",
+    "type": "Tile adhesive",
+    "description": "SikaCeram-125 Easy Fix IN is a tile adhesive. Its project applications include bonding tiles to cementitious backgrounds.",
+    "uses": [
+      "Bonding tiles to cementitious backgrounds"
+    ],
+    "category": "tile-adhesives",
+    "brand": "sika",
+    "slug": "sikaceram-125-easy-fix-in",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg bag and 40 kg bag"
+      ],
+      [
+        "Appearance / Colour",
+        "Grey powder"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +45 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +45 °C max."
+      ],
+      [
+        "Mixing ratio",
+        "Packing"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +35 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/dam/dms/in01/4/pds-sikaceram-125easyfixin.pdf",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/4/pds-sikaceram-125easyfixin.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaCeram-428 Super Bond T",
+    "group": "Tile adhesive",
+    "type": "Tile adhesive",
+    "description": "SikaCeram-428 Super Bond T is a tile adhesive. Its project applications include tile installation with an elastic polyurethane bond.",
+    "uses": [
+      "Tile installation with an elastic polyurethane bond"
+    ],
+    "category": "tile-adhesives",
+    "brand": "sika",
+    "slug": "sikaceram-428-super-bond-t",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Polyurethane resin and selected quartz"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+10 °C min. / +35 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10 °C min. / +35 °C max."
+      ],
+      [
+        "Layer thickness",
+        "Maximum"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/dam/dms/in01/b/sikaceram-428-superbondt.pdf",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/b/sikaceram-428-superbondt.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaCeram-850 Design",
+    "group": "Epoxy grout",
+    "type": "Epoxy grout",
+    "description": "SikaCeram-850 Design is an epoxy grout. Its project applications include floor and wall tile joints.",
+    "uses": [
+      "Floor and wall tile joints"
+    ],
+    "category": "tile-adhesives",
+    "brand": "sika",
+    "slug": "sikaceram-850-design",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy resin and special additives"
+      ],
+      [
+        "Packaging",
+        "400 ml double side-by-side cartridge"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +35 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +35 °C max."
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +35 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/dam/dms/in01/q/sikaceram-850-design.pdf",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/q/sikaceram-850-design.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaCeram-288 Flex S1",
+    "group": "Tile adhesive",
+    "type": "Tile adhesive",
+    "description": "SikaCeram-288 Flex S1 is a tile adhesive. Its project applications include bonding tiles with a deformable adhesive.",
+    "uses": [
+      "Bonding tiles with a deformable adhesive"
+    ],
+    "category": "tile-adhesives",
+    "brand": "sika",
+    "slug": "sikaceram-288-flex-s1",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg, 25kg and 40 kg bag"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +35 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +35 °C max."
+      ],
+      [
+        "Mixing ratio",
+        "Packing"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +35 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/dam/dms/in01/o/sikaceram-288-flexs1.pdf",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/o/sikaceram-288-flexs1.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "SikaCeram-255 Large Tile",
+    "group": "Tile adhesive",
+    "type": "Tile adhesive",
+    "description": "SikaCeram-255 Large Tile is a tile adhesive. Its project applications include fixing large tiles.",
+    "uses": [
+      "Fixing large tiles"
+    ],
+    "category": "tile-adhesives",
+    "brand": "sika",
+    "slug": "sikaceram-255-large-tile",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg, 25 kg ,40 kg bag"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +35 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +35 °C max."
+      ],
+      [
+        "Mixing ratio",
+        "Packing"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +35 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/dam/dms/in01/q/sikaceram-255-largetile.pdf",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/q/sikaceram-255-largetile.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
   }
 ]
