@@ -1,1 +1,286 @@
-[]
+[
+  {
+    "name": "UltraTech TileFixo Style Epoxy Grout",
+    "group": "Epoxy grouts",
+    "type": "Epoxy grouts",
+    "description": "A three-part epoxy grout for joints between tiles or stone on floors and walls. It resists staining in areas that need frequent cleaning.",
+    "uses": [
+      "Kitchen and cafeteria floors",
+      "Swimming pools",
+      "Ceramic, mosaic and stone wall joints"
+    ],
+    "category": "tile-adhesives",
+    "brand": "ultratech",
+    "slug": "ultratech-tilefixo-style-epoxy-grout",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Joint width",
+        "2–14 mm"
+      ],
+      [
+        "Component ratio",
+        "200 g resin, 76 g hardener, 724 g filler"
+      ],
+      [
+        "Pot life",
+        "45 minutes at 27 °C"
+      ],
+      [
+        "Mix density",
+        "1,776 kg/m³"
+      ],
+      [
+        "Air curing",
+        "7 days"
+      ],
+      [
+        "Foot traffic",
+        "Regular after 24 hours, heavy after 72 hours"
+      ]
+    ],
+    "officialSourceUrl": "https://ultratechcement.com/products/ultratech-building-products",
+    "datasheetUrl": "https://www.ultratechcement.com/content/dam/ultratechcement/tds-tilefixo-style-epoxy-grout.pdf",
+    "steps": [
+      "Wait at least 24 hours after fixing the tiles. Clear and dry the joints.",
+      "Follow the sheet for mixing and filling. Begin initial cleaning after 20 minutes.",
+      "Remove remaining haze within 24 hours."
+    ],
+    "limits": "For indoor and covered outdoor locations. Check the safety sheet before handling epoxy.",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "UltraTech TileFixo Aqua Marine VT",
+    "group": "Tile adhesives",
+    "type": "Tile adhesives",
+    "description": "Aqua Marine VT is a tile adhesive for vitrified tiles and natural stone. Walls and floors are covered in this application range (wet and dry interiors).",
+    "uses": [
+      "Walls and floors",
+      "Wet and dry interiors"
+    ],
+    "category": "tile-adhesives",
+    "brand": "ultratech",
+    "slug": "ultratech-tilefixo-aqua-marine-vt",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Finish",
+        "Vitrified tiles and natural stone"
+      ],
+      [
+        "Location",
+        "Wet and dry interiors"
+      ],
+      [
+        "Installation",
+        "Walls and floors"
+      ]
+    ],
+    "officialSourceUrl": "https://www.ultratechcement.com/tilefixo/product/aqua-marine-vt",
+    "datasheetUrl": "",
+    "quoteDetails": "tile dimensions, surface, location and area in square metres",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "UltraTech TileFixo Aqua Marine VT Plus",
+    "group": "Tile adhesives",
+    "type": "Tile adhesives",
+    "description": "Aqua Marine VT Plus is a tile adhesive for vitrified tiles and natural stone. Walls and floors are covered in this application range (wet and dry exterior areas).",
+    "uses": [
+      "Walls and floors",
+      "Wet and dry exterior areas"
+    ],
+    "category": "tile-adhesives",
+    "brand": "ultratech",
+    "slug": "ultratech-tilefixo-aqua-marine-vt-plus",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Finish",
+        "Vitrified tiles and natural stone"
+      ],
+      [
+        "Location",
+        "Wet and dry exterior areas"
+      ],
+      [
+        "Installation",
+        "Walls and floors"
+      ]
+    ],
+    "officialSourceUrl": "https://www.ultratechcement.com/tilefixo/product/aqua-marine-vt-plus",
+    "datasheetUrl": "",
+    "quoteDetails": "tile dimensions, surface, location and area in square metres",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "UltraTech TileFixo Royal NT",
+    "group": "Tile adhesives",
+    "type": "Tile adhesives",
+    "description": "Royal NT is a tile adhesive for medium-format tiles and natural stone. Walls and floors are covered in this application range (indoors and outdoors).",
+    "uses": [
+      "Walls and floors",
+      "Indoors and outdoors"
+    ],
+    "category": "tile-adhesives",
+    "brand": "ultratech",
+    "slug": "ultratech-tilefixo-royal-nt",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Finish",
+        "Medium-format tiles and natural stone"
+      ],
+      [
+        "Location",
+        "Indoors and outdoors"
+      ],
+      [
+        "Installation",
+        "Walls and floors"
+      ]
+    ],
+    "officialSourceUrl": "https://www.ultratechcement.com/tilefixo/product/royal-nt",
+    "datasheetUrl": "",
+    "quoteDetails": "tile dimensions, surface, location and area in square metres",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "UltraTech TileFixo Royal NT Plus",
+    "group": "Tile adhesives",
+    "type": "Tile adhesives",
+    "description": "Royal NT Plus is a tile adhesive for large tiles and natural stone. Walls and floors are covered in this application range (indoors and outdoors).",
+    "uses": [
+      "Walls and floors",
+      "Indoors and outdoors"
+    ],
+    "category": "tile-adhesives",
+    "brand": "ultratech",
+    "slug": "ultratech-tilefixo-royal-nt-plus",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Finish",
+        "Large tiles and natural stone"
+      ],
+      [
+        "Location",
+        "Indoors and outdoors"
+      ],
+      [
+        "Installation",
+        "Walls and floors"
+      ]
+    ],
+    "officialSourceUrl": "https://www.ultratechcement.com/tilefixo/product/royal-nt-plus",
+    "datasheetUrl": "",
+    "quoteDetails": "tile dimensions, surface, location and area in square metres",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "UltraTech TileFixo Royal NT White",
+    "group": "Tile adhesives",
+    "type": "Tile adhesives",
+    "description": "Royal NT White is a tile adhesive for medium-format white marble and natural stone. Walls and floors are covered in this application range (indoors and outdoors).",
+    "uses": [
+      "Walls and floors",
+      "Indoors and outdoors"
+    ],
+    "category": "tile-adhesives",
+    "brand": "ultratech",
+    "slug": "ultratech-tilefixo-royal-nt-white",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Finish",
+        "Medium-format white marble and natural stone"
+      ],
+      [
+        "Location",
+        "Indoors and outdoors"
+      ],
+      [
+        "Installation",
+        "Walls and floors"
+      ]
+    ],
+    "officialSourceUrl": "https://www.ultratechcement.com/tilefixo/product/royal-nt-white",
+    "datasheetUrl": "",
+    "quoteDetails": "tile dimensions, surface, location and area in square metres",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "UltraTech TileFixo Sumo CT Plus",
+    "group": "Tile adhesives",
+    "type": "Tile adhesives",
+    "description": "Sumo CT Plus is a tile adhesive for ceramic tiles and small natural stone. Walls and floors for ceramic tiles, floors only for stone are covered in this application range (dry interiors).",
+    "uses": [
+      "Walls and floors for ceramic tiles, floors only for stone",
+      "Dry interiors"
+    ],
+    "category": "tile-adhesives",
+    "brand": "ultratech",
+    "slug": "ultratech-tilefixo-sumo-ct-plus",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Finish",
+        "Ceramic tiles and small natural stone"
+      ],
+      [
+        "Location",
+        "Dry interiors"
+      ],
+      [
+        "Installation",
+        "Walls and floors for ceramic tiles, floors only for stone"
+      ]
+    ],
+    "officialSourceUrl": "https://www.ultratechcement.com/tilefixo/product/sumo-ct-plus",
+    "datasheetUrl": "",
+    "quoteDetails": "tile dimensions, surface, location and area in square metres",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  }
+]

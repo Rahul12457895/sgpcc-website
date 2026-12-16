@@ -1,1 +1,22 @@
-{}
+{
+  "ultratech-ppc": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.ultratechcement.com/for-homebuilders/products/overview/ppc"
+  },
+  "ultratech-super": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.ultratechcement.com/for-homebuilders/products/overview/ultratech-super"
+  },
+  "ultratech-premium": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.ultratechcement.com/for-homebuilders/products/overview/ultratech-premium"
+  },
+  "ultratech-weather-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.ultratechcement.com/for-homebuilders/products/ultratech-building-solution/ultratech-weather-plus"
+  },
+  "ultratech-rmc-standard": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.ultratechcement.com/products/ready-mixed-concrete"
+  }
+}

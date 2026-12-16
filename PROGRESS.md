@@ -13,3 +13,11 @@ Next.js 16 App Router, static params with a dynamic search page, Tailwind, Verce
 - Phases 3–4. Record official sources and dates per item, use Sika India Chapdur as the worked example and keep unsubstantiated candidates offline.
 - Phase 5. Extend cities.js through regional data, supply/[city], supply/state/[state], industrial-supply-india, services.ts, category routes and sitemap.js.
 - Phase 6. Keep unapproved projects offline. Recheck links, form handoff, layout, tests and production build locally.
+
+## Catalogue review
+
+Checked counts include source searches with no exact match and Appendix A overlaps. Improved counts existing records with manufacturer links or technical updates. Added counts new URLs including previously hidden models. See CSV for individual evidence.
+
+|Brand|Existing records|Checked rows|Improved|Added|Rows needing review|
+|---|---:|---:|---:|---:|---:|
+| UltraTech | 18 | 46 | 5 | 7 | 39 |
