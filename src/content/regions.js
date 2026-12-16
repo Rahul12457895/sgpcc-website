@@ -26,7 +26,9 @@ export const regions = [
         "industrial-flooring",
         "Give the concrete pour area and traffic conditions so the team can check the hardener."
       ]
-    ]
+    ],
+    "industry": "Bhiwadi, Neemrana and Tapukara have automotive manufacturing clusters. For a component plant, separate hardener quantities for forklift aisles from the general floor area.",
+    "source": "https://rising.rajasthan.gov.in/auto-and-auto-components"
   },
   {
     "slug": "haryana",
@@ -53,7 +55,9 @@ export const regions = [
         "grouts-repair",
         "Include machine foundation drawings so the team can review the baseplate gap."
       ]
-    ]
+    ],
+    "industry": "Gurugram has a long-established automobile industry. Include machinery pad dimensions separately from general slab quantities.",
+    "source": "https://gurugram.gov.in/about-district/"
   },
   {
     "slug": "delhi-uttar-pradesh",
@@ -76,7 +80,9 @@ export const regions = [
         "waterproofing",
         "List wet areas and exposed terraces separately to distinguish the different substrates."
       ]
-    ]
+    ],
+    "industry": "Noida and Greater Noida have electronics clusters. Share any specified antistatic floor system and its acceptance criteria before requesting alternatives.",
+    "source": "https://invest.up.gov.in/wp-content/uploads/2026/05/up-electronuc-componentpolicy_200526.pdf#page=1"
   },
   {
     "slug": "punjab-himachal-uttarakhand",
@@ -97,7 +103,9 @@ export const regions = [
         "pinewood",
         "Match the required runner lengths to the access and unloading space at site."
       ]
-    ]
+    ],
+    "industry": "Ludhiana has hosiery manufacturing units. For a production hall, distinguish machine foundations from pedestrian and trolley routes.",
+    "source": "https://mospi.gov.in/sites/default/files/economic-census/Directories_of_Establishment/punjab_u.pdf#page=446"
   },
   {
     "slug": "gujarat",
@@ -125,7 +133,9 @@ export const regions = [
         "grouts-repair",
         "Separate machine installations from damaged concrete so repairs and bedding are quoted independently."
       ]
-    ]
+    ],
+    "industry": "Surat is a synthetic textile centre. Separate wet process areas from dry storage and identify the chemicals used during cleaning.",
+    "source": "https://www.texmin.gov.in/static/uploads/2026/10/66d92760d370869bba1e4f392cecba2c.pdf#page=19"
   },
   {
     "slug": "maharashtra-goa",
@@ -154,7 +164,9 @@ export const regions = [
         "admixtures-curing",
         "Send the mix reference and pour sequence so curing and mix requirements stay separate."
       ]
-    ]
+    ],
+    "industry": "Chakan has an automotive cluster. For a line extension, identify anchor positions and grout depths on the equipment drawings.",
+    "source": "https://www.hcinicosia.gov.in/page/maharashtra-travel-guide/"
   },
   {
     "slug": "madhya-pradesh-chhattisgarh",
@@ -176,7 +188,9 @@ export const regions = [
         "grouts-repair",
         "Give the number of equipment bases and the void dimensions for a comparable grout quote."
       ]
-    ]
+    ],
+    "industry": "Pithampur has an automotive cluster. For plant work, send the loading schedule for vehicle bays along with the finish specification.",
+    "source": "https://invest.mp.gov.in/automobile-auto-components/"
   },
   {
     "slug": "tamil-nadu-kerala",
@@ -199,7 +213,9 @@ export const regions = [
         "pipes-plumbing",
         "Send outlet sizes and fitting counts alongside the drain lengths."
       ]
-    ]
+    ],
+    "industry": "Sriperumbudur hosts electronics and hardware activity. For assembly rooms, include substrate and cleanliness requirements for the floor finish.",
+    "source": "https://www.sezindia.gov.in/notifications-for-establishments/64"
   },
   {
     "slug": "karnataka",
@@ -220,7 +236,9 @@ export const regions = [
         "wall-finishes",
         "Separate wall preparation from top coats and state the area of each substrate."
       ]
-    ]
+    ],
+    "industry": "Bengaluru has aerospace manufacturing facilities. For specialist workshops, attach the approved material schedule and testing requirements.",
+    "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2270899&lang=2&reg=48"
   },
   {
     "slug": "telangana-andhra-pradesh",
@@ -241,7 +259,9 @@ export const regions = [
         "tile-adhesives",
         "Tile dimensions, backing and cleaning conditions affect the adhesive and grout selection."
       ]
-    ]
+    ],
+    "industry": "Hyderabad has pharmaceutical manufacturing sites. Specify washdown conditions and cleaning agents for each room before selecting a floor finish.",
+    "source": "https://invest.telangana.gov.in/ciro-pharma-opens-integrated-oncology-manufacturing-facility-in-hyderabad/"
   },
   {
     "slug": "east-northeast-india",
@@ -263,7 +283,9 @@ export const regions = [
         "sealants-joints",
         "List joint lengths and sections so pack requirements can be checked before consolidation."
       ]
-    ]
+    ],
+    "industry": "Jamshedpur has steel and tinplate manufacturing. For a mill repair, include vibration, temperature and shutdown constraints in the enquiry.",
+    "source": "https://cm.jharkhand.gov.in/sites/default/files/press-release/2026-02/Press_Release-3-03-02-2026%28English%29.pdf#page=3"
   }
 ]
 

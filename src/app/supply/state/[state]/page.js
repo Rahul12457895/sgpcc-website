@@ -23,6 +23,7 @@ export default async function Region({params}){
   <section className="container-responsive py-12">
    <h2 className="type-h3 font-extrabold">Industrial areas for delivery enquiries</h2>
    <Areas region={region}/>
+   <p className="mt-5 max-w-3xl leading-7">{region.industry} <a className="font-semibold text-brand-maroon underline" href={region.source}>Industry source</a></p>
    <div className="mt-8 grid gap-5 sm:grid-cols-2">{region.choices.map(([slug,reason])=>{
     const service=getService(slug)
     const product=catalogue.find(p=>p.category===slug && p.brand!=='ultratech')

@@ -237,6 +237,10 @@ import additions from './additions.json'
 
 export const allProducts = [...existing, ...newProducts, ...additions].map(original => {
   const item = {...original,...reviews[original.slug]}
+  if (item.status === 'ready' && (
+    !item.sourceCheckedOn || !(item.officialSourceUrl || item.datasheetUrl) ||
+    !item.description || !item.uses?.length || !(item.specifications?.length >= 3)
+  )) throw new Error('Missing manufacturer evidence for ' + item.slug)
   const images = productImageUpdates[item.slug] ?? item.images ?? (item.image ? [item.image] : [])
   return {
     ...item,

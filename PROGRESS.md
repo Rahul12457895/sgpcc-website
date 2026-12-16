@@ -20,7 +20,7 @@ Checked counts include source searches with no exact match and Appendix A overla
 
 |Brand|Existing records|Checked rows|Improved|Added|Rows needing review|
 |---|---:|---:|---:|---:|---:|
-| UltraTech | 18 | 46 | 5 | 7 | 39 |
+| UltraTech | 18 | 46 | 7 | 7 | 39 |
 | Sika | 35 | 153 | 30 | 67 | 83 |
 | Fosroc | 7 | 148 | 0 | 0 | 148 |
 | Pidilite | 19 | 27 | 15 | 5 | 21 |
@@ -34,7 +34,7 @@ Checked counts include source searches with no exact match and Appendix A overla
 | JSW | 6 | 6 | 6 | 0 | 6 |
 | Jindal Panther | 4 | 4 | 4 | 0 | 4 |
 | Kamdhenu | 3 | 3 | 3 | 0 | 3 |
-| Rathi | 1 | 1 | 1 | 1 | 0 |
+| Rathi | 1 | 1 | 1 | 0 | 1 |
 | Rapid | 1 | 1 | 1 | 1 | 0 |
 | Prime Gold | 1 | 1 | 1 | 0 | 1 |
 | GSPL | 1 | 1 | 1 | 0 | 1 |

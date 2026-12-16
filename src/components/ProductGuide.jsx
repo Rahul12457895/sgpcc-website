@@ -20,7 +20,7 @@ export default function ProductGuide({product}){
  const questions=faqs??[[question,answer],['What should I check before ordering '+name+'?', 'Match the quotation to your approved specification and confirm the order unit, tax, freight and unloading arrangement in writing.']]
  const hubs=publishedCities.filter(h=>h.categories.includes(category)||category==='industrial-flooring'&&['manesar','chakan','neemrana','pune'].includes(h.slug)).slice(0,5)
  return <>
-  {product.categoryImage&&<p>Category photo for illustration. Availability confirmed on enquiry.</p>}
+
   <section>
    <h2 className="type-h3 font-extrabold">Uses</h2>
    <ul className="mt-3 list-disc space-y-1 pl-5">{uses.map(use=><li key={use}>{use}</li>)}</ul>

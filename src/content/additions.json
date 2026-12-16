@@ -53,13 +53,14 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "UltraTech TileFixo Aqua Marine VT",
     "group": "Tile adhesives",
     "type": "Tile adhesives",
-    "description": "Aqua Marine VT is a tile adhesive for vitrified tiles and natural stone. Walls and floors are covered in this application range (wet and dry interiors).",
+    "description": "Aqua Marine VT bonds vitrified tiles and natural stone. Use it on interior walls and floors in wet or dry areas.",
     "uses": [
       "Walls and floors",
       "Wet and dry interiors"
@@ -91,13 +92,14 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "UltraTech TileFixo Aqua Marine VT Plus",
     "group": "Tile adhesives",
     "type": "Tile adhesives",
-    "description": "Aqua Marine VT Plus is a tile adhesive for vitrified tiles and natural stone. Walls and floors are covered in this application range (wet and dry exterior areas).",
+    "description": "Aqua Marine VT Plus bonds vitrified tiles and natural stone. Use it on exterior walls and floors in wet or dry areas.",
     "uses": [
       "Walls and floors",
       "Wet and dry exterior areas"
@@ -129,13 +131,14 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "UltraTech TileFixo Royal NT",
     "group": "Tile adhesives",
     "type": "Tile adhesives",
-    "description": "Royal NT is a tile adhesive for medium-format tiles and natural stone. Walls and floors are covered in this application range (indoors and outdoors).",
+    "description": "Royal NT bonds medium-format tiles and natural stone. It is suitable for indoor and outdoor work on walls and floors.",
     "uses": [
       "Walls and floors",
       "Indoors and outdoors"
@@ -167,13 +170,14 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "UltraTech TileFixo Royal NT Plus",
     "group": "Tile adhesives",
     "type": "Tile adhesives",
-    "description": "Royal NT Plus is a tile adhesive for large tiles and natural stone. Walls and floors are covered in this application range (indoors and outdoors).",
+    "description": "Royal NT Plus bonds large tiles and natural stone. It is suitable for indoor and outdoor work on walls and floors.",
     "uses": [
       "Walls and floors",
       "Indoors and outdoors"
@@ -205,13 +209,14 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "UltraTech TileFixo Royal NT White",
     "group": "Tile adhesives",
     "type": "Tile adhesives",
-    "description": "Royal NT White is a tile adhesive for medium-format white marble and natural stone. Walls and floors are covered in this application range (indoors and outdoors).",
+    "description": "Royal NT White bonds medium-format white marble and natural stone. It is suitable for indoor and outdoor work on walls and floors.",
     "uses": [
       "Walls and floors",
       "Indoors and outdoors"
@@ -243,13 +248,14 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "UltraTech TileFixo Sumo CT Plus",
     "group": "Tile adhesives",
     "type": "Tile adhesives",
-    "description": "Sumo CT Plus is a tile adhesive for ceramic tiles and small natural stone. Walls and floors for ceramic tiles, floors only for stone are covered in this application range (dry interiors).",
+    "description": "Sumo CT Plus bonds ceramic tiles and small natural stone. Use it on interior walls and floors in wet or dry areas.",
     "uses": [
       "Walls and floors for ceramic tiles, floors only for stone",
       "Dry interiors"
@@ -281,7 +287,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikafloor CureHard-24",
@@ -333,7 +340,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikafloor SynTop-410",
@@ -381,7 +389,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikafloor QuartzTop-100",
@@ -407,7 +416,7 @@
       ],
       [
         "Surface hardness",
-        "7-8"
+        "7–8 Mohs"
       ],
       [
         "Storage temperature",
@@ -421,7 +430,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikafloor-290 Primer",
@@ -439,7 +449,7 @@
     "specifications": [
       [
         "Density",
-        "Part A:          ~ 1.10 kg/l (at +27°C)"
+        "Part A: ~ 1.10 kg/l (at +27°C)"
       ],
       [
         "Ambient air temperature",
@@ -461,7 +471,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikafloor-161 HC",
@@ -501,7 +512,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikafloor-390 N",
@@ -537,7 +549,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikafloor-291",
@@ -581,7 +594,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikafloor-264 HC N",
@@ -625,7 +639,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikafloor-315",
@@ -669,7 +684,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikafloor-80 EpoCem Primer",
@@ -713,7 +729,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikafloor-81 EpoCem",
@@ -750,10 +767,6 @@
         "+8 °C min. / +30 °C max."
       ],
       [
-        "Layer thickness",
-        "Temporary moisture barrier (TMB)"
-      ],
-      [
         "Storage temperature",
         "+5 °C to +30 °C"
       ]
@@ -765,7 +778,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikafloor-82 EpoCem",
@@ -790,10 +804,6 @@
         "Final floor appearance: Smooth, matt finish"
       ],
       [
-        "Layer thickness",
-        "Maximum"
-      ],
-      [
         "Storage temperature",
         "+5 °C to +30 °C"
       ]
@@ -805,7 +815,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaGrout-104",
@@ -848,10 +859,6 @@
       [
         "Layer thickness",
         "20 mm min. / 100 mm max."
-      ],
-      [
-        "Mixing ratio",
-        "Consistency"
       ]
     ],
     "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/cementitious-grouting.html",
@@ -861,7 +868,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaGrout-214 IN S",
@@ -916,10 +924,6 @@
       [
         "Layer thickness",
         "100 mm max."
-      ],
-      [
-        "Mixing ratio",
-        "Flowable"
       ]
     ],
     "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/cementitious-grouting.html",
@@ -929,7 +933,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaGrout-214 TR",
@@ -972,10 +977,6 @@
       [
         "Layer thickness",
         "20 mm min. / 100 mm max"
-      ],
-      [
-        "Mixing ratio",
-        "Consistency"
       ]
     ],
     "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/cementitious-grouting.html",
@@ -985,7 +986,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaGrout VHS",
@@ -1037,7 +1039,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaGrout-295 IN",
@@ -1086,10 +1089,6 @@
         "10 mm min. / 200 mm max."
       ],
       [
-        "Mixing ratio",
-        "~11–12 %"
-      ],
-      [
         "Storage temperature",
         "+5 °C to +30 °C"
       ]
@@ -1101,7 +1100,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaGrout-3200 IN",
@@ -1150,10 +1150,6 @@
         "10 mm min. / 300 mm max."
       ],
       [
-        "Mixing ratio",
-        "~11–12 %"
-      ],
-      [
         "Storage temperature",
         "+5 °C to +30 °C"
       ]
@@ -1165,7 +1161,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikadur-42 IN",
@@ -1202,10 +1199,6 @@
         "+10 °C min. / +35 °C max."
       ],
       [
-        "Layer thickness",
-        "Minimum grout depth"
-      ],
-      [
         "Storage temperature",
         "+10 °C to +35 °C"
       ]
@@ -1217,7 +1210,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikadur-42 HES IN",
@@ -1250,10 +1244,6 @@
         "~2.0 kg/L (Part A+B+C mixed, +30 °C)"
       ],
       [
-        "Layer thickness",
-        "Minimum"
-      ],
-      [
         "Storage temperature",
         "+10 °C to +35 °C"
       ]
@@ -1265,7 +1255,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikadur-42 MP IN",
@@ -1302,10 +1293,6 @@
         "+5°C min. / +35°C max"
       ],
       [
-        "Layer thickness",
-        "Minimum grout depth"
-      ],
-      [
         "Storage temperature",
         "+20°C to +40°C"
       ]
@@ -1317,7 +1304,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikadur-53 UF Grout",
@@ -1354,10 +1342,6 @@
         "+10 °C min. / +40 °C max."
       ],
       [
-        "Layer thickness",
-        "Maximum"
-      ],
-      [
         "Storage temperature",
         "+5 °C to +40 °C"
       ]
@@ -1369,7 +1353,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sika AnchorFix-2+ Tropical",
@@ -1421,7 +1406,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Rokkon R (FS)",
@@ -1461,7 +1447,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sika MonoTop-3400 Abraroc",
@@ -1517,7 +1504,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sika MonoTop-122 F",
@@ -1543,7 +1531,7 @@
       ],
       [
         "Bulk density",
-        "~1.3 kg/l  at 27 °C"
+        "~1.3 kg/l at 27 °C"
       ],
       [
         "Ambient air temperature",
@@ -1565,7 +1553,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikadur-53 UF Mortar",
@@ -1591,7 +1580,7 @@
       ],
       [
         "Density",
-        "Part A+B+C Mixed :  2.1 ± 0.1 kg/L (at +27°C)"
+        "Part A+B+C Mixed : 2.1 ± 0.1 kg/L (at +27°C)"
       ],
       [
         "Ambient air temperature",
@@ -1617,7 +1606,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikagard-720 EpoCem IN",
@@ -1650,10 +1640,6 @@
         "+10 °C min. / +40 °C max."
       ],
       [
-        "Layer thickness",
-        "Temporary moisture barrier (TMB)"
-      ],
-      [
         "Storage temperature",
         "+5 °C to +40 °C"
       ]
@@ -1665,7 +1651,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikadur-43 HE (h)",
@@ -1683,7 +1670,7 @@
     "specifications": [
       [
         "Chemical Base",
-        "Chemical Base : Epoxy Resin"
+        "Epoxy Resin"
       ],
       [
         "Packaging",
@@ -1721,7 +1708,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikadur-41 IN",
@@ -1773,7 +1761,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikadur-52 IN SLV Mortar",
@@ -1817,7 +1806,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaLatex SBR",
@@ -1869,7 +1859,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaPlast-5203 NS",
@@ -1917,7 +1908,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaPlast-4233 NS",
@@ -1943,7 +1935,7 @@
       ],
       [
         "Appearance / Colour",
-        "Light  Brown Liquid"
+        "Light Brown Liquid"
       ],
       [
         "Density",
@@ -1965,7 +1957,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaPlast-5201 NS",
@@ -2013,7 +2006,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaPlast-5202 NS",
@@ -2061,7 +2055,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sika ViscoCrete-2004 NS",
@@ -2109,7 +2104,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sika ViscoCrete-5138",
@@ -2153,7 +2149,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sika ViscoCrete-5227 NS",
@@ -2197,13 +2194,14 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sika ViscoFlow-5263 NS",
     "group": "Concrete admixture",
     "type": "Concrete admixture",
-    "description": "Sika ViscoFlow-5263 NS uses light brown liquid for retaining workability during concrete placement.",
+    "description": "Sika ViscoFlow-5263 NS is a liquid concrete admixture for retaining workability during concrete placement.",
     "uses": [
       "Retaining workability during concrete placement"
     ],
@@ -2213,10 +2211,6 @@
     "sourceCheckedOn": "2026-12-16",
     "status": "ready",
     "specifications": [
-      [
-        "Chemical Base",
-        "Light Brown Liquid"
-      ],
       [
         "Packaging",
         "255 kg drums /Bulk supply"
@@ -2245,7 +2239,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sika ViscoFlow-50 H",
@@ -2289,7 +2284,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikament-3007 NS",
@@ -2337,7 +2333,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sikament-4101 NS",
@@ -2385,7 +2382,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaPlast-5202 NS-1",
@@ -2411,7 +2409,7 @@
       ],
       [
         "Appearance / Colour",
-        "Light  Brown Liquid"
+        "Light Brown Liquid"
       ],
       [
         "Density",
@@ -2433,7 +2431,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaPlast-348 X",
@@ -2481,7 +2480,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaPlast-5132 NS",
@@ -2529,7 +2529,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaPlast-3001 NS",
@@ -2577,7 +2578,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaPlast-355 X",
@@ -2625,7 +2627,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaPlast-376 X",
@@ -2673,7 +2676,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaPlast-309 PR",
@@ -2721,7 +2725,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sika ViscoCrete-5201 NS",
@@ -2761,7 +2766,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sika ViscoCrete-735 PR",
@@ -2809,7 +2815,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sika ViscoCrete-730 PR",
@@ -2857,7 +2864,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sika ViscoFlow-903 X M",
@@ -2905,7 +2913,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Sika ViscoFlow-6262 NS",
@@ -2953,7 +2962,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaCeram-155 Wet Room",
@@ -2990,10 +3000,6 @@
         "+5 °C min. / +35 °C max."
       ],
       [
-        "Mixing ratio",
-        "Packing"
-      ],
-      [
         "Storage temperature",
         "+5 °C to +35 °C"
       ]
@@ -3005,7 +3011,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaCeram-888 Tile Grout EP",
@@ -3041,7 +3048,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaCeram-50 Tilofix",
@@ -3086,10 +3094,6 @@
         "3 mm min."
       ],
       [
-        "Mixing ratio",
-        "Packing"
-      ],
-      [
         "Storage temperature",
         "+5 °C to +35 °C"
       ]
@@ -3101,7 +3105,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaCeram-212 Non-Slip",
@@ -3134,10 +3139,6 @@
         "+5 °C min. / +35 °C max."
       ],
       [
-        "Mixing ratio",
-        "Packing"
-      ],
-      [
         "Storage temperature",
         "+5 °C to +35 °C"
       ]
@@ -3149,7 +3150,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaCeram-125 Easy Fix IN",
@@ -3186,10 +3188,6 @@
         "+5 °C min. / +45 °C max."
       ],
       [
-        "Mixing ratio",
-        "Packing"
-      ],
-      [
         "Storage temperature",
         "+5 °C to +35 °C"
       ]
@@ -3201,7 +3199,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaCeram-428 Super Bond T",
@@ -3232,10 +3231,6 @@
       [
         "Substrate temperature",
         "+10 °C min. / +35 °C max."
-      ],
-      [
-        "Layer thickness",
-        "Maximum"
       ]
     ],
     "officialSourceUrl": "https://ind.sika.com/dam/dms/in01/b/sikaceram-428-superbondt.pdf",
@@ -3245,7 +3240,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaCeram-850 Design",
@@ -3293,7 +3289,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaCeram-288 Flex S1",
@@ -3326,10 +3323,6 @@
         "+5 °C min. / +35 °C max."
       ],
       [
-        "Mixing ratio",
-        "Packing"
-      ],
-      [
         "Storage temperature",
         "+5 °C to +35 °C"
       ]
@@ -3341,7 +3334,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "SikaCeram-255 Large Tile",
@@ -3374,10 +3368,6 @@
         "+5 °C min. / +35 °C max."
       ],
       [
-        "Mixing ratio",
-        "Packing"
-      ],
-      [
         "Storage temperature",
         "+5 °C to +35 °C"
       ]
@@ -3389,7 +3379,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "ShaliFloor LH",
@@ -3434,7 +3425,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "ShaliGrout EP 100 M",
@@ -3478,7 +3470,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "ShaliPlast PCE 200 R",
@@ -3515,7 +3508,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Supreme Ultra Plus DWC",
@@ -3551,11 +3545,12 @@
     "officialSourceUrl": "https://www.supreme.co.in/pipe/drainage/products/ultra-plus-dwc-structured-wall-pipes-fittings",
     "datasheetUrl": "",
     "categoryImage": true,
-    "image": "/images/categories/bekaert-floor.jpg",
+    "image": "/images/categories/pipes.jpg",
     "images": [
-      "/images/categories/bekaert-floor.jpg"
+      "/images/categories/pipes.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Supreme Ribbed Screen Casing Pipes",
@@ -3587,11 +3582,12 @@
     "officialSourceUrl": "https://www.supreme.co.in/pipe/borewell/products/ribbed-screen-casing-pipes",
     "datasheetUrl": "",
     "categoryImage": true,
-    "image": "/images/categories/bekaert-floor.jpg",
+    "image": "/images/categories/pipes.jpg",
     "images": [
-      "/images/categories/bekaert-floor.jpg"
+      "/images/categories/pipes.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Supreme SDR Casing Pipes",
@@ -3623,11 +3619,12 @@
     "officialSourceUrl": "https://www.supreme.co.in/pipe/borewell/products/sdr-casing-pipes",
     "datasheetUrl": "",
     "categoryImage": true,
-    "image": "/images/categories/bekaert-floor.jpg",
+    "image": "/images/categories/pipes.jpg",
     "images": [
-      "/images/categories/bekaert-floor.jpg"
+      "/images/categories/pipes.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Krystol HR Grout",
@@ -3664,7 +3661,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   {
     "name": "Krystol CHR Grout",
@@ -3701,6 +3699,7 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   }
 ]

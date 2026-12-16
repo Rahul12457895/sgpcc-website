@@ -400,10 +400,6 @@
         "Modified bitumen and aluminium film"
       ],
       [
-        "Appearance / Colour",
-        "Top (aluminium film side)"
-      ],
-      [
         "Shelf life",
         "24 months from date of production (see storage requirements)"
       ],
@@ -564,7 +560,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   "sika-viscocrete-20-he": {
     "sourceCheckedOn": "2026-12-16",
@@ -650,10 +647,6 @@
       [
         "Layer thickness",
         "100 mm max."
-      ],
-      [
-        "Mixing ratio",
-        "Application"
       ]
     ],
     "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/cementitious-grouting.html",
@@ -663,7 +656,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   "sika-chapdur-in": {
     "name": "Sika Chapdur (IN) Floor Hardener",
@@ -771,7 +765,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   "sika-antisol-a4": {
     "sourceCheckedOn": "2026-12-16",
@@ -823,10 +818,6 @@
       [
         "Chemical Base",
         "HDPE sheet membrane with adhesive layer and sand topping"
-      ],
-      [
-        "Appearance / Colour",
-        "HDPE side"
       ],
       [
         "Shelf life",
@@ -935,7 +926,7 @@
     "specifications": [
       [
         "Chemical Base",
-        "Chemical Base : Epoxy"
+        "Epoxy"
       ],
       [
         "Packaging",
@@ -1033,7 +1024,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   "pidilite-piditop-333": {
     "name": "Dr. Fixit Piditop 333",
@@ -1078,7 +1070,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   "pidilite-curing-compound": {
     "name": "Dr. Fixit Curing Compound",
@@ -1122,7 +1115,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   "pidilite-pidiseal-ps43": {
     "name": "Dr. Fixit Pidiseal PS43 Grey",
@@ -1162,7 +1156,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   "pidilite-torchshield-p": {
     "name": "Dr. Fixit Torchshield P 2050/3050/4050",
@@ -1198,7 +1193,8 @@
     "images": [
       "/images/categories/bekaert-floor.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   "pidilite-roff-vitrofix-ultra": {
     "sourceCheckedOn": "2026-12-16",
@@ -1273,7 +1269,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   "cipy-cipoxy-sl-1000": {
     "name": "Cipy Cipoxy SL 1000",
@@ -1313,7 +1310,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   "cipy-deckfloor-pu": {
     "name": "Cipy DeckFloor PU",
@@ -1353,7 +1351,8 @@
     "images": [
       "/images/categories/flooring.jpg"
     ],
-    "hidden": false
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
   },
   "flowcrete-commercial-flooring": {
     "sourceCheckedOn": "2026-12-16",
@@ -1570,7 +1569,7 @@
     ]
   },
   "rathi-tmt-bars": {
-    "officialSourceUrl": "https://shrirathigroup.com/",
+    "officialSourceUrl": "https://shrirathigroup.com/products/7-star-550d-500d-500-grade-tmt-bar/",
     "sourceCheckedOn": "2026-12-16",
     "specifications": [
       [
@@ -1578,19 +1577,16 @@
         "7 Star"
       ],
       [
-        "Grades listed",
-        "600, 550D, 500D and 500"
+        "Grades",
+        "500, 500D and 550D"
+      ],
+      [
+        "Process",
+        "Tempcore"
       ]
     ],
     "name": "Rathi TMT Bars",
-    "sizes": [],
-    "status": "ready",
-    "hidden": false,
-    "categoryImage": true,
-    "image": "/images/categories/tmt-steel.jpg",
-    "images": [
-      "/images/categories/tmt-steel.jpg"
-    ]
+    "sizes": []
   },
   "rapid-tmt-bars": {
     "officialSourceUrl": "https://sbfrapid.com/our-products/",
@@ -1603,9 +1599,13 @@
       [
         "Grades listed",
         "500, 500D, 550 and 550D"
+      ],
+      [
+        "550D carbon content",
+        "0.18–0.23%"
       ]
     ],
-    "name": "Rapid TMT Bars",
+    "name": "SBF Rapid TMT Bars",
     "sizes": [],
     "status": "ready",
     "hidden": false,
@@ -1613,7 +1613,8 @@
     "image": "/images/categories/tmt-steel.jpg",
     "images": [
       "/images/categories/tmt-steel.jpg"
-    ]
+    ],
+    "availability": "Availability confirmed on enquiry"
   },
   "prime-gold-tmt-bars": {
     "sourceCheckedOn": "2026-12-16",
@@ -2404,5 +2405,75 @@
     "officialSourceUrl": "https://www.birlawhite.com/en/products/primer",
     "sourceCheckedOn": "2026-12-16",
     "specifications": []
+  },
+  "ultratech-opc-43": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.ultratechcement.com/for-homebuilders/products/overview/opc",
+    "specifications": [
+      [
+        "Cement type",
+        "Ordinary Portland cement"
+      ],
+      [
+        "Grade",
+        "43"
+      ],
+      [
+        "Minimum 28-day cube compressive strength",
+        "43 N/mm²"
+      ]
+    ],
+    "uses": [
+      "Normal-grade concrete",
+      "Masonry"
+    ],
+    "description": "UltraTech OPC 43 is an ordinary Portland cement for normal-grade concrete and masonry work.",
+    "quoteDetails": "cement grade, quantity in bags or tonnes, project location and delivery sequence",
+    "faqs": [
+      [
+        "What does grade 43 indicate?",
+        "It refers to a minimum cube strength of 43 N/mm² at 28 days. Specify the concrete mix grade separately."
+      ],
+      [
+        "Can I change the cement grade in my order?",
+        "Check the approved mix design with the project engineer before requesting a substitute."
+      ]
+    ]
+  },
+  "ultratech-opc-53": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.ultratechcement.com/for-homebuilders/products/overview/opc",
+    "specifications": [
+      [
+        "Cement type",
+        "Ordinary Portland cement"
+      ],
+      [
+        "Grade",
+        "53"
+      ],
+      [
+        "Minimum 28-day cube compressive strength",
+        "53 N/mm²"
+      ]
+    ],
+    "uses": [
+      "Reinforced concrete",
+      "Precast and prestressed components",
+      "Slipform work"
+    ],
+    "description": "UltraTech OPC 53 develops strength quickly for structural concrete, including precast work and slipform construction.",
+    "quoteDetails": "cement grade, quantity in bags or tonnes, project location and delivery sequence",
+    "faqs": [
+      [
+        "What does grade 53 indicate?",
+        "It refers to a minimum cube strength of 53 N/mm² at 28 days. Specify the concrete mix grade separately."
+      ],
+      [
+        "Can I change the cement grade in my order?",
+        "Check the approved mix design with the project engineer before requesting a substitute."
+      ]
+    ],
+    "limits": "UltraTech advises against using this grade for mass concrete, non-structural work or harsh exposure conditions."
   }
 }

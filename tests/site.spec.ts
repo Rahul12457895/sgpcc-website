@@ -1,4 +1,6 @@
-﻿import {test,expect} from '@playwright/test'
+import {regions} from '../src/content/regions'
+import {buying} from '../src/content/purchasing'
+import {test,expect} from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
 import products, {allProducts} from '../src/content/products'
 import {existsSync} from 'node:fs'
@@ -30,8 +32,8 @@ for(const width of [390,1440]){
    const service=allServices.find(s=>s.href===path)
    await expect(page.locator('meta[property="og:image"]').first()).toHaveAttribute('content',`https://www.sgpcc.in${service && existsSync('public'+service.image) ? service.image : '/og-image.png'}`)
    if(service){
-    await expect(page).toHaveTitle(service.seoTitle)
-    expect(service.seoTitle).toBe(service.title+' Supplier & Dealer in India | SGPCC')
+    await expect(page).toHaveTitle(buying[service.slug][0]+' | SGPCC')
+    expect(buying[service.slug][0]).not.toContain('Dealer')
     await expect(page.locator('meta[name="description"]')).toHaveAttribute('content',service.seoDescription)
     await expect(page.locator('nav[aria-labelledby="other-categories"] a[href^="/categories/"]')).toHaveCount(allServices.length-1)
    }
@@ -121,10 +123,16 @@ test('quotation validates fields, prepares a draft and refreshes after edits',as
  const form=page.getByRole('form',{name:'Project quotation enquiry'})
  await form.getByRole('combobox',{name:/^Service/}).selectOption('cement')
  await form.getByRole('button',{name:'Continue with WhatsApp'}).click()
- await expect(form.getByRole('alert')).toHaveCount(3)
+ await expect(form.getByRole('alert')).toHaveCount(8)
  await expect(form.getByLabel('Your name')).toBeFocused()
  await expect(form.getByLabel('Your name')).toHaveAttribute('aria-describedby',/.+-error/)
  await form.getByLabel('Your name').fill('QA Test')
+ await form.getByLabel('Company').fill('QA')
+ await form.getByLabel('Product or brand').fill('OPC')
+ await form.getByLabel('Delivery PIN code').fill('301019')
+ await form.getByLabel('Quantity').fill('200')
+ await form.getByLabel('Unit').fill('bags')
+ await form.getByLabel('Required date').fill('2099-12-20')
  await form.getByLabel('Phone number').fill('letters1234567890')
  await form.getByLabel('Project city').fill('Bhiwadi')
  await form.getByRole('button',{name:'Continue with WhatsApp'}).click()
@@ -195,7 +203,7 @@ test('office map loads on scroll and directions survive a map outage',async({pag
 
 test('sitemap, robots, manifest icons and 404',async({page,request})=>{
  const sitemap=await request.get('/sitemap.xml');expect(sitemap.status()).toBe(200)
- expect((await sitemap.text()).match(/<loc>/g)).toHaveLength(routes.length+brands.length+products.length+publishedCities.length+2+publishedProjects.length+Number(publishedProjects.length>0))
+ expect((await sitemap.text()).match(/<loc>/g)).toHaveLength(routes.length+brands.length+products.length+publishedCities.length+regions.length+3+publishedProjects.length+Number(publishedProjects.length>0))
  const robots=await request.get('/robots.txt');expect(await robots.text()).toContain('Sitemap: https://www.sgpcc.in/sitemap.xml')
  const manifest=await (await request.get('/manifest.webmanifest')).json()
  for(const icon of manifest.icons){const response=await request.get(icon.src);expect(response.status(),icon.src).toBe(200);expect(response.headers()['content-type']).toContain('image/png')}
@@ -240,7 +248,7 @@ test('fourteen product categories stay consistent across the homepage and enquir
   await page.goto(service.href)
   await expect(page.locator('h1')).toHaveText(service.title)
   await expect(page.locator('main').getByText(service.shortDescription,{exact:true}).first()).toBeVisible()
-  await expect(page.locator('main form')).toHaveCount(0)
+  await expect(page.locator('#bulk-quote form select')).toHaveValue(service.slug)
   const quote=await page.locator('#quote a[href*="wa.me"]').getAttribute('href')
   expect(new URL(quote!).searchParams.get('text')).toContain(service.title)
   await expect(page.locator('main nav[aria-label="Breadcrumb"] a')).toHaveText(['Home','Products'])
@@ -254,13 +262,18 @@ test('homepage quote validates and prepares a multi-material WhatsApp draft',asy
  const form=page.getByRole('form',{name:'Project quotation enquiry'})
  const submit=form.getByRole('button',{name:'Continue on WhatsApp'})
  await submit.click()
- await expect(form.getByRole('alert')).toHaveCount(4)
+ await expect(form.getByRole('alert')).toHaveCount(10)
  await expect(form.getByLabel('Name')).toBeFocused()
  await form.getByLabel('Name').fill('QA Test')
  await form.getByLabel('Phone').fill('+91 9876543210')
  await form.getByLabel('Project city').fill('Pune')
  await form.getByLabel('Category').selectOption({label:'Other / multiple materials'})
- await form.getByLabel('Quantity').fill('200 MT')
+ await form.getByLabel('Company').fill('QA')
+ await form.getByLabel('Delivery PIN code').fill('411001')
+ await form.getByLabel('Product or brand').fill('Cement')
+ await form.getByLabel('Unit').fill('MT')
+ await form.getByLabel('Required date').fill('2099-12-20')
+ await form.getByLabel('Quantity').fill('200')
  await form.getByLabel('Additional requirements').fill('Cement & steel')
  await submit.click()
  const link=form.getByRole('link',{name:'Open WhatsApp'})
@@ -268,7 +281,7 @@ test('homepage quote validates and prepares a multi-material WhatsApp draft',asy
  const href=await link.getAttribute('href')
  expect(await page.evaluate(()=>window.__opened)).toEqual([href])
  expect(new URL(href).searchParams.get('text')).toBe([
-  'Hi SGPCC, I need a project quotation.', 'Name: QA Test', 'Phone: +91 9876543210',
+  'Hi SGPCC, I need a project quotation.', 'Name: QA Test', 'Company: QA', 'Phone: +91 9876543210', 'Product: Cement', 'PIN: 411001', 'Required date: 2099-12-20',
   'Project city: Pune', 'Service: Other / multiple materials', 'Area / quantity: 200 MT',
   'Requirements: Cement & steel',
  ].join('\n'))
@@ -303,7 +316,7 @@ for(const width of [375,1440]){
    await clickSection(id==='partners'?'locations':'partners')
   }
   await page.goto('/categories/pipes-plumbing')
-  for(const id of ['clients','service-areas','partners']){
+  for(const id of ['locations','service-areas','partners']){
    await page.locator(`footer a[href="/#${id}"]`).click()
    await checkTarget(id)
   }
@@ -346,7 +359,7 @@ test('product pages have unique metadata, product schema and sitemap links',asyn
  test.setTimeout(90000)
  const sitemap=await (await request.get('/sitemap.xml')).text()
  const titles=new Set<string>(), descriptions=new Set<string>()
- for(const {name,slug} of products){
+ for(const {name,slug,seoName,categoryImage,metaDescription} of products){
   const path='/products/'+slug
   const url='https://www.sgpcc.in'+path
   expect(sitemap).toContain('<loc>'+url+'</loc>')
@@ -354,10 +367,9 @@ test('product pages have unique metadata, product schema and sitemap links',asyn
   expect(response?.status()).toBe(200)
   const title=await page.title()
   const description=await page.locator('meta[name="description"]').getAttribute('content')
-  expect(title).toBe(name+' – Buy at Dealer Price, Pan-India Delivery | SGPCC')
-  expect(description).toContain('supply across India')
-  expect(description).toContain('branches in Bhiwadi (Rajasthan), Gurugram, Delhi NCR and Pune')
-  expect(description).toContain('authorised dealer')
+  expect(title).toBe((seoName||name)+' Bulk Supplier in India | SGPCC')
+  expect(description).toContain(metaDescription||'supply across India')
+  expect(description).not.toContain('authorised dealer')
   titles.add(title)
   descriptions.add(description!)
   await expect(page.locator('h1')).toHaveText(name)
@@ -365,7 +377,8 @@ test('product pages have unique metadata, product schema and sitemap links',asyn
   const data=await page.locator('script[type="application/ld+json"]').evaluateAll(nodes=>nodes.flatMap(n=>JSON.parse(n.textContent!)))
   const product=data.find(item=>item['@type']==='Product')
   expect(product).toMatchObject({sku:slug,name,url,offers:{'@type':'Offer',areaServed:{'@type':'Country',name:'India'}}})
-  expect(Array.isArray(product.image)?product.image[0]:product.image).toBe(await page.locator('meta[property="og:image"]').first().getAttribute('content'))
+  if(categoryImage)expect(product.image).toBeUndefined()
+  else expect(Array.isArray(product.image)?product.image[0]:product.image).toBe(await page.locator('meta[property="og:image"]').first().getAttribute('content'))
   expect(data.find(item=>item['@type']==='BreadcrumbList').itemListElement).toHaveLength(5)
  }
  expect(titles.size).toBe(products.length)
@@ -378,7 +391,7 @@ test('steel catalogue connects Bekaert and supports size-wise enquiries',async({
  await page.goto('/categories/tmt-steel')
  await page.locator('main a[href="/brands/jsw"]').click()
  await page.locator('article h3 a[href="/products/jsw-neosteel-550d"]').click()
- await expect(page.locator('table td')).toHaveText(['8 mm','10 mm','12 mm','16 mm','20 mm','25 mm','32 mm'])
+ await expect(page.locator('table').first().locator('td')).toHaveText(['8 mm','10 mm','12 mm','16 mm','20 mm','25 mm','32 mm'])
  const link=await page.getByRole('link',{name:'Size-wise enquiry'}).first().getAttribute('href')
  expect(new URL(link!).searchParams.get('text')).toBe('Hi SGPCC, I need JSW Neosteel 550D – sizes: ___, quantity: ___ MT')
  await page.goto('/brands/bekaert')
@@ -465,7 +478,7 @@ for(const width of [375,1440]){
    }))
   })
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(width)
-  for(const slug of ['gspl','sgpcc-group-plywood']){
+  for(const slug of ['gspl','prime-gold']){
    await page.goto('/brands/'+slug)
    await expect(page.getByText('Full product range available – ask our team',{exact:true})).toBeVisible()
    await expect(page.locator('main section').first().locator('a[href^="tel:"]')).toBeVisible()
@@ -494,9 +507,9 @@ for(const width of [375,1440]){
   for(const brand of brands){
    const response=await page.goto(brand.href,{waitUntil:'domcontentloaded'})
    expect(response?.status(),brand.name).toBe(200)
-   await expect(page).toHaveTitle(brand.name+' Authorised Dealer & Distributor in India | SGPCC')
+   await expect(page).toHaveTitle(brand.name+' Bulk Supplier in India | SGPCC')
    await expect(page.locator('h1')).toHaveText(brand.name)
-   await expect(page.locator('h1 + p')).toHaveText('Authorised Dealer & Distributor – Pan-India Supply')
+   await expect(page.locator('h1 + p')).toHaveText('Bulk Supply & Project Quote')
    const items=products.filter(product=>product.brand===brand.slug)
    if(items.length>12){
     await expect(page.locator('main article')).toHaveCount(12)
@@ -631,17 +644,9 @@ test('catalogue search with keyboard, fuzzy matching and size filters',async({pa
 
 test('clients and enquiry-only brands have accurate labels', async({page})=>{
  await page.goto('/')
- const tiles=page.locator('#clients li')
- await expect(tiles).toHaveCount(34)
- await expect(page.locator('#clients li a, #clients li button')).toHaveCount(0)
- const names=await tiles.evaluateAll(nodes=>nodes.map(li=>li.getAttribute('title')))
- await expect(tiles.locator('img')).toHaveCount(names.length)
- expect(await tiles.locator('img').evaluateAll(imgs=>imgs.map(img=>img.getAttribute('alt')))).toEqual(names.map(name=>name+' – SGPCC building materials client'))
- const longest=tiles.filter({hasText:'Rajendra Mittal Constructions'})
- await longest.hover()
- await expect(longest.locator('span').last()).toHaveCSS('position','static')
+ await expect(page.locator('#clients img')).toHaveCount(0)
  await expect(page.locator('#partners a[href="/brands/gspl"]')).toContainText('Ask for range')
- await expect(page.locator('#partners a[href="/brands/sgpcc-group-plywood"]')).toContainText('Ask for range')
+ await expect(page.locator('#partners a[href="/brands/sgpcc-group-plywood"]')).toContainText('2 products')
  await expect(page.locator('#partners')).not.toContainText(/\b0 products/)
 })
 
@@ -661,11 +666,11 @@ test('project publication controls routes, listings and sitemap entries',async({
 test('national coverage, offices and city publication',async({page,request})=>{
  const sitemap=await (await request.get('/sitemap.xml')).text()
  await page.goto('/')
- await expect(page).toHaveTitle('Building Materials Supplier & Authorised Dealer in India | SGPCC')
+ await expect(page).toHaveTitle('Bulk Building Materials Supplier in India | SGPCC')
  const business=await page.locator('script[type="application/ld+json"]').evaluateAll(nodes=>
   nodes.map(n=>JSON.parse(n.textContent!)).find(data=>data['@id']==='https://www.sgpcc.in/#business'))
  expect(business.areaServed).toEqual({'@type':'Country',name:'India'})
- expect(business.department.map(office=>office.address.addressLocality).sort()).toEqual(['Bhiwadi','Delhi','Gurugram','Pune'])
+ expect(business.department.map(office=>office.address.addressLocality).sort()).toEqual(['Bhiwadi','Delhi','Pune'])
  for(const office of business.department){
   expect(office['@type']).toBe('LocalBusiness')
   expect(office.address.postalCode).toMatch(/^\d{6}$/)
@@ -681,9 +686,14 @@ test('national coverage, offices and city publication',async({page,request})=>{
   if(city.draft)continue
   await expect(page.locator('h1')).toHaveText('Building Materials Supplier in '+city.name)
   await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href','https://www.sgpcc.in'+path)
-  await expect(page.locator('main h3')).toHaveCount(city.categories.length+3)
-  await expect(page.locator('main a[href^="/brands/"]')).toHaveCount(city.brands.length)
-  await expect(page.locator('main a[href^="/categories/"]')).toHaveCount(city.categories.length)
+  const materialLinks=page.locator('main a[href^="/categories/"]:has(h3)')
+  const expected=new Set(city.categories)
+  if(city.slug==='bhiwadi')for(const slug of ['cement','ready-mix-concrete','tmt-steel','shuttering-plywood','waterproofing'])expected.add(slug)
+  if(['chakan','neemrana','pune','manesar'].includes(city.slug))for(const slug of ['industrial-flooring','grouts-repair'])expected.add(slug)
+  await expect(materialLinks).toHaveCount(expected.size)
+  for(const slug of expected)await expect(page.locator('main a[href="/categories/'+slug+'"]:has(h3)')).toHaveCount(1)
+  await expect(page.locator('main h3')).toHaveCount(expected.size+4)
+  for(const slug of city.brands)await expect(page.locator('main a[href="/brands/'+slug+'"]').first()).toBeVisible()
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(375)
  }
  expect((await request.get('/supply/unknown-hub')).status()).toBe(404)

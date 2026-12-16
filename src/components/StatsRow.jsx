@@ -4,10 +4,9 @@ import {Boxes,Handshake,MapPinned,CalendarCheck,Building2} from 'lucide-react'
 import config from '@/content/site.config'
 import {buildingMaterials} from '@/lib/services'
 
-// ---- Edit these numbers here ----
+import {regions} from '@/content/regions'
 
-const REGIONS=11          // shown as "30+"
-// ---------------------------------
+const REGIONS=regions.length
 
 const offices=((config.offices??config.contacts?.offices)?.length??3)+1 // branches + head office
 
