@@ -64,3 +64,12 @@ Manufacturer reference https://www.flowcrete.in/
 
 - Exact model or India data sheet still needed — Flowcrete Industrial Resin Flooring, Flowcrete Flowfresh Antibacterial Flooring, Flowcrete Deckshield Car Park Coatings, Flowcrete Rustik / Naturewalk Stone Carpet, Flowcrete Flowchem VE Corrosion Protection
 - Model text located. Confirm variant and outstanding technical fields — Flowcrete Commercial Flooring, Flowcrete Flowfast Fast-Cure MMA, Flowcrete Isocrete Floor Screeds, Flowcrete Mondéco Seamless Terrazzo, Flowcrete Expressions Creative Flooring
+
+### Bekaert 
+
+Manufacturer reference https://construction.bekaert.com/ 
+
+- Exact India model, application and specification confirmation needed — Dramix 5D 65/60BG
+- Exact model or India data sheet still needed — Bekaert Dramix Steel Fibre – Industrial Flooring, Bekaert Dramix Steel Fibre – Precast, Bekaert Dramix Steel Fibre – Tunnels & Shotcrete
+- Name present. Confirm India variant and technical details — Dramix 4D 80/60BGPE
+- No accessible India sheet at supplied link — Dramix 3D 80/60BG

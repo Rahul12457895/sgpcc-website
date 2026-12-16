@@ -28,3 +28,4 @@ Checked counts include source searches with no exact match and Appendix A overla
 | MC-Bauchemie | 10 | 10 | 0 | 0 | 10 |
 | CIPY | 9 | 9 | 3 | 3 | 6 |
 | Flowcrete | 10 | 10 | 5 | 0 | 10 |
+| Bekaert | 3 | 6 | 0 | 0 | 6 |
