@@ -27,7 +27,7 @@ Checked counts include source searches with no exact match and Appendix A overla
 | STP Limited | 9 | 28 | 0 | 3 | 25 |
 | MC-Bauchemie | 10 | 13 | 0 | 3 | 10 |
 | CIPY | 9 | 9 | 3 | 3 | 6 |
-| Flowcrete | 10 | 10 | 5 | 0 | 10 |
+| Flowcrete | 10 | 28 | 5 | 18 | 10 |
 | Bekaert | 3 | 6 | 0 | 0 | 6 |
 | SGPCC Plywood | 2 | 2 | 0 | 0 | 2 |
 | Tata Tiscon | 4 | 4 | 4 | 0 | 4 |

@@ -3874,5 +3874,678 @@
         "Solvent-free"
       ]
     ]
+  },
+  {
+    "name": "Deckcoat EP",
+    "slug": "flowcrete-deckcoat-ep",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Deckcoat",
+    "type": "Deckcoat",
+    "description": "A coloured traffic finish for covered parking decks where a low-emission epoxy system is specified.",
+    "uses": [
+      "Interior parking levels"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/15723/tremco-cpg-system-data-sheet-deckcoat-ep.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Resin",
+        "Epoxy"
+      ],
+      [
+        "Solvents",
+        "Solvent-free"
+      ],
+      [
+        "Emissions",
+        "Low VOC"
+      ]
+    ]
+  },
+  {
+    "name": "Deckshield ID",
+    "slug": "flowcrete-deckshield-id",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Deckshield",
+    "type": "Deckshield",
+    "description": "The flexible polyurethane surface takes vehicle traffic on intermediate levels in multi-storey car parks.",
+    "uses": [
+      "Intermediate parking decks"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/17381/tremco-cpg-system-data-sheet-deckshield-id.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Binder",
+        "Polyurethane"
+      ],
+      [
+        "Solvents",
+        "Solvent-free"
+      ],
+      [
+        "Emissions",
+        "Low VOC"
+      ],
+      [
+        "Behaviour",
+        "Flexible"
+      ]
+    ]
+  },
+  {
+    "name": "Flowcem",
+    "slug": "flowcrete-flowcem",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Flowcem",
+    "type": "Flowcem",
+    "description": "This temporary moisture barrier manages residual vapour before an impermeable resin floor goes down.",
+    "uses": [
+      "Damp substrates below resin finishes"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/9467/tremco-cpg-system-data-sheet-flowcem.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Base",
+        "Epoxy cement"
+      ],
+      [
+        "Components",
+        "Three"
+      ],
+      [
+        "Finish",
+        "Self-smoothing"
+      ]
+    ]
+  },
+  {
+    "name": "Flowfresh MF",
+    "slug": "flowcrete-flowfresh-mf",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Flowfresh",
+    "type": "Flowfresh",
+    "description": "For a food-handling room that calls for a smooth surface, MF combines a matt finish with an antimicrobial additive.",
+    "uses": [
+      "Wet and dry food handling areas"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/9428/tremco-cpg_india_system-data-sheet-flowfresh-mf.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Binder",
+        "Polyurethane"
+      ],
+      [
+        "Thickness",
+        "3–4 mm"
+      ],
+      [
+        "Texture",
+        "Smooth matt"
+      ],
+      [
+        "Impact resistance",
+        "15 Nm",
+        "EN ISO 6272"
+      ]
+    ]
+  },
+  {
+    "name": "Flowfresh RT",
+    "slug": "flowcrete-flowfresh-rt",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Flowfresh",
+    "type": "Flowfresh",
+    "description": "RT provides texture underfoot in wet production zones. Its hygienic screed is designed for heavy use.",
+    "uses": [
+      "Wet processing lines"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/9429/tremco-cpg_india_system-data-sheets-flowfresh-rt.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Thickness",
+        "6–9 mm"
+      ],
+      [
+        "Base",
+        "Polyurethane"
+      ],
+      [
+        "Surface",
+        "Light texture"
+      ],
+      [
+        "Treatment",
+        "Antimicrobial"
+      ]
+    ]
+  },
+  {
+    "name": "Flowfresh ESD HF",
+    "slug": "flowcrete-flowfresh-esd-hf",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Flowfresh",
+    "type": "Flowfresh",
+    "description": "Use this screed where the floor schedule calls for static control and a fine speckled texture.",
+    "uses": [
+      "Heavy-duty antistatic flooring"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/9393/flowfresh-esd-hf.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Depth",
+        "6–9 mm"
+      ],
+      [
+        "Base",
+        "Polyurethane"
+      ],
+      [
+        "Appearance",
+        "Fine texture with speckling"
+      ],
+      [
+        "Treatment",
+        "Antimicrobial"
+      ]
+    ]
+  },
+  {
+    "name": "Flowfresh ESD MF",
+    "slug": "flowcrete-flowfresh-esd-mf",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Flowfresh",
+    "type": "Flowfresh",
+    "description": "A static-control finish for areas that need a smooth surface and resistance to chemical contact.",
+    "uses": [
+      "Chemically exposed antistatic floors"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/9394/flowfresh-esd-mf.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Thickness",
+        "4 mm"
+      ],
+      [
+        "Base",
+        "Polyurethane"
+      ],
+      [
+        "Finish",
+        "Smooth matt"
+      ],
+      [
+        "Treatment",
+        "Antimicrobial"
+      ]
+    ]
+  },
+  {
+    "name": "Flowfresh HF Cove",
+    "slug": "flowcrete-flowfresh-hf-cove",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Flowfresh",
+    "type": "Flowfresh",
+    "description": "HF Cove forms the shaped transition from a Flowfresh floor to the adjoining wall.",
+    "uses": [
+      "Coved wall and floor junctions"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/9426/flowfresh-hf-cove.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Base",
+        "Polyurethane concrete"
+      ],
+      [
+        "Components",
+        "Four"
+      ],
+      [
+        "Solvent content",
+        "Solvent-free"
+      ],
+      [
+        "Additive",
+        "Silver ion technology"
+      ]
+    ]
+  },
+  {
+    "name": "Flowfresh Coating",
+    "slug": "flowcrete-flowfresh-coating",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Flowfresh",
+    "type": "Flowfresh",
+    "description": "A coloured finish for cement-based backgrounds, supplied as a multi-component coating.",
+    "uses": [
+      "Concrete and cementitious surfaces"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/9425/flowfresh-coating.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Binder",
+        "Polyurethane"
+      ],
+      [
+        "Carrier",
+        "Water"
+      ],
+      [
+        "Components",
+        "Three"
+      ]
+    ]
+  },
+  {
+    "name": "Flowcoat CR",
+    "slug": "flowcrete-flowcoat-cr",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Flowcoat",
+    "type": "Flowcoat",
+    "description": "An industrial coating for chemical exposure. Graded aggregate between coats lets the specifier adjust grip.",
+    "uses": [
+      "Manufacturing and packaging floors"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/9436/flowcoat-cr.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Binder",
+        "Epoxy"
+      ],
+      [
+        "Solvent content",
+        "Solvent-free"
+      ],
+      [
+        "Finish options",
+        "Aggregate-adjusted slip resistance"
+      ]
+    ]
+  },
+  {
+    "name": "Flowcoat PU",
+    "slug": "flowcrete-flowcoat-pu",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Flowcoat",
+    "type": "Flowcoat",
+    "description": "For areas subject to wear and UV exposure, this coating offers a choice of floor textures.",
+    "uses": [
+      "Warehouse and plant room floors"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/9434/flowcoat-pu.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Type",
+        "Polyurethane coating"
+      ],
+      [
+        "Finish",
+        "Smooth or anti-slip"
+      ],
+      [
+        "UV behaviour",
+        "Colour stable"
+      ]
+    ]
+  },
+  {
+    "name": "Flowfast SL",
+    "slug": "flowcrete-flowfast-sl",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Flowfast",
+    "type": "Flowfast",
+    "description": "A rapid installation option for dry process areas with short access windows.",
+    "uses": [
+      "Dry processing floors"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/9443/flowfast-sl.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Application",
+        "Self-smoothing topping"
+      ],
+      [
+        "Finish",
+        "Satin matt"
+      ],
+      [
+        "Appearance",
+        "Coloured resin"
+      ]
+    ]
+  },
+  {
+    "name": "Flowchem VE RC",
+    "slug": "flowcrete-flowchem-ve-rc",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Flowchem",
+    "type": "Flowchem",
+    "description": "A thin protective layer for concrete exposed to chemicals, including vertical surfaces.",
+    "uses": [
+      "Concrete floors, walls and kerbs"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/9417/flowchem-ve-rc.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Base",
+        "Vinyl ester"
+      ],
+      [
+        "Thickness",
+        "0.5–1 mm"
+      ],
+      [
+        "Application",
+        "Roller"
+      ]
+    ]
+  },
+  {
+    "name": "Isocrete K-Screed",
+    "slug": "flowcrete-isocrete-k-screed",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Isocrete",
+    "type": "Isocrete",
+    "description": "A fast-drying base screed for commercial floors. Specify how the screed connects to the slab when requesting a quote.",
+    "uses": [
+      "Commercial floor levelling"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/9469/tremco-cpg-system-data-sheet-isocrete-k-screed.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Base",
+        "Cement with additives"
+      ],
+      [
+        "Consistency",
+        "Semi-dry"
+      ],
+      [
+        "Installation",
+        "Bonded, unbonded or floating"
+      ]
+    ]
+  },
+  {
+    "name": "Mondéco Exotic",
+    "slug": "flowcrete-mond-co-exotic",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Mondéco",
+    "type": "Mondéco",
+    "description": "This decorative terrazzo uses reflective and recycled glass for a seamless finish.",
+    "uses": [
+      "Decorative seamless floors"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/9475/mondeco-exotic.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Depth",
+        "6 mm"
+      ],
+      [
+        "Base",
+        "Solvent-free epoxy"
+      ],
+      [
+        "Aggregate",
+        "Recycled and reflective glass"
+      ]
+    ]
+  },
+  {
+    "name": "Flowchem VE H-05",
+    "slug": "flowcrete-flowchem-ve-h-05",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Flowchem",
+    "type": "Flowchem",
+    "description": "A trowelled lining for chemical and mechanical exposure. This variant builds to approximately 5 mm.",
+    "uses": [
+      "Horizontal concrete protection"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/9415/flowchem-ve-h-05.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Binder",
+        "Vinyl ester"
+      ],
+      [
+        "Thickness",
+        "About 5 mm"
+      ],
+      [
+        "Application",
+        "Horizontal trowel finish"
+      ]
+    ]
+  },
+  {
+    "name": "Flowchem VE H-10",
+    "slug": "flowcrete-flowchem-ve-h-10",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Flowchem",
+    "type": "Flowchem",
+    "description": "A trowelled lining for chemical and mechanical exposure. This variant builds to approximately 10 mm.",
+    "uses": [
+      "Horizontal concrete protection"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/9416/flowchem-ve-h-10.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Binder",
+        "Vinyl ester"
+      ],
+      [
+        "Thickness",
+        "About 10 mm"
+      ],
+      [
+        "Application",
+        "Horizontal trowel finish"
+      ]
+    ]
+  },
+  {
+    "name": "Flowchem VE H-15",
+    "slug": "flowcrete-flowchem-ve-h-15",
+    "brand": "flowcrete",
+    "category": "industrial-flooring",
+    "group": "Flowchem",
+    "type": "Flowchem",
+    "description": "A trowelled lining for chemical and mechanical exposure. This variant builds to approximately 15 mm.",
+    "uses": [
+      "Horizontal concrete protection"
+    ],
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "categoryImage": true,
+    "availability": "Availability confirmed on enquiry",
+    "officialSourceUrl": "https://www.flowcrete.in/technical-zone/technical-downloads/",
+    "datasheetUrl": "https://www.flowcrete.in/media/9413/flowchem-ve-h-15.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Binder",
+        "Vinyl ester"
+      ],
+      [
+        "Thickness",
+        "About 15 mm"
+      ],
+      [
+        "Application",
+        "Horizontal trowel finish"
+      ]
+    ]
   }
 ]
