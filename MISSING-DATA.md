@@ -73,3 +73,9 @@ Manufacturer reference https://construction.bekaert.com/
 - Exact model or India data sheet still needed — Bekaert Dramix Steel Fibre – Industrial Flooring, Bekaert Dramix Steel Fibre – Precast, Bekaert Dramix Steel Fibre – Tunnels & Shotcrete
 - Name present. Confirm India variant and technical details — Dramix 4D 80/60BGPE
 - No accessible India sheet at supplied link — Dramix 3D 80/60BG
+
+### SGPCC Plywood 
+
+Manufacturer reference https://www.sgpcc.in/ 
+
+- Owner specification and approval required — Beyond Film Faced Shuttering Plywood, Imported Pinewood Battens & Runners (all sizes)

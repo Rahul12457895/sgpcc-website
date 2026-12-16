@@ -29,3 +29,4 @@ Checked counts include source searches with no exact match and Appendix A overla
 | CIPY | 9 | 9 | 3 | 3 | 6 |
 | Flowcrete | 10 | 10 | 5 | 0 | 10 |
 | Bekaert | 3 | 6 | 0 | 0 | 6 |
+| SGPCC Plywood | 2 | 2 | 0 | 0 | 2 |
