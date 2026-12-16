@@ -45,3 +45,9 @@ Manufacturer reference https://stpltd.com/
 
 - Exact model or India data sheet still needed — STP Waterproofing Systems, STP Concrete Admixtures, STP Grouts, STP Epoxy Flooring & Floor Hardeners, STP Restofix Repair Systems, STP Sealants, STP Curing Compound, STP Protective & Anti-Corrosion Coatings, STP Primers
 - Manufacturer sheet located. Match variant and extract technical data — ShaliBond EPDM, ShaliBond ST, ShaliBond TPO, ShaliFloor 4 PUS, ShaliFloor Li LH, ShaliFloor SL ASC 3E, ShaliFloor SL PU 1, ShaliFloor SL UL 2ES, ShaliFloor Screed, ShaliGrout EP 10 M, ShaliGrout PU 2K, ShaliPlast PCE 200 B, ShaliPlast PCE 300 VM, ShaliPlast PCE 400 H, ShaliSeal PS PG I, ShaliSeal PU T
+
+### MC-Bauchemie 
+
+Manufacturer reference https://www.mc-bauchemie.in/ 
+
+- Exact model or India data sheet still needed — MC Concrete Admixtures, MC Grouts, MC Curing Agents, MC Release Agents (Shuttering Oil), MC Floor Coatings, MC Waterproofing Systems, MC Joints & Sealants, MC Concrete Repair, MC Injection Systems, MC Surface Protection
