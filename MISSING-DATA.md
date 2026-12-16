@@ -79,3 +79,9 @@ Manufacturer reference https://construction.bekaert.com/
 Manufacturer reference https://www.sgpcc.in/ 
 
 - Owner specification and approval required — Beyond Film Faced Shuttering Plywood, Imported Pinewood Battens & Runners (all sizes)
+
+### Tata Tiscon 
+
+Manufacturer reference https://tatatiscon.co.in/ 
+
+- Check outstanding sizes, test values and packing against India sheet — Tata Tiscon 550SD TMT Rebar, Tata Tiscon CRS550D, Tata Tiscon Superlinks, Tata Tiscon GFX Superlinks

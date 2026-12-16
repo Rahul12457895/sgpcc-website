@@ -1374,5 +1374,61 @@
   "flowcrete-expressions": {
     "sourceCheckedOn": "2026-12-16",
     "officialSourceUrl": "http://www.flowcrete.in/our-products/product-ranges/expressions-creative-flooring/"
+  },
+  "tata-tiscon-550sd": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://tatatiscon.co.in/tata-tiscon-550sd-tmt-rebar",
+    "specifications": [
+      [
+        "Grade",
+        "550SD"
+      ],
+      [
+        "Reference",
+        "IS 1786:2008"
+      ],
+      [
+        "Elongation",
+        "At least 16%"
+      ]
+    ]
+  },
+  "tata-tiscon-crs550d": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://tatatiscon.co.in/tata-tiscon-crs550d",
+    "specifications": [
+      [
+        "Grade",
+        "CRS550D"
+      ]
+    ]
+  },
+  "tata-tiscon-superlinks": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://tatatiscon.co.in/tata-tiscon-superlinks",
+    "specifications": [
+      [
+        "Stirrup variants",
+        "6 mm and 8 mm"
+      ],
+      [
+        "Hook length",
+        "65 mm"
+      ],
+      [
+        "Interlock angle",
+        "135°"
+      ]
+    ]
+  },
+  "tata-tiscon-gfx-superlinks": {
+    "officialSourceUrl": "https://tatatiscon.co.in/tata-tiscon-ultima-gfx-coated-superlinks",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Finish",
+        "GFX coating"
+      ]
+    ]
   }
 }
