@@ -954,5 +954,285 @@
         "+5°C to +40°C"
       ]
     ]
+  },
+  "pidilite-lw-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.drfixit.co.in/products/dr-fixit-pidiproof-lw/detail",
+    "datasheetUrl": "https://www.drfixit.co.in/download-pdf?pdf_link=https%3A%2F%2Fdrfixit-stg.s3.ap-south-1.amazonaws.com%2Fassets%2Ffiles%2Flibraries%2F17881818446a957d5493881.pdf&file_name=17881818446a957d5493881.pdf"
+  },
+  "pidilite-pidicrete-urp": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.drfixit.co.in/products/dr-fixit-pidicrete-urp/detail",
+    "datasheetUrl": "https://www.drfixit.co.in/download-pdf?pdf_link=https%3A%2F%2Fdrfixit-stg.s3.ap-south-1.amazonaws.com%2Fassets%2Ffiles%2Flibraries%2F17881825606a95802025b2c.pdf&file_name=17881825606a95802025b2c.pdf"
+  },
+  "pidilite-raincoat-classic": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.drfixit.co.in/products/dr-fixit-raincoat-classic/detail",
+    "datasheetUrl": "https://www.drfixit.co.in/download-pdf?pdf_link=https%3A%2F%2Fdrfixit-stg.s3.ap-south-1.amazonaws.com%2Fassets%2Ffiles%2Flibraries%2F177554454969d4a8e5717ce.pdf&file_name=177554454969d4a8e5717ce.pdf"
+  },
+  "pidilite-roofseal-classic": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.drfixit.co.in/products/dr-fixit-roofseal-classic/detail",
+    "datasheetUrl": "https://www.drfixit.co.in/download-pdf?pdf_link=https%3A%2F%2Fdrfixit-stg.s3.ap-south-1.amazonaws.com%2Fassets%2Ffiles%2Flibraries%2F17887593256a9e4d1d4bbd4.pdf&file_name=17887593256a9e4d1d4bbd4.pdf"
+  },
+  "pidilite-fastflex": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.drfixit.co.in/products/dr-fixit-fastflex/detail",
+    "datasheetUrl": "https://www.drfixit.co.in/download-pdf?pdf_link=https%3A%2F%2Fdrfixit-stg.s3.ap-south-1.amazonaws.com%2Fassets%2Ffiles%2Flibraries%2F177554377669d4a5e0285d3.pdf&file_name=177554377669d4a5e0285d3.pdf"
+  },
+  "pidilite-bathseal-select": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.drfixit.co.in/products/dr-fixit-bathseal-select/detail",
+    "datasheetUrl": "https://www.drfixit.co.in/download-pdf?pdf_link=https%3A%2F%2Fdrfixit-stg.s3.ap-south-1.amazonaws.com%2Fassets%2Ffiles%2Flibraries%2F17881816646a957ca03f9c5.pdf&file_name=17881816646a957ca03f9c5.pdf"
+  },
+  "pidilite-crack-x": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.drfixit.co.in/products/dr-fixit-crack-x/detail",
+    "datasheetUrl": "https://www.drfixit.co.in/download-pdf?pdf_link=https%3A%2F%2Fdrfixit-stg.s3.ap-south-1.amazonaws.com%2Fassets%2Ffiles%2Flibraries%2F173260779767457f352ad34.pdf&file_name=173260779767457f352ad34.pdf"
+  },
+  "pidilite-plaster-master": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.drfixit.co.in/products/dr-fixit-plaster-master/detail",
+    "datasheetUrl": "https://www.drfixit.co.in/download-pdf?pdf_link=https%3A%2F%2Fdrfixit-stg.s3.ap-south-1.amazonaws.com%2Fassets%2Ffiles%2Flibraries%2F173260753767457e3184951.pdf&file_name=173260753767457e3184951.pdf"
+  },
+  "pidilite-polyplus-cp-admix": {
+    "name": "Dr. Fixit Polyplus CP Admix",
+    "group": "Waterproofing admixtures",
+    "type": "Waterproofing admixtures",
+    "description": "Mixed into concrete, this crystalline admixture reduces the passage of water through the concrete itself.",
+    "uses": [
+      "Integral concrete waterproofing"
+    ],
+    "category": "waterproofing",
+    "brand": "pidilite",
+    "slug": "pidilite-polyplus-cp-admix",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Type",
+        "Single-component crystalline admixture"
+      ],
+      [
+        "Packaging",
+        "20 kg bag"
+      ],
+      [
+        "Shelf life",
+        "12 months from manufacture"
+      ],
+      [
+        "Storage",
+        "Cool, dry and away from direct sunlight"
+      ]
+    ],
+    "officialSourceUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/154-dr-fixit-polyplus-cp-admix",
+    "datasheetUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/154-dr-fixit-polyplus-cp-admix",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  "pidilite-piditop-333": {
+    "name": "Dr. Fixit Piditop 333",
+    "group": "Floor hardeners",
+    "type": "Floor hardeners",
+    "description": "Piditop becomes part of the wearing surface of a freshly poured slab. Its graded aggregate helps the floor resist wear and impact.",
+    "uses": [
+      "Industrial floors",
+      "Commercial slabs"
+    ],
+    "category": "industrial-flooring",
+    "brand": "pidilite",
+    "slug": "pidilite-piditop-333",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Type",
+        "Non-metallic floor hardener"
+      ],
+      [
+        "Base",
+        "Portland cement, graded aggregates and polymer additives"
+      ],
+      [
+        "Packaging",
+        "25 kg bag"
+      ],
+      [
+        "Base concrete",
+        "At least 300 kg/m³ cement"
+      ],
+      [
+        "Site slump",
+        "75–100 mm"
+      ]
+    ],
+    "officialSourceUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/806-dr-fixit-piditop-333",
+    "datasheetUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/806-dr-fixit-piditop-333",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  "pidilite-curing-compound": {
+    "name": "Dr. Fixit Curing Compound",
+    "group": "Curing compounds",
+    "type": "Curing compounds",
+    "description": "A temporary film helps slow moisture loss while the concrete cures. Surface texture affects how far each litre goes.",
+    "uses": [
+      "Concrete curing"
+    ],
+    "category": "admixtures-curing",
+    "brand": "pidilite",
+    "slug": "pidilite-curing-compound",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Base",
+        "Water-based wax emulsion"
+      ],
+      [
+        "Colour",
+        "White"
+      ],
+      [
+        "Packaging",
+        "30 L"
+      ],
+      [
+        "Coverage",
+        "3–5 m²/L depending on surface"
+      ],
+      [
+        "Shelf life",
+        "24 months from manufacture"
+      ]
+    ],
+    "officialSourceUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/904-dr-fixit-curing-compound",
+    "datasheetUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/904-dr-fixit-curing-compound",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  "pidilite-pidiseal-ps43": {
+    "name": "Dr. Fixit Pidiseal PS43 Grey",
+    "group": "Joint sealants",
+    "type": "Joint sealants",
+    "description": "A flexible joint sealant for details where resistance to fuel is important. Include joint width and depth when requesting a quantity estimate.",
+    "uses": [
+      "Joint sealing"
+    ],
+    "category": "sealants-joints",
+    "brand": "pidilite",
+    "slug": "pidilite-pidiseal-ps43",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Components",
+        "Two"
+      ],
+      [
+        "Base",
+        "Polysulphide"
+      ],
+      [
+        "Colour",
+        "Grey"
+      ],
+      [
+        "Packaging",
+        "6.5 kg or 32 kg"
+      ]
+    ],
+    "officialSourceUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/543-dr-fixit-pidiseal-ps43-grey",
+    "datasheetUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/543-dr-fixit-pidiseal-ps43-grey",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  "pidilite-torchshield-p": {
+    "name": "Dr. Fixit Torchshield P 2050/3050/4050",
+    "group": "Membranes",
+    "type": "Membranes",
+    "description": "Torchshield P is a roll membrane for waterproofing. The thinner option has a longer roll, so specify both thickness and area.",
+    "uses": [
+      "Membrane waterproofing"
+    ],
+    "category": "waterproofing",
+    "brand": "pidilite",
+    "slug": "pidilite-torchshield-p",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "2 mm roll",
+        "15 m × 1 m"
+      ],
+      [
+        "3 mm roll",
+        "10 m × 1 m"
+      ],
+      [
+        "4 mm roll",
+        "10 m × 1 m"
+      ]
+    ],
+    "officialSourceUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/106-dr-fixit-torchshield-p-2050-3050-4050",
+    "datasheetUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/106-dr-fixit-torchshield-p-2050-3050-4050",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  "pidilite-roff-vitrofix-ultra": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.roff.in/products/roff-vitrofix-ultra-adhesive/"
+  },
+  "pidilite-roff-rainbow": {
+    "name": "Roff Rainbow Tile Mate (RTM)",
+    "group": "Tile grouts",
+    "type": "Tile grouts",
+    "description": "A coloured cement grout that fills gaps between tiles and helps resist water. It can be used on indoor and outdoor finishes.",
+    "uses": [
+      "Wall tile joints",
+      "Floor tile joints"
+    ],
+    "category": "tile-adhesives",
+    "brand": "pidilite",
+    "slug": "pidilite-roff-rainbow",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Base",
+        "Polymer-modified cement"
+      ],
+      [
+        "Pack sizes",
+        "500 g, 1 kg or 10 kg"
+      ],
+      [
+        "Classification",
+        "EN 13888 CG2W"
+      ]
+    ],
+    "officialSourceUrl": "https://www.roff.in/wp-content/uploads/2021/01/ROFF-RAINBOW-TILE-MATE-RTM-TDS-Download.pdf",
+    "datasheetUrl": "https://www.roff.in/wp-content/uploads/2021/01/ROFF-RAINBOW-TILE-MATE-RTM-TDS-Download.pdf"
   }
 }
