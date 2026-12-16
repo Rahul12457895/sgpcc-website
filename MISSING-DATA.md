@@ -132,3 +132,9 @@ Manufacturer reference https://kalikasteels.com/
 
 - Check outstanding sizes, test values and packing against India sheet — Kalika Steel TMT Bars (Fe 500 / Fe 500D / Fe 550D)
 - Confirm dowel bar application, length and grade — Kalika Dowel Bars
+
+### Mapei 
+
+Manufacturer reference https://www.mapei.com/in/en-in/ 
+
+- India website returned HTTP 403. Obtain India TDS — Mapei Adesilex P9, Mapei Keraflex, Mapei Kerabond, Mapei Kerabond T, Mapei Elastorapid, Mapei Granirapid, Mapei Ultralite S1, Mapei Kerapoxy, Mapei Kerapoxy CQ, Mapei Ultracolor Plus, Mapei Keracolor FF, Mapei Keracolor GG, Mapei Mapelastic Smart, Mapei Mapelastic Foundation, Mapei Aquaflex Roof, Mapei Purtop 1000, Mapei Purtop Easy, Mapei Idrosilex, Mapei Plastimul, Mapei Mapeband, Mapei Idrostop, Mapei Idrostop B25, Mapei Mapeproof Swell, Mapei Mapesil LM, Mapei Mapefoam, Mapei Dynamon SX, Mapei Dynamon SP1, Mapei Mapefluid N200, Mapei Mapeplast N10, Mapei Mapeplast SF, Mapei Mapetard, Mapei Expancrete, Mapei Mapecure E, Mapei Mapegrout T40, Mapei Mapegrout T60, Mapei Mapegrout SV, Mapei Planitop HDM Maxi, Mapei Mapefill R, Mapei Planigrout 300, Mapei Mapefer, Mapei Eporip, Mapei Epojet, Mapei Epojet LV, Mapei MapeWrap 31, Mapei Mapefloor I 500 W, Mapei Mapefloor I 900, Mapei Mapefloor CPU/HD, Mapei Mapetop N AR6, Mapei Nivoplan, Mapei Ultraplan Eco, Mapei Mapeprim SP, Mapei Primer G, Mapei Primer SN, Mapei Lampocem, Mapei Malech, Mapei Mapetherm AR1
