@@ -16,18 +16,26 @@ const rules={
   const count=value.replace(/\D/g,'').length
   return (/^\+?[\d\s().-]+$/.test(value.trim()) && count>=10 && count<=15)||'Enter a valid phone number'
  }},
- quantity:{maxLength:80},message:{maxLength:1200},
+ company:{required:'Enter your company',validate:v=>!!v.trim()||'Enter your company'},
+ product:{validate:v=>!!v?.trim()||'Enter a product or brand'},
+ email:{pattern:{value:/^[^@\s]+@[^@\s]+\.[^@\s]+$/,message:'Enter a valid email'}},
+ pin:{pattern:{value:/^[1-9]\d{5}$/,message:'Enter a six-digit PIN code'},required:'Enter the delivery PIN code'},
+ date:{required:'Select the required date',validate:v=>v>=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Kolkata'})||'Select today or a later date'},
+ unit:{validate:v=>!!v?.trim()||'Enter a unit'},
+ quantity:{validate:v=>Number(v)>0 && Number.isFinite(Number(v))||'Enter a positive quantity'},message:{maxLength:1200},
 }
 
 /** Prepare a draft for the user to review and send in WhatsApp. */
-export default function QuoteForm({defaultService='',compact=false,homepage=false}){
+export default function QuoteForm({product='',city='',region='',defaultService='',compact=false,homepage=false}){
  const categories=homepage?homeCategories:services
  const formId=useId()
  const [handoff,setHandoff]=useState(''),[email,setEmail]=useState(''),[prepared,setPrepared]=useState(false)
- const {register,handleSubmit,formState:{errors,isSubmitting}}=useForm({defaultValues:{name:'',phone:'',city:'',service:defaultService,quantity:'',message:''}})
+ const {register,handleSubmit,formState:{errors,isSubmitting}}=useForm({defaultValues:{name:'',phone:'',city,product,region,service:defaultService,quantity:'',message:''}})
  const submit=data=>{
+  if(data.website)return
+  window.va?.('event',{name:'Bulk quote prepared'})
   const values={...data,name:data.name.trim(),phone:data.phone.trim(),city:data.city.trim()}
-  const message=['Hi SGPCC, I need a project quotation.',`Name: ${values.name}`,`Phone: ${values.phone}`,`Project city: ${values.city}`,`Service: ${categories.find(s=>s.slug===values.service)?.title}`,`Area / quantity: ${values.quantity||'Not specified'}`,`Requirements: ${values.message||'Please contact me.'}`].join('\n')
+  const message=['Hi SGPCC, I need a project quotation.',`Name: ${values.name}`,`Company: ${values.company}`,`Phone: ${values.phone}`,values.email&&`Email: ${values.email}`,`Product: ${values.product}`,values.region&&`Region: ${values.region}`,`PIN: ${values.pin}`,`Required date: ${values.date}`,`Project city: ${values.city}`,`Service: ${categories.find(s=>s.slug===values.service)?.title}`,`Area / quantity: ${values.quantity} ${values.unit}`,`Requirements: ${values.message||'Please contact me.'}`].filter(Boolean).join('\n')
   const url=whatsappHref(message)
   const mail=`mailto:${config.contacts.email}?subject=${encodeURIComponent('Project Quotation | SGPCC')}&body=${encodeURIComponent(message)}`
   setHandoff(url);setEmail(mail);setPrepared(true)
@@ -45,7 +53,7 @@ export default function QuoteForm({defaultService='',compact=false,homepage=fals
   return <div className="min-w-0"><label htmlFor={id} className={homepage?'block text-sm font-semibold text-ink':'text-sm font-bold text-ink'}>{label}{required&&<span aria-hidden="true"> *</span>}</label>
    {name==='service'?<select className={inputStyle} {...register(name,options)} {...accessibility}><option value="">{homepage?'Select a category':'Select a service'}</option>{categories.map(s=><option value={s.slug} key={s.slug}>{s.title}</option>)}</select>
     :name==='message'?<textarea rows={3} maxLength={1200} className={`${fieldStyle} min-h-24`} {...register(name,options)} {...accessibility} placeholder="Material grade, site conditions, delivery target…"/>
-    :<input className={inputStyle} {...register(name,options)} {...accessibility} maxLength={name==='name'?100:name==='phone'?30:80} type={name==='phone'?'tel':'text'} inputMode={name==='phone'?'tel':undefined} autoComplete={name==='name'?'name':name==='phone'?'tel':name==='city'?'address-level2':undefined} placeholder={name==='quantity'?(homepage?'e.g. 200 MT or 20,000 sq ft':'e.g. 20,000 sq ft or 200 MT'):undefined}/>}
+    :<input className={inputStyle} {...register(name,options)} {...accessibility} maxLength={name==='name'?100:name==='phone'?30:80} type={({phone:'tel',email:'email',date:'date'})[name]||'text'} inputMode={({phone:'tel',quantity:'decimal',pin:'numeric'})[name]} autoComplete={name==='name'?'name':name==='phone'?'tel':name==='city'?'address-level2':undefined} placeholder={({quantity:'e.g. 200',unit:'e.g. MT, bags, m²'})[name]}/>}
    {errors[name]&&<span id={`${id}-error`} role="alert" className="mt-1 block text-xs font-semibold text-[#A62232]">{String(errors[name]?.message)}</span>}
   </div>
  }
@@ -59,9 +67,17 @@ export default function QuoteForm({defaultService='',compact=false,homepage=fals
   <div className="mt-5 grid gap-4 sm:grid-cols-2">
    {field(homepage?'Name':'Your name','name',{required:true})}
    {field(homepage?'Phone':'Phone number','phone',{required:true})}
+   <input type="text" hidden tabIndex={-1} autoComplete="off" {...register('website')}/>
+   {field('Company','company',{required:true})}
+   {field('Email (optional)','email')}
+   {region&&field('Delivery region','region')}
+   {field('Product or brand','product',{required:true})}
    {field('Project city','city',{required:true})}
    {field(homepage?'Category':'Service','service',{required:true})}
-   <div className="sm:col-span-2">{field(homepage?'Quantity':'Approx. area (sq ft) / quantity','quantity')}</div>
+   {field('Delivery PIN code','pin',{required:true})}
+   {field('Quantity','quantity',{required:true})}
+   {field('Unit','unit',{required:true})}
+   {field('Required date','date',{required:true})}
    <div className="sm:col-span-2">{field('Additional requirements','message')}</div>
   </div>
   <button disabled={isSubmitting} type="submit" className="btn-whatsapp mt-5 w-full disabled:opacity-50">

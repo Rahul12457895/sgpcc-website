@@ -33,7 +33,7 @@ export default function ProductGallery({product}){
   <div className="relative aspect-[4/3] touch-pan-y overflow-hidden rounded-3xl bg-white shadow-xl">
    {images.map((src,i)=><Image key={src} fill src={src} priority={i===0} quality={90}
      sizes="(min-width:1280px) 580px, (min-width:1024px) 46vw, 100vw"
-     alt={name+' – supplied by SGPCC, photo '+(i+1)} aria-hidden={i!==index}
+     alt={product.categoryImage ? 'Illustrative category photo' : name+' – supplied by SGPCC, photo '+(i+1)} aria-hidden={i!==index}
      className={'object-contain p-4 motion-safe:transition-opacity '+(i===index?'opacity-100':'opacity-0')}/>)}
   </div>
   {count>1 && <>

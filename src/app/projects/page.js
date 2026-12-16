@@ -1,3 +1,4 @@
+import {redirect} from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
 import {publishedProjects} from '@/content/projects'
@@ -13,6 +14,7 @@ export const metadata = {
 }
 
 export default function ProjectsPage() {
+  if(!publishedProjects.length)redirect('/industrial-supply-india')
   return <>
     <header className="hero-warm border-b border-brand-border py-14 sm:py-20">
       <div className="container-responsive">

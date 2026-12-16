@@ -5,22 +5,22 @@ import config from '@/content/site.config'
 import {buildingMaterials} from '@/lib/services'
 
 // ---- Edit these numbers here ----
-const FOUNDED_YEAR=1999
-const CLIENTS=30          // shown as "30+"
+
+const REGIONS=11          // shown as "30+"
 // ---------------------------------
 
 const offices=((config.offices??config.contacts?.offices)?.length??3)+1 // branches + head office
 
 const stats=[
- {value:new Date().getFullYear()-FOUNDED_YEAR,suffix:'+',label:'Years in Business',note:`Supplying projects since ${FOUNDED_YEAR}`,Icon:CalendarCheck,
+ {value:config.contacts.phones.length,suffix:'',label:'Contact lines',note:'Sales, support and projects',Icon:CalendarCheck,
   card:'border-[#EBC7CD] to-[#FBEAED]',bar:'#9A1B2F',iconBg:'#F8DDE2',iconColor:'#7A1526'},
  {value:buildingMaterials.length,suffix:'',label:'Product Categories',note:'Cement to industrial flooring',Icon:Boxes,
   card:'border-[#E8D394] to-[#FFF3CB]',bar:'#C18A00',iconBg:'#FFF1B8',iconColor:'#825600'},
- {value:config.partnerBrandMinimum,suffix:'+',label:'Authorised Brands',note:'Direct dealerships, certificates on request',Icon:Handshake,
+ {value:config.partnerBrandMinimum,suffix:'+',label:'Product brands',note:'Compare project options',Icon:Handshake,
   card:'border-[#D6D0ED] to-[#EFEDF9]',bar:'#444791',iconBg:'#E9E6F7',iconColor:'#444791'},
- {value:CLIENTS,suffix:'+',label:'Trusted Clients',note:'Builders, contractors and industry',Icon:Building2,
+ {value:REGIONS,suffix:'',label:'Supply regions',note:'Industrial areas across India',Icon:Building2,
   card:'border-[#C7DAEE] to-[#E8F1FA]',bar:'#1F5E9C',iconBg:'#DCEAF7',iconColor:'#174A7C'},
- {value:offices,suffix:'',label:'Offices',note:'Bhiwadi · Gurugram · Pune · Delhi',Icon:MapPinned,
+ {value:offices,suffix:'',label:'Locations',note:'Bhiwadi · Gurugram · Pune · Delhi',Icon:MapPinned,
   card:'border-[#C9E1D5] to-[#E9F4EF]',bar:'#247B58',iconBg:'#DDF0E5',iconColor:'#17633C'},
 ]
 

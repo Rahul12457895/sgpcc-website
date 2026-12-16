@@ -5,7 +5,7 @@ import StatsRow from '@/components/StatsRow'
 import Dealerships from '@/components/Dealerships'
 import Services from '@/components/Services'
 import WhySGPCC from '@/components/WhySGPCC'
-import Clients from '@/components/Clients'
+import BulkSupply from '@/components/BulkSupply'
 import HowItWorks from '@/components/HowItWorks'
 import FAQ from '@/components/FAQ'
 import Contact from '@/components/Contact'
@@ -26,4 +26,4 @@ const faqLd={
   '@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a},
  })),
 }
-export default function Home(){return <>{reviewLd&&<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(reviewLd).replace(/</g,'<')}}/>}<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faqLd).replace(/</g,'\\u003c')}}/><Hero/><StatsRow/><Dealerships brands={brandDirectory}/><Services/><WhySGPCC/><Clients/><HowItWorks/><FAQ id="home-faq" items={homeFaqs} title="Frequently Asked Questions" description="Quick answers for contractors, builders and procurement teams." dark/><Contact/><QuoteSection homepage/></>}
+export default function Home(){return <>{reviewLd&&<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(reviewLd).replace(/</g,'<')}}/>}<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(faqLd).replace(/</g,'\\u003c')}}/><Hero/><BulkSupply home/><StatsRow/><Dealerships brands={brandDirectory}/><Services/><WhySGPCC/><HowItWorks/><FAQ id="home-faq" items={homeFaqs} title="Frequently Asked Questions" description="Quick answers for contractors, builders and procurement teams." dark/><Contact/><QuoteSection homepage/></>}

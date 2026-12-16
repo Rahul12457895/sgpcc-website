@@ -136,6 +136,6 @@ function HeaderNavigation(){
  {servicesOpen&&<div id="mobile-services" key="mobile-services" className="ml-2 overflow-hidden border-l-2 border-brand-yellow pl-2 sm:pl-3">
  <CategoryMenu close={close}/>
  <BrandLinks close={close}/><Link href="/#products" onClick={close} className="mobile-link justify-between text-sm text-brand-maroon">All building materials <ArrowUpRight size={17} aria-hidden="true"/></Link>
- </div>}<FlooringLink mobile/><Link href="/#partners" onClick={close} className="mobile-link">Authorised Dealers & Distributors</Link><Link href="/#locations" onClick={close} className="mobile-link">Our locations</Link><Link href="/#contact" onClick={close} className="mobile-link">Contact</Link><Link href="/#quote" onClick={close} className="btn-primary mt-3 w-full">Request quote <ArrowUpRight size={17}/></Link>
+ </div>}<FlooringLink mobile/><Link href="/#partners" onClick={close} className="mobile-link">Building material brands</Link><Link href="/#locations" onClick={close} className="mobile-link">Our locations</Link><Link href="/#contact" onClick={close} className="mobile-link">Contact</Link><Link href="/#quote" onClick={close} className="btn-primary mt-3 w-full">Request quote <ArrowUpRight size={17}/></Link>
  </nav></div>}</header></>
 }

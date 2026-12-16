@@ -15,7 +15,7 @@ function category(section:number, slug:string, title:string, shortDescription:st
     slug, title, category:slug, section:categoryGroups[section], shortDescription, icon,
     href:'/categories/'+slug, image, imageAlt:title+' – SGPCC supply',
     hue:['#444791','#A1282F','#20766D'][section],
-    seoTitle:title+' Supplier & Dealer in India | SGPCC',
+    seoTitle:title+' Bulk Supplier in India | SGPCC',
     seoDescription:supplyDescription(title+' from SGPCC. '+shortDescription),
   }
 }
@@ -26,7 +26,7 @@ export const services: Service[] = [
   category(0,'tmt-steel','TMT Steel Bars','Order reinforcement bars by grade and diameter, along with binding wire and steel mesh.','/images/categories/jsw-rebars.webp','Layers3'),
   category(0,'steel-fibre','Steel Fibre & Rebar Couplers','Explore steel fibre reinforcement and prefabricated links for industrial slabs and concrete structures.','/products/bekaert/bekaert-dramix-precast.jpg','Layers3'),
   {...category(0,'shuttering-plywood','Shuttering Plywood','Ask for film-faced shuttering plywood in standard sizes for concrete formwork.','/images/categories/shuttering-plywood.webp','PanelsTopLeft'),
-    plywoodOptions:[{name:'Beyond Pro',weightKg:30},{name:'Beyond Pro Max',weightKg:34}]},
+},
   category(0,'pinewood','Imported Pinewood (New Zealand)','Specify the section, length and quantity of imported pinewood required for your site.','/images/categories/pinewood.webp','PanelsTopLeft'),
   category(1,'waterproofing','Waterproofing','Protect foundations, roofs and wet areas with membranes, coatings, crystalline systems and underlay sheets.','/products/stp-limited/stp-waterproofing-membranes.jpg','FlaskConical'),
   category(1,'admixtures-curing','Concrete Admixtures, Curing & Shuttering Oil','Control workability, setting time and moisture retention with admixtures, curing compounds and release agents.','/products/mc-bauchemie/mc-admixtures.jpg','FlaskConical'),

@@ -54,10 +54,11 @@ function ProductCard({item, Heading='h3'}) {
   return <article className={s.card} onPointerMove={tilt} onPointerLeave={e=>{e.currentTarget.firstElementChild.style.transform=''}}>
     <div className={s.tilt}>
       <ProductLink product={item}><div className={s.cardArt}>
-        <Image fill quality={90} src={item.image} alt={item.name+" – supplied by SGPCC"} sizes="(min-width:1280px) 390px, (min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw"/>
+        <Image fill quality={90} src={item.image} alt={item.categoryImage ? item.categoryTitle : item.name+" – supplied by SGPCC"} sizes="(min-width:1280px) 390px, (min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw"/>
       </div></ProductLink>
       <div className="flex flex-1 flex-col p-5">
         <Heading className="text-xl font-extrabold leading-tight text-ink"><ProductLink product={item}>{item.name}</ProductLink></Heading>
+        {item.categoryImage&&<p className="text-sm text-slate-copy">Category photo · Availability confirmed on enquiry</p>}
         <SizeRange product={item}/>
         <p className="mt-2 line-clamp-2 text-sm leading-6 text-[#46546C]" title={item.description}>{item.description}</p>
         <Uses uses={item.uses}/>

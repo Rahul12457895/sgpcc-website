@@ -232,7 +232,11 @@ const newProducts = [...extraProducts2, ...extraProducts3].filter(item => {
   return true
 })
 
-export const allProducts = [...existing, ...newProducts].map(item => {
+import reviews from './reviews.json'
+import additions from './additions.json'
+
+export const allProducts = [...existing, ...newProducts, ...additions].map(original => {
+  const item = {...original,...reviews[original.slug]}
   const images = productImageUpdates[item.slug] ?? item.images ?? (item.image ? [item.image] : [])
   return {
     ...item,
@@ -262,6 +266,8 @@ function productPhoto({image, brand, slug}) {
 
 const gallerySlugs = new Set([...Object.keys(productImageUpdates), ...extraProducts3.map(p=>p.slug)])
 const catalogue = allProducts.flatMap(product => {
+  if (product.status === 'draft') return []
+  if (product.categoryImage && product.status === 'ready' && localFile(product.image)) return [product]
   const images = product.images.map((image, i) => productPhoto({
     image, brand: product.brand,
     slug: gallerySlugs.has(product.slug) || product.images.length > 1

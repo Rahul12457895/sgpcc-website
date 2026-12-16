@@ -1,3 +1,4 @@
+import EnquiryEvents from '@/components/EnquiryEvents'
 import Script from 'next/script'
 import {Source_Sans_3,Manrope} from 'next/font/google'
 import {brands} from '@/content/brands'
@@ -33,7 +34,7 @@ const businessSchema={
  name:company.name,
  legalName:company.name,
  alternateName:company.brand,
- foundingDate:'1999',
+
  url:siteUrl,
  logo:`${siteUrl}${company.logo}`,
  image:`${siteUrl}/og-image.png`,
@@ -45,7 +46,7 @@ const businessSchema={
  areaServed:india,
  department:[
   branch('Bhiwadi','Head Office',headAddress),
-  ...contacts.offices.map(({city,lines,label})=>{
+  ...contacts.offices.filter(o=>!o.city.startsWith("Gurugram")).map(({city,lines,label})=>{
    const [locality,region]=city.split(', ')
    return branch(locality,label,{
     '@type':'PostalAddress',name:lines.join(', '),streetAddress:lines.slice(0,-1).join(', '),
@@ -62,7 +63,7 @@ const websiteSchema = {
  '@context':'https://schema.org','@type':'WebSite',name:'SGPCC Building Materials',url:config.siteUrl,
  potentialAction:{'@type':'SearchAction',target:'https://sgpcc.in/search?q={search_term_string}','query-input':'required name=search_term_string'},
 }
-export default function RootLayout({children}){return <html lang="en-IN"><body className={`${bodyFont.variable} ${headingFont.variable} bg-canvas text-ink antialiased`}><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(businessSchema).replace(/</g,'\\u003c')}}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(websiteSchema)}}/><MotionProvider><Header/><main id="main-content" className="min-h-[calc(100vh-76px)]">{children}</main><Footer/><MobileActions/></MotionProvider>
+export default function RootLayout({children}){return <html lang="en-IN"><body className={`${bodyFont.variable} ${headingFont.variable} bg-canvas text-ink antialiased`}><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(businessSchema).replace(/</g,'\\u003c')}}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(websiteSchema)}}/><EnquiryEvents/><MotionProvider><Header/><main id="main-content" className="min-h-[calc(100vh-76px)]">{children}</main><Footer/><MobileActions/></MotionProvider>
   {process.env.VERCEL === '1' && (
     <>
       <Script src="/_vercel/insights/script.js" strategy="lazyOnload"/>

@@ -1,4 +1,5 @@
 import {supplyDescription} from '@/content/supply-seo'
+import BulkSupply from '@/components/BulkSupply'
 import Link from 'next/link'
 import {notFound} from 'next/navigation'
 import {brandDirectory, catalogue, displayItem} from '@/lib/catalogue'
@@ -30,8 +31,8 @@ async function getBrand(params) {
 
 export async function generateMetadata({params}) {
   const {name, href, logo} = await getBrand(params)
-  const title = `${name} Authorised Dealer & Distributor in India | SGPCC`
-  const description = supplyDescription(`Request bulk pricing from SGPCC, an authorised dealer and distributor of ${name}.`)
+  const title = `${name} Bulk Supplier in India | SGPCC`
+  const description = supplyDescription(`Request bulk pricing from SGPCC for ${name}.`)
   const url = config.siteUrl + href
   return {
     title: {absolute: title}, description, alternates: {canonical: url},
@@ -67,7 +68,7 @@ export default async function BrandPage({params}) {
   const {categories} = brandDirectory.find(b=>b.slug===brand.slug)
   const ranges = categories.map(slug=>buildingMaterials.find(service=>service.slug===slug))
   const items = catalogue.filter(item=>item.brand===brand.slug).map(displayItem)
-  const photos = await heroPhotos(items)
+  const photos = await heroPhotos(items.filter(item=>!item.categoryImage))
   const peers = brandDirectory.filter(b=>b.slug!==brand.slug && b.categories.some(c=>categories.includes(c)))
   const color = brand.color ?? '#22254E'
   const [r,g,b] = color.slice(1).match(/../g).map(hex=>Number.parseInt(hex,16)/255)
@@ -87,14 +88,14 @@ export default async function BrandPage({params}) {
           <div className="mt-4 flex w-fit min-w-36 max-w-full p-[18px] items-center justify-center rounded-[20px] bg-white shadow-xl">
             <LogoImage src={brand.logo} name={name} alt={name+" logo"} height="56px" eager/>
           </div>
-          <p className="type-overline mt-3 text-[var(--accent)]">Authorised dealer &amp; distributor</p>
+          <p className="type-overline mt-3 text-[var(--accent)]">Project procurement</p>
           <h1 className="mt-1 text-[34px] font-extrabold leading-[1.1] tracking-[-.045em] sm:text-[44px] xl:text-[56px]">{name}</h1>
-          <p className="mt-2 text-[17px] font-medium leading-tight lg:text-xl">Authorised Dealer &amp; Distributor – Pan-India Supply</p>
+          <p className="mt-2 text-[17px] font-medium leading-tight lg:text-xl">Bulk Supply &amp; Project Quote</p>
           <p className="mt-2 max-w-[520px] text-[17px] leading-snug text-white/90">Bulk {name} supply for industrial and commercial projects across India.</p>
           <div className={s.stats}>
             <span>{total} product{total===1?'':'s'}{!items.length && ' on enquiry'}</span>
             <span>{categories.length} categor{categories.length===1?'y':'ies'}</span>
-            <span>4 branches</span>
+            <span>Pan-India enquiries</span>
           </div>
           {!items.length && <p className="mt-2 font-semibold text-[var(--accent)]">Full product range available – ask our team</p>}
           <div className="mt-4 flex flex-wrap gap-3">
@@ -106,6 +107,7 @@ export default async function BrandPage({params}) {
         {!!photos.length && <Orbit items={photos.map(({image,name,href})=>({image,name,href}))}/>}
       </div>
     </section>
+    <BulkSupply product={name}/>
     <div id="brand-products">
       {items.length ? <BrandProducts key={brand.slug} name={name} items={items} categories={ranges.map(({title,slug})=>({title,slug}))}/>
         : <div className="container-responsive pt-12"><EnquiryList brand={brand}/></div>}

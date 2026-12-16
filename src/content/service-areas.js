@@ -15,7 +15,7 @@ export const serviceAreas = [
     slug: 'gurugram', name: 'Gurugram', region: 'Haryana',
     title: 'Bulk Construction Material Supplier in Gurugram',
     description: 'Project-based cement, TMT steel, formwork and construction chemical enquiries for commercial and industrial sites in Gurugram.',
-    introduction: 'SGPCC’s listed Gurugram branch supports bulk procurement enquiries for commercial builds, warehouses and industrial projects. The team reviews material specifications and construction schedules to prepare a project-based supply proposal.',
+    introduction: 'SGPCC takes bulk procurement enquiries for commercial builds, warehouses and industrial projects. The team reviews material specifications and construction schedules to prepare a project-based supply proposal.',
     coverage: 'We consider requirements in Gurugram and the surrounding Haryana and Delhi NCR project corridor. Site access, vehicle restrictions and unloading arrangements should be included in the delivery brief; feasibility is confirmed per enquiry.',
     focus: 'Phased Procurement for Commercial Builds',
     focusText: 'Share floor-wise or phase-wise requirements for TMT reinforcement, shuttering plywood and concrete-related materials. Waterproofing, tile adhesives and finishing products can be reviewed against the project specification as work progresses.',

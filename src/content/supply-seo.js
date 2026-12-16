@@ -1,7 +1,7 @@
 export const india = {'@type': 'Country', name: 'India'}
 
 export function supplyDescription(intro) {
-  return intro + ' We supply across India from branches in Bhiwadi (Rajasthan), Gurugram, Delhi NCR and Pune. Key regions include Rajasthan, Haryana, Delhi NCR, Uttar Pradesh, Maharashtra, Gujarat, Madhya Pradesh and Punjab.'
+  return intro + ' Contact SGPCC in Bhiwadi for project supply across India.'
 }
 
 export function productOffer(siteUrl, href) {

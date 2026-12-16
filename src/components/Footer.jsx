@@ -13,7 +13,7 @@ const flooringUrl = process.env.NEXT_PUBLIC_FLOORING_URL?.trim()
 const companyLinks = [
   ['Home', '/'],
   ['Brands', '/#partners'],
-  ['Clients', '/#clients'],
+  ['Supply regions', '/industrial-supply-india'],
   ['Locations', '/#locations'],
   ['Industrial areas', '/#service-areas'],
 ]
@@ -73,8 +73,8 @@ export default function Footer() {
               <span className="mt-0.5 block text-sm font-semibold">{company.brand.replace(company.shortName, '').trim()}</span>
             </span>
           </Link>
-          <p className="mt-4 max-w-sm leading-6 text-slate-300">Authorised dealer of {config.partnerBrandMinimum}+ building material brands since 1999, supplying industrial and commercial projects across India.</p>
-          <p className="mt-5 inline-flex rounded-lg border border-[#F9DB69]/25 bg-[#F9DB69]/5 px-3 py-1.5 text-xs font-semibold text-[#F9DB69]">Authorised UltraTech dealer</p>
+          <p className="mt-4 max-w-sm leading-6 text-slate-300">Project supply from {config.partnerBrandMinimum}+ building material brands, serving industrial and commercial projects across India.</p>
+          <p className="mt-5 inline-flex rounded-lg border border-[#F9DB69]/25 bg-[#F9DB69]/5 px-3 py-1.5 text-xs font-semibold text-[#F9DB69]">Bulk enquiries welcome</p>
         </div>
 
         <nav aria-label="Footer products">
@@ -102,7 +102,7 @@ export default function Footer() {
         </nav>
 
         <div>
-          <h3 className={heading}>Offices</h3>
+          <h3 className={heading}>Locations</h3>
           <ul className="space-y-4">
             {offices.map(({city, state, slug, head}) => <li key={city}>
               {slug ? <Link href={`/locations/${slug}`} className={`font-semibold ${link}`}>{city}</Link> : city}
@@ -114,6 +114,7 @@ export default function Footer() {
 
         <FooterContact/>
       </div>
+      <Link href="/industrial-supply-india" className="mt-6 inline-block font-bold text-brand-yellow">Industrial supply across India →</Link>
       <BrandLinks dark/>
       {publishedCities.length>0 && <nav aria-labelledby="supply-cities" className="mt-9 border-t border-white/15 pt-6">
         <h3 id="supply-cities" className="text-base font-extrabold text-white">We supply across India</h3>
