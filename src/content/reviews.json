@@ -1522,5 +1522,51 @@
     "officialSourceUrl": "https://www.jindalpanther.com/cut-and-bend-rebar",
     "sourceCheckedOn": "2026-12-16",
     "specifications": []
+  },
+  "kamdhenu-nxt": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.kamdhenulimited.com/product/kamdhenu-nxt",
+    "specifications": [
+      [
+        "Grade shown",
+        "Fe 550"
+      ],
+      [
+        "Minimum yield stress",
+        "565 N/mm²"
+      ],
+      [
+        "Maximum carbon",
+        "0.25%"
+      ]
+    ]
+  },
+  "kamdhenu-pas-10000": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.kamdhenulimited.com/product/kamdhenu-pas-10000",
+    "specifications": [
+      [
+        "Grade shown",
+        "Fe 550 D"
+      ],
+      [
+        "Minimum yield stress",
+        "565 N/mm²"
+      ],
+      [
+        "Maximum carbon",
+        "0.23%"
+      ]
+    ]
+  },
+  "kamdhenu-structural-steel": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.kamdhenulimited.com/product/kamdhenu-structural-steel",
+    "specifications": [
+      [
+        "Standard",
+        "IS 2062"
+      ]
+    ]
   }
 }

@@ -97,3 +97,9 @@ Manufacturer reference https://www.jswneosteel.in/
 Manufacturer reference https://www.jindalpanther.com/ 
 
 - Check outstanding sizes, test values and packing against India sheet — Jindal Panther TMT Rebar (Fe500D / Fe550D / Fe600 / CRS), Jindal Panther Cut & Bend Rebar, Jindal Panther Welded Wire Mesh, Jindal Panther Binding Wire
+
+### Kamdhenu 
+
+Manufacturer reference https://www.kamdhenulimited.com/ 
+
+- Check outstanding sizes, test values and packing against India sheet — Kamdhenu Nxt TMT Bar, Kamdhenu PAS 10000, Kamdhenu Structural Steel
