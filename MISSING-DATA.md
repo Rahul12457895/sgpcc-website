@@ -125,3 +125,10 @@ Manufacturer reference https://www.primegoldgroup.com/
 Manufacturer reference https://geetaisteels.com/ 
 
 - Check outstanding sizes, test values and packing against India sheet — GSPL TMT Bars (Fe 500 / Fe 500D / Fe 550D)
+
+### Kalika Steel 
+
+Manufacturer reference https://kalikasteels.com/ 
+
+- Check outstanding sizes, test values and packing against India sheet — Kalika Steel TMT Bars (Fe 500 / Fe 500D / Fe 550D)
+- Confirm dowel bar application, length and grade — Kalika Dowel Bars

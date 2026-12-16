@@ -1637,5 +1637,17 @@
     ],
     "name": "GSPL TMT Bars",
     "sizes": []
+  },
+  "kalika-tmt-bars": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://kalikasteels.com/tmt-bars/",
+    "specifications": [
+      [
+        "Cross sections",
+        "8, 10, 12, 16, 20, 25, 32, 36 and 40 mm"
+      ]
+    ],
+    "name": "Kalika Steel TMT Bars",
+    "sizes": []
   }
 }

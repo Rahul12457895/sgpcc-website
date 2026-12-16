@@ -38,3 +38,4 @@ Checked counts include source searches with no exact match and Appendix A overla
 | Rapid | 1 | 1 | 1 | 1 | 0 |
 | Prime Gold | 1 | 1 | 1 | 0 | 1 |
 | GSPL | 1 | 1 | 1 | 0 | 1 |
+| Kalika Steel | 1 | 2 | 1 | 0 | 2 |
