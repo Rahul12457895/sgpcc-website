@@ -103,3 +103,8 @@ Manufacturer reference https://www.jindalpanther.com/
 Manufacturer reference https://www.kamdhenulimited.com/ 
 
 - Check outstanding sizes, test values and packing against India sheet — Kamdhenu Nxt TMT Bar, Kamdhenu PAS 10000, Kamdhenu Structural Steel
+
+### Rathi 
+
+Manufacturer reference https://shrirathigroup.com/ 
+

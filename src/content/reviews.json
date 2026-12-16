@@ -1568,5 +1568,28 @@
         "IS 2062"
       ]
     ]
+  },
+  "rathi-tmt-bars": {
+    "officialSourceUrl": "https://shrirathigroup.com/",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Range",
+        "7 Star"
+      ],
+      [
+        "Grades listed",
+        "600, 550D, 500D and 500"
+      ]
+    ],
+    "name": "Rathi TMT Bars",
+    "sizes": [],
+    "status": "ready",
+    "hidden": false,
+    "categoryImage": true,
+    "image": "/images/categories/tmt-steel.jpg",
+    "images": [
+      "/images/categories/tmt-steel.jpg"
+    ]
   }
 }
