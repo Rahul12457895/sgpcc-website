@@ -43,3 +43,4 @@ Checked counts include source searches with no exact match and Appendix A overla
 | MYK Laticrete | 45 | 45 | 39 | 0 | 45 |
 | Supreme | 26 | 29 | 24 | 3 | 26 |
 | Kryton | 13 | 15 | 7 | 2 | 13 |
+| Finolex | 8 | 8 | 8 | 0 | 8 |

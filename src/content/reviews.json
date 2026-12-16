@@ -2276,5 +2276,94 @@
     "officialSourceUrl": "https://www.kryton.in/products/krystol-mortar-admixture-kma/",
     "sourceCheckedOn": "2026-12-16",
     "specifications": []
+  },
+  "finolex-cpvc": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.finolexpipes.com/plumbing-products/cpvc-pipes-and-fittings/",
+    "specifications": []
+  },
+  "finolex-swr": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.finolexpipes.com/plumbing-products/swr-pipes-fittings/",
+    "specifications": [
+      [
+        "Pipe sizes",
+        "75–160 mm"
+      ],
+      [
+        "Fittings",
+        "40–160 mm"
+      ],
+      [
+        "Standard",
+        "IS 13592"
+      ]
+    ]
+  },
+  "finolex-column": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.finolexpipes.com/agriculture-products/column-pipes/",
+    "specifications": [
+      [
+        "Diameter",
+        "25–100 mm"
+      ]
+    ]
+  },
+  "finolex-solvent-cement-primer": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.finolexpipes.com/plumbing-products/solvent-cement-plumbing-products/",
+    "specifications": []
+  },
+  "finolex-casing-pipes": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.finolexpipes.com/agriculture-products/casing-pipes/",
+    "specifications": [
+      [
+        "Size range",
+        "40–250 mm"
+      ],
+      [
+        "Standards",
+        "IS 12818 and ASTM D 1785 by variant"
+      ]
+    ]
+  },
+  "finolex-upvc-astm": {
+    "officialSourceUrl": "https://www.finolexpipes.com/plumbing-products/astm-pipes-fittings/",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "finolex-agriculture": {
+    "officialSourceUrl": "https://www.finolexpipes.com/agriculture-products/agriculture-pipes-fittings/",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Size range",
+        "20–400 mm"
+      ],
+      [
+        "Standard",
+        "IS 4985:2021"
+      ]
+    ]
+  },
+  "finolex-sewerage-pipes": {
+    "officialSourceUrl": "https://www.finolexpipes.com/plumbing-products/sewerage-pipes/",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Sizes",
+        "110, 160, 200, 250 and 315 mm"
+      ],
+      [
+        "Stiffness",
+        "SN-2, SN-4 and SN-8"
+      ],
+      [
+        "Standard",
+        "IS 15328"
+      ]
+    ]
   }
 }

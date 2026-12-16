@@ -162,3 +162,9 @@ Manufacturer reference https://www.kryton.in/
 - Check outstanding sizes, test values and packing against India sheet — Krystol Internal Membrane (KIM), Krystol T1, Krystol Plug, Kryton Hard-Cem, Kryton KMA, Krystol Broadcast
 - Exact model or India data sheet still needed — Kryton Con-Fume, Kryton Hydrostop Sealer, Krystol Leak Repair Kit, Krystol Repair Grout, Kryton Krystol Waterstop System, Krystol Waterstop Treatment
 - Model text located. Confirm variant and outstanding technical fields — Krystol Waterstop Grout
+
+### Finolex 
+
+Manufacturer reference https://www.finolexpipes.com/ 
+
+- Check outstanding sizes, test values and packing against India sheet — Finolex CPVC Pipes and Fittings, Finolex uPVC ASTM Pipes and Fittings, Finolex SWR Pipes and Fittings, Finolex PVC-U Column Pipes, Finolex PVC-U Agriculture Pipes and Fittings, Finolex Sewerage Pipes, Finolex Solvent Cement, Lubricant & Primer, Finolex Casing Pipes
