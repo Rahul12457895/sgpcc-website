@@ -24,3 +24,4 @@ Checked counts include source searches with no exact match and Appendix A overla
 | Sika | 35 | 153 | 30 | 67 | 83 |
 | Fosroc | 7 | 148 | 0 | 0 | 148 |
 | Pidilite | 19 | 27 | 15 | 5 | 21 |
+| STP Limited | 9 | 28 | 0 | 3 | 25 |

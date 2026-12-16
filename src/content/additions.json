@@ -3390,5 +3390,131 @@
       "/images/categories/bekaert-floor.jpg"
     ],
     "hidden": false
+  },
+  {
+    "name": "ShaliFloor LH",
+    "group": "Concrete densifiers",
+    "type": "Concrete densifiers",
+    "description": "This liquid densifier helps control dust without hiding the original appearance of concrete.",
+    "uses": [
+      "New and existing concrete",
+      "Warehouse floors"
+    ],
+    "category": "industrial-flooring",
+    "brand": "stp-limited",
+    "slug": "shalifloor-lh",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Base",
+        "Sodium silicate in water"
+      ],
+      [
+        "Appearance",
+        "Clear liquid"
+      ],
+      [
+        "Coverage per coat",
+        "0.15–0.25 kg/m² depending on substrate"
+      ],
+      [
+        "Specific gravity",
+        "1.15–1.39"
+      ],
+      [
+        "Packaging",
+        "20 kg or 225 kg"
+      ]
+    ],
+    "officialSourceUrl": "https://stpltd.com/wp-content/upload/TDS/ShaliFloor-LH.pdf",
+    "datasheetUrl": "https://stpltd.com/wp-content/upload/TDS/ShaliFloor-LH.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "ShaliGrout EP 100 M",
+    "group": "Epoxy grouts",
+    "type": "Epoxy grouts",
+    "description": "A flowing epoxy grout for loaded supports subject to movement or heavy dynamic forces. The formulation limits shrinkage and creep.",
+    "uses": [
+      "Grouting under dynamic loads"
+    ],
+    "category": "grouts-repair",
+    "brand": "stp-limited",
+    "slug": "shaligrout-ep-100-m",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Base",
+        "Epoxy"
+      ],
+      [
+        "Pack weight",
+        "20 kg"
+      ],
+      [
+        "Component A",
+        "3 kg"
+      ],
+      [
+        "Component B",
+        "1 kg"
+      ],
+      [
+        "Component C",
+        "16 kg"
+      ]
+    ],
+    "officialSourceUrl": "https://stpltd.com/wp-content/upload/TDS/ShaliGrout-EP-100-M.pdf",
+    "datasheetUrl": "https://stpltd.com/wp-content/upload/TDS/ShaliGrout-EP-100-M.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "ShaliPlast PCE 200 R",
+    "group": "Concrete admixtures",
+    "type": "Concrete admixtures",
+    "description": "A retarding superplasticiser for ready-mix production. The sheet also covers mortar and plaster mixes.",
+    "uses": [
+      "Ready-mixed concrete",
+      "Mortars and plasters"
+    ],
+    "category": "admixtures-curing",
+    "brand": "stp-limited",
+    "slug": "shaliplast-pce-200-r",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Base",
+        "Polycarboxylate ether"
+      ],
+      [
+        "Packaging",
+        "225 kg barrel"
+      ],
+      [
+        "Standard",
+        "IS 9103:1999"
+      ]
+    ],
+    "officialSourceUrl": "https://stpltd.com/wp-content/upload/TDS/ShaliPlast-PCE-200-R.pdf",
+    "datasheetUrl": "https://stpltd.com/wp-content/upload/TDS/ShaliPlast-PCE-200-R.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
   }
 ]

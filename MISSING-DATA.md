@@ -38,3 +38,10 @@ Manufacturer reference https://www.drfixit.co.in/
 - Exact model or India data sheet still needed — Dr. Fixit Pidifin 2K, Dr. Fixit Roofseal Select, Dr. Fixit Raincoat Select, Dr. Fixit Super Latex
 - Manufacturer sheet located. Match variant and extract technical data — ROFF SPARKLES, Roff Bond Repair, Roff Ceraclean, Roff Hyguard Ex, Roff MASTER FIX ADHESIVE MFA, Roff TILE BONDER RTB, Roff Tile Mate Wide Additive, Tenax Brio Top
 - Model text located. Confirm variant and outstanding technical fields — Dr. Fixit Pidiproof LW+, Dr. Fixit Pidicrete URP, Dr. Fixit Raincoat Classic, Dr. Fixit Roofseal Classic, Dr. Fixit Fastflex, Dr. Fixit Bathseal Select, Dr. Fixit Crack-X, Dr. Fixit Plaster Master, Roff Vitrofix Ultra Adhesive
+
+### STP Limited 
+
+Manufacturer reference https://stpltd.com/ 
+
+- Exact model or India data sheet still needed — STP Waterproofing Systems, STP Concrete Admixtures, STP Grouts, STP Epoxy Flooring & Floor Hardeners, STP Restofix Repair Systems, STP Sealants, STP Curing Compound, STP Protective & Anti-Corrosion Coatings, STP Primers
+- Manufacturer sheet located. Match variant and extract technical data — ShaliBond EPDM, ShaliBond ST, ShaliBond TPO, ShaliFloor 4 PUS, ShaliFloor Li LH, ShaliFloor SL ASC 3E, ShaliFloor SL PU 1, ShaliFloor SL UL 2ES, ShaliFloor Screed, ShaliGrout EP 10 M, ShaliGrout PU 2K, ShaliPlast PCE 200 B, ShaliPlast PCE 300 VM, ShaliPlast PCE 400 H, ShaliSeal PS PG I, ShaliSeal PU T
