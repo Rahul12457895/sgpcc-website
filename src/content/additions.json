@@ -3516,5 +3516,117 @@
       "/images/categories/bekaert-floor.jpg"
     ],
     "hidden": false
+  },
+  {
+    "name": "Supreme Ultra Plus DWC",
+    "group": "Pipe systems",
+    "type": "Pipe systems",
+    "description": "Double-wall pipes for buried drainage lines. Specify the required stiffness alongside the pipe size.",
+    "uses": [
+      "Underground drains"
+    ],
+    "category": "pipes-plumbing",
+    "brand": "supreme",
+    "slug": "supreme-ultra-plus-dwc",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Pipe sizes",
+        "75–800 mm"
+      ],
+      [
+        "Fitting sizes",
+        "75–500 mm"
+      ],
+      [
+        "Stiffness",
+        "SN 4 and SN 8"
+      ],
+      [
+        "Standard",
+        "IS 16098"
+      ]
+    ],
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/drainage/products/ultra-plus-dwc-structured-wall-pipes-fittings",
+    "datasheetUrl": "",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Supreme Ribbed Screen Casing Pipes",
+    "group": "Pipe systems",
+    "type": "Pipe systems",
+    "description": "These screens admit water into borewells through slots along the ribbed pipe wall.",
+    "uses": [
+      "Borewell screens"
+    ],
+    "category": "pipes-plumbing",
+    "brand": "supreme",
+    "slug": "supreme-ribbed-screen-casing-pipes",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Size range",
+        "40–200 mm"
+      ],
+      [
+        "Profile",
+        "Ribbed screen"
+      ],
+      [
+        "Standard",
+        "IS 12818"
+      ]
+    ],
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/borewell/products/ribbed-screen-casing-pipes",
+    "datasheetUrl": "",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
+  },
+  {
+    "name": "Supreme SDR Casing Pipes",
+    "group": "Pipe systems",
+    "type": "Pipe systems",
+    "description": "Choose the casing diameter and dimension ratio together when preparing a borewell schedule.",
+    "uses": [
+      "Borewell casing"
+    ],
+    "category": "pipes-plumbing",
+    "brand": "supreme",
+    "slug": "supreme-sdr-casing-pipes",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Diameter range",
+        "110–200 mm"
+      ],
+      [
+        "Classes",
+        "SDR 35 and SDR 52"
+      ],
+      [
+        "Standard",
+        "IS 12818"
+      ]
+    ],
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/borewell/products/sdr-casing-pipes",
+    "datasheetUrl": "",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false
   }
 ]

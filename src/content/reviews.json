@@ -2082,5 +2082,165 @@
       ]
     ],
     "packs": "500 grams, 1 Kg & 10 Kg bag."
+  },
+  "supreme-aquagold": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/products/aquagold-upvc-high-pressure-plumbing-system",
+    "specifications": []
+  },
+  "supreme-swr": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/products/swr-drainage-system",
+    "specifications": [
+      [
+        "Pipe and fitting sizes",
+        "40–200 mm"
+      ],
+      [
+        "Pipe types",
+        "A and B"
+      ],
+      [
+        "Pipe standard",
+        "IS 13592"
+      ],
+      [
+        "Fitting standard",
+        "IS 14735"
+      ]
+    ]
+  },
+  "supreme-duraboard-hd100": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/ppd/product/duraboardhd100",
+    "specifications": []
+  },
+  "supreme-duravapourbarrier": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/ppd/product/duravapourbarrier",
+    "specifications": []
+  },
+  "supreme-lifelineplus-cpvc": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/plumbing/products/lifelineplus-c-pvc-hot-cold-water-system-ips-series",
+    "specifications": []
+  },
+  "supreme-hdpe-pipes": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/drainage/products/polyethylene-pipes-as-per-is-14333"
+  },
+  "supreme-flameguard-cpvc-sprinkler": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/fire-protection/products/flameguard-c-pvc-fire-sprinkler-system",
+    "specifications": []
+  },
+  "supreme-skyrise-swr": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/drainage/products/skyrise-hi-tech-low-noise-swr-drainage-system",
+    "specifications": [
+      [
+        "Size range",
+        "50–200 mm"
+      ],
+      [
+        "Standard",
+        "EN 1329"
+      ]
+    ]
+  },
+  "supreme-casing-pipes": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/borewell/products/casing-pipes-as-per-is-12818",
+    "specifications": [
+      [
+        "Standard",
+        "IS 12818"
+      ]
+    ]
+  },
+  "supreme-lifeline": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/products/lifeline-c-pvc-hot-cold-water-system-cts-series",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-upvc-astm-threaded-pipes": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/plumbing/products/upvc-high-pressure-astm-threaded-pipes",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-indo-green-ppr": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/plumbing/products/p-pr-pipes-fittings",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-silbond-solvent-cement": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/plumbing/products/silbond-solvent-cemets",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-upvc-pressure-pipes": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/agriculture/products/upvc-pressuer-pipes-fittings-solvent-weld-elastomeric-rubber-joints",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-serene-low-noise-drainage": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/drainage/products/serene",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Size range",
+        "40–200 mm"
+      ]
+    ]
+  },
+  "supreme-nu-drain-inspection-chambers": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/drainage/products/nu-drain-ultra-inspection-chambers",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-ultra-manhole-chambers": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/drainage/products/nu-drain-ultra-manholes",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-ultragard-manhole-covers": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/drainage/products/ultraguard-composite-covers-gratings",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-safegard-septic-tanks": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/waste-treatment-sanitation/products/safeguard-septic-tanks",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-siltank-water-tanks": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/water-tanks/products/siltank-overhead-water-tanks-loft-tanks",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Standard",
+        "IS 12701"
+      ]
+    ]
+  },
+  "supreme-amrutam-underground-tanks": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/water-tanks/products/amrutam-underground-water-storage-tanks",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-column-pipes": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/borewell/products/column-pipes-for-submersible-pumps-pvc",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-rainbow-rainwater-gutter": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/rainwater-harvesting/products/rainbow-roof-gutter-system",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-cableshield-conduit": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/cable-protection/products/electrical-conduits-and-fittings",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
   }
 }
