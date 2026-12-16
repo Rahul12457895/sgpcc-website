@@ -35,3 +35,4 @@ Checked counts include source searches with no exact match and Appendix A overla
 | Jindal Panther | 4 | 4 | 4 | 0 | 4 |
 | Kamdhenu | 3 | 3 | 3 | 0 | 3 |
 | Rathi | 1 | 1 | 1 | 1 | 0 |
+| Rapid | 1 | 1 | 1 | 1 | 0 |

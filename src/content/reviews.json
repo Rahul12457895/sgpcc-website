@@ -1591,5 +1591,28 @@
     "images": [
       "/images/categories/tmt-steel.jpg"
     ]
+  },
+  "rapid-tmt-bars": {
+    "officialSourceUrl": "https://sbfrapid.com/our-products/",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Diameter range",
+        "8–40 mm"
+      ],
+      [
+        "Grades listed",
+        "500, 500D, 550 and 550D"
+      ]
+    ],
+    "name": "Rapid TMT Bars",
+    "sizes": [],
+    "status": "ready",
+    "hidden": false,
+    "categoryImage": true,
+    "image": "/images/categories/tmt-steel.jpg",
+    "images": [
+      "/images/categories/tmt-steel.jpg"
+    ]
   }
 }
