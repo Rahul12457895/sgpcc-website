@@ -22,7 +22,10 @@ export default function WhySGPCC(){
      </li>
     )}
    </ol>
-   <p className="mt-10 border-t border-white/20 pt-7 text-center font-semibold leading-7">Trusted by contractors, builders &amp; developers, industrial plants and architects.</p>
+   <div id="clients" className="mt-10 border-t border-white/20 pt-7">
+    <h3 className="text-xl font-bold">Enquiries by industry</h3>
+    <p className="mt-3 max-w-4xl leading-7 text-slate-200">For infrastructure, food, glass, consumer goods, paint, automotive, real estate and precast projects, include any approved brands or site-specific material restrictions with your enquiry.</p>
+   </div>
   </div>
  </section>
 }

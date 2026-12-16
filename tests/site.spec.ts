@@ -316,7 +316,7 @@ for(const width of [375,1440]){
    await clickSection(id==='partners'?'locations':'partners')
   }
   await page.goto('/categories/pipes-plumbing')
-  for(const id of ['locations','service-areas','partners']){
+  for(const id of ['clients','service-areas','partners']){
    await page.locator(`footer a[href="/#${id}"]`).click()
    await checkTarget(id)
   }
@@ -744,3 +744,23 @@ test('brand wall and navigation share one order across filters and widths',async
  await page.goto('/brands')
  expect(await hrefs('main')).toEqual(ordered)
 })
+
+for(const width of [360,768,1440]){
+ test(width+'px bulk procurement pages and region forms',async({page})=>{
+  await page.setViewportSize({width,height:900})
+  for(const route of ['/','/industrial-supply-india','/categories/industrial-flooring','/brands/sika','/products/sika-chapdur-in','/supply/manesar',...regions.map(r=>'/supply/state/'+r.slug)]){
+   await page.goto(route,{waitUntil:'domcontentloaded'})
+   await expect(page.getByRole('heading',{name:'Bulk supply for projects across India',exact:true})).toHaveCount(1)
+   await expect(page.locator('h1')).toHaveCount(1)
+   const region=regions.find(r=>route.endsWith('/state/'+r.slug))
+   if(region){
+    for(const area of region.areas)await expect(page.locator('main')).toContainText(area)
+    const toggle=page.locator('#bulk-quote summary')
+    await toggle.focus()
+    await toggle.press('Enter')
+    await expect(page.getByLabel('Delivery region')).toHaveValue(region.name)
+   }
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth),route).toBeLessThanOrEqual(width)
+  }
+ })
+}

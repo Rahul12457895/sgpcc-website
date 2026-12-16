@@ -13,6 +13,7 @@ const flooringUrl = process.env.NEXT_PUBLIC_FLOORING_URL?.trim()
 const companyLinks = [
   ['Home', '/'],
   ['Brands', '/#partners'],
+  ['Industries', '/#clients'],
   ['Supply regions', '/industrial-supply-india'],
   ['Locations', '/#locations'],
   ['Industrial areas', '/#service-areas'],

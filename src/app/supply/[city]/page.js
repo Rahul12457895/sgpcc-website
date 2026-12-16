@@ -113,7 +113,7 @@ export default async function SupplyPage({params}){
             <p className="mt-2 text-slate-copy">{service.shortDescription}</p>
           </Link>)}
       </div>
-      <h2 className="type-h2 mt-12 font-extrabold">Brand enquiries in {name}</h2>
+      <h2 className="type-h2 mt-12 font-extrabold">Product and brand enquiries in {name}</h2>
       <ul className="mt-5 flex flex-wrap gap-3">
         {categories.map(slug=>catalogue.find(p=>p.category===slug && p.brand!=='ultratech')).filter(Boolean).map(p=><li key={p.href}><Link className="inline-flex min-h-11 items-center font-semibold underline" href={p.href}>{p.name}</Link></li>)}
         {brands.filter(brand=>hub.brands.includes(brand.slug)).map(brand=>

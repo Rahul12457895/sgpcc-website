@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import {buying} from '@/content/purchasing'
+import {catalogue} from '@/lib/catalogue'
 import {publishedCities} from '@/content/cities'
 
 function Values({title,rows}){
@@ -14,8 +15,28 @@ function Values({title,rows}){
   </table>
  </section>
 }
+// Keep legacy range URLs as entry points to verified model pages.
+const rangeModels={
+ 'mc-grouts':['mc-bauchemie-emcekrete'],
+ 'mc-admixtures':['mc-bauchemie-mc-powerflow-2239'],
+ 'mc-waterproofing':['mc-bauchemie-mc-proof-one'],
+ 'stp-admixtures':['shaliplast-'],
+ 'stp-grouts':['shaligrout-'],
+ 'stp-flooring':['shalifloor-'],
+ 'flowcrete-flowfresh':['flowcrete-flowfresh-'],
+ 'flowcrete-deckshield':['flowcrete-deckshield-', 'flowcrete-deckcoat-'],
+ 'flowcrete-industrial-flooring':['flowcrete-flowcoat-', 'flowcrete-flowfresh-'],
+ 'flowcrete-commercial-flooring':['flowcrete-mond-co-', 'flowcrete-flowfast-'],
+ 'flowcrete-flowfast-mma':['flowcrete-flowfast-'],
+ 'flowcrete-isocrete-screeds':['flowcrete-isocrete-', 'flowcrete-flowcem'],
+ 'flowcrete-mondeco-terrazzo':['flowcrete-mond-co-'],
+ 'flowcrete-flowchem-ve':['flowcrete-flowchem-'],
+}
+
 export default function ProductGuide({product}){
  const {name,category,uses,specifications,coverage,steps,limits,benefits,datasheetUrl,officialSourceUrl,sourceCheckedOn,faqs}=product
+ const models=rangeModels[product.slug]
+ const options=models?catalogue.filter(p=>p.brand===product.brand && models.some(prefix=>p.slug.startsWith(prefix))):[]
  const [,details,question,answer]=buying[category]
  const questions=faqs??[[question,answer],['What should I check before ordering '+name+'?', 'Match the quotation to your approved specification and confirm the order unit, tax, freight and unloading arrangement in writing.']]
  const hubs=publishedCities.filter(h=>h.categories.includes(category)||category==='industrial-flooring'&&['manesar','chakan','neemrana','pune'].includes(h.slug)).slice(0,5)
@@ -26,6 +47,15 @@ export default function ProductGuide({product}){
    <ul className="mt-3 list-disc space-y-1 pl-5">{uses.map(use=><li key={use}>{use}</li>)}</ul>
    {benefits&&<p className="mt-4">{benefits}</p>}
   </section>
+  {options.length>0&&<section>
+   <h2 className="type-h3 font-extrabold">Compare products in this range</h2>
+   <ul className="mt-5 grid gap-4 sm:grid-cols-2">
+    {options.map(p=><li key={p.href} className="rounded-xl border border-brand-border p-5">
+     <Link className="font-bold text-brand-maroon underline" href={p.href}>{p.name}</Link>
+     <p className="mt-2 leading-6">{p.description}</p>
+    </li>)}
+   </ul>
+  </section>}
   <Values title="Product specifications" rows={specifications}/>
   <Values title="Coverage and quantities" rows={coverage}/>
   {product.coverageNote&&<p>{product.coverageNote}</p>}

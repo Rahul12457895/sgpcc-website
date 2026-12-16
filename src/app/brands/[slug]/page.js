@@ -91,7 +91,7 @@ export default async function BrandPage({params}) {
           <p className="type-overline mt-3 text-[var(--accent)]">Project procurement</p>
           <h1 className="mt-1 text-[34px] font-extrabold leading-[1.1] tracking-[-.045em] sm:text-[44px] xl:text-[56px]">{name}</h1>
           <p className="mt-2 text-[17px] font-medium leading-tight lg:text-xl">Bulk Supply &amp; Project Quote</p>
-          <p className="mt-2 max-w-[520px] text-[17px] leading-snug text-white/90">Bulk {name} supply for industrial and commercial projects across India.</p>
+          <p className="mt-2 max-w-[520px] text-[17px] leading-snug text-white/90">Request a bulk {name} quote for your industrial or commercial project. We check availability for your site PIN code.</p>
           <div className={s.stats}>
             <span>{total} product{total===1?'':'s'}{!items.length && ' on enquiry'}</span>
             <span>{categories.length} categor{categories.length===1?'y':'ies'}</span>

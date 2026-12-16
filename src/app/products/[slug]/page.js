@@ -50,7 +50,7 @@ export default async function ProductPage({params}) {
       image:product.categoryImage ? undefined : product.images.length>1 ? product.images.map(src=>new URL(src, config.siteUrl).href) : new URL(image, config.siteUrl).href,
   }
   const related = catalogue.filter(p => p.slug !== slug && (p.category === product.category || p.brand===product.brand))
-    .sort((a,b) => Number(b.group === group) - Number(a.group === group)).slice(0,3).map(displayItem)
+    .sort((a,b) => Number(b.brand === product.brand) - Number(a.brand === product.brand) || Number(b.group === group) - Number(a.group === group)).slice(0,3).map(displayItem)
 
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/>
