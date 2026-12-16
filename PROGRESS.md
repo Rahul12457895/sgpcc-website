@@ -36,3 +36,4 @@ Checked counts include source searches with no exact match and Appendix A overla
 | Kamdhenu | 3 | 3 | 3 | 0 | 3 |
 | Rathi | 1 | 1 | 1 | 1 | 0 |
 | Rapid | 1 | 1 | 1 | 1 | 0 |
+| Prime Gold | 1 | 1 | 1 | 0 | 1 |

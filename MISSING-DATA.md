@@ -113,3 +113,9 @@ Manufacturer reference https://shrirathigroup.com/
 
 Manufacturer reference https://sbfrapid.com/ 
 
+
+### Prime Gold 
+
+Manufacturer reference https://www.primegoldgroup.com/ 
+
+- Check outstanding sizes, test values and packing against India sheet — Prime Gold TMT Bars (Fe 500 / Fe 500D / Fe 550D)

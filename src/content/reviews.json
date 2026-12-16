@@ -1614,5 +1614,12 @@
     "images": [
       "/images/categories/tmt-steel.jpg"
     ]
+  },
+  "prime-gold-tmt-bars": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.primegoldgroup.com/tmt-bars",
+    "specifications": [],
+    "name": "Prime Gold TMT Bars",
+    "sizes": []
   }
 }
