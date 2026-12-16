@@ -1354,5 +1354,25 @@
       "/images/categories/flooring.jpg"
     ],
     "hidden": false
+  },
+  "flowcrete-commercial-flooring": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "http://www.flowcrete.in/our-products/market-sectors/retail/"
+  },
+  "flowcrete-flowfast-mma": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "http://www.flowcrete.in/our-products/product-ranges/flowfast-fast-cure-mma/"
+  },
+  "flowcrete-isocrete-screeds": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "http://www.flowcrete.in/our-products/product-ranges/isocrete-floor-screeds/"
+  },
+  "flowcrete-mondeco-terrazzo": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "http://www.flowcrete.in/our-products/product-ranges/mondéco-seamless-terrazzo-flooring/"
+  },
+  "flowcrete-expressions": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "http://www.flowcrete.in/our-products/product-ranges/expressions-creative-flooring/"
   }
 }

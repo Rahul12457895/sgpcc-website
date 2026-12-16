@@ -57,3 +57,10 @@ Manufacturer reference https://www.mc-bauchemie.in/
 Manufacturer reference https://www.drcipy.com/ 
 
 - Exact model or India data sheet still needed — Cipy ESD Flooring System, Cipy Car Park Coating System, Cipy Polyurea Spray Coating, Cipy Spray Applied Polyurethane Coating, Cipy Protective Coatings, Cipy Densi Polished Floor System
+
+### Flowcrete 
+
+Manufacturer reference https://www.flowcrete.in/ 
+
+- Exact model or India data sheet still needed — Flowcrete Industrial Resin Flooring, Flowcrete Flowfresh Antibacterial Flooring, Flowcrete Deckshield Car Park Coatings, Flowcrete Rustik / Naturewalk Stone Carpet, Flowcrete Flowchem VE Corrosion Protection
+- Model text located. Confirm variant and outstanding technical fields — Flowcrete Commercial Flooring, Flowcrete Flowfast Fast-Cure MMA, Flowcrete Isocrete Floor Screeds, Flowcrete Mondéco Seamless Terrazzo, Flowcrete Expressions Creative Flooring
