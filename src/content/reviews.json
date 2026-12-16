@@ -1234,5 +1234,125 @@
     ],
     "officialSourceUrl": "https://www.roff.in/wp-content/uploads/2021/01/ROFF-RAINBOW-TILE-MATE-RTM-TDS-Download.pdf",
     "datasheetUrl": "https://www.roff.in/wp-content/uploads/2021/01/ROFF-RAINBOW-TILE-MATE-RTM-TDS-Download.pdf"
+  },
+  "cipy-cipoxy-fc-110": {
+    "name": "Cipy Cipoxy FC 110",
+    "group": "Epoxy coatings",
+    "type": "Epoxy coatings",
+    "description": "This pigmented epoxy rolls onto primed concrete to form a hard glossy finish that resists abrasion.",
+    "uses": [
+      "Concrete topcoats"
+    ],
+    "category": "industrial-flooring",
+    "brand": "cipy",
+    "slug": "cipy-cipoxy-fc-110",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Type",
+        "Two-part solvent-based epoxy"
+      ],
+      [
+        "Packaging",
+        "5 L or 20 L"
+      ],
+      [
+        "Shelf life",
+        "Up to 12 months unopened"
+      ],
+      [
+        "Coverage at 100 µm",
+        "7–8 m²/L"
+      ]
+    ],
+    "officialSourceUrl": "https://www.drcipy.com/wp-content/uploads/2023/12/Cipoxy-FC-110-24.pdf",
+    "datasheetUrl": "https://www.drcipy.com/wp-content/uploads/2023/12/Cipoxy-FC-110-24.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  "cipy-cipoxy-sl-1000": {
+    "name": "Cipy Cipoxy SL 1000",
+    "group": "Epoxy flooring",
+    "type": "Epoxy flooring",
+    "description": "Cipoxy SL 1000 flows out to form a smooth floor surface. Pre-weighed components simplify batching at the site.",
+    "uses": [
+      "Self-levelling floors"
+    ],
+    "category": "industrial-flooring",
+    "brand": "cipy",
+    "slug": "cipy-cipoxy-sl-1000",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Type",
+        "Solvent-free epoxy"
+      ],
+      [
+        "Components",
+        "Four"
+      ],
+      [
+        "Thickness",
+        "1,000 µm"
+      ],
+      [
+        "EFNARC classification",
+        "Type 5"
+      ]
+    ],
+    "officialSourceUrl": "https://www.drcipy.com/wp-content/uploads/2021/07/CIPOXY-SL-1000-new-24.pdf",
+    "datasheetUrl": "https://www.drcipy.com/wp-content/uploads/2021/07/CIPOXY-SL-1000-new-24.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
+  },
+  "cipy-deckfloor-pu": {
+    "name": "Cipy DeckFloor PU",
+    "group": "Car park systems",
+    "type": "Car park systems",
+    "description": "A flexible broadcast floor system for car parks where tyres put the surface under repeated wear.",
+    "uses": [
+      "Car park decks"
+    ],
+    "category": "industrial-flooring",
+    "brand": "cipy",
+    "slug": "cipy-deckfloor-pu",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Binder",
+        "Modified polyurethane"
+      ],
+      [
+        "Build",
+        "Multiple layers with broadcast aggregate"
+      ],
+      [
+        "Finish",
+        "Slip resistant"
+      ],
+      [
+        "EFNARC classification",
+        "Type 4"
+      ]
+    ],
+    "officialSourceUrl": "https://www.drcipy.com/wp-content/uploads/2023/09/DECKFLOOR-PU-24.pdf",
+    "datasheetUrl": "https://www.drcipy.com/wp-content/uploads/2023/09/DECKFLOOR-PU-24.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false
   }
 }

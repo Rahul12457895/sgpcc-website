@@ -51,3 +51,9 @@ Manufacturer reference https://stpltd.com/
 Manufacturer reference https://www.mc-bauchemie.in/ 
 
 - Exact model or India data sheet still needed — MC Concrete Admixtures, MC Grouts, MC Curing Agents, MC Release Agents (Shuttering Oil), MC Floor Coatings, MC Waterproofing Systems, MC Joints & Sealants, MC Concrete Repair, MC Injection Systems, MC Surface Protection
+
+### CIPY 
+
+Manufacturer reference https://www.drcipy.com/ 
+
+- Exact model or India data sheet still needed — Cipy ESD Flooring System, Cipy Car Park Coating System, Cipy Polyurea Spray Coating, Cipy Spray Applied Polyurethane Coating, Cipy Protective Coatings, Cipy Densi Polished Floor System
