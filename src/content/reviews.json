@@ -1649,5 +1649,438 @@
     ],
     "name": "Kalika Steel TMT Bars",
     "sizes": []
+  },
+  "myk-laticrete-latafix-305": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-adhesive/thin-set-adhesives/myk-latafix-305/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATAFIX-305_TDS-2.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg & 50 kg bags"
+      ],
+      [
+        "Colour",
+        "Grey"
+      ],
+      [
+        "Classification",
+        "C1T (EN / ISO)"
+      ],
+      [
+        "Indian standard",
+        "IS 15477:2019 Type 1T"
+      ],
+      [
+        "Application",
+        "Interior"
+      ]
+    ],
+    "packs": "20 kg & 50 kg bags"
+  },
+  "myk-laticrete-315-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-adhesive/thin-set-adhesives/myk-laticrete-315-plus/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE-315-Plus_TDS-2.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg & 50 kg bags"
+      ],
+      [
+        "Colour",
+        "Grey and white"
+      ]
+    ],
+    "packs": "20 kg & 50 kg bags"
+  },
+  "myk-laticrete-335-maxi": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-adhesive/polymer-modified-thin-set-adhesives/myk-laticrete-335-maxi/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/10/LATICRETE-335-Maxi-20-kg_TDS-1.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg"
+      ],
+      [
+        "Colour",
+        "Grey and White"
+      ]
+    ],
+    "packs": "20 kg"
+  },
+  "myk-laticrete-sp-100-duo": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/epoxy-tile-grout/stainfree/myk-laticrete-sp-100-duo/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/SP_100_DUO_TDS.pdf",
+    "specifications": []
+  },
+  "myk-laticrete-111-73": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-adhesive/latex-fortified-thin-set-adhesives/myk-laticrete-111-73/"
+  },
+  "myk-laticrete-111-4237": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-adhesive/latex-fortified-thin-set-adhesives/myk-laticrete-111-4237/"
+  },
+  "myk-laticrete-345": {
+    "sourceCheckedOn": "2026-12-16",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2025/02/LATICRETE-345-Super-Flex_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "20kg & 50kg bags"
+      ],
+      [
+        "Colour",
+        "Grey / White"
+      ]
+    ],
+    "packs": "20kg & 50kg bags"
+  },
+  "myk-laticrete-335": {
+    "sourceCheckedOn": "2026-12-16",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2025/02/LATICRETE-335-Super-Flex_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg & 50 kg bags"
+      ],
+      [
+        "Colour",
+        "Grey and white"
+      ]
+    ],
+    "packs": "20 kg & 50 kg bags"
+  },
+  "myk-laticrete-313": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-adhesive/polymer-based-adhesives/laticrete-313-polymer-adhesive/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2026/01/LATICRETE-313_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg & 50 kg bags"
+      ],
+      [
+        "Colour",
+        "Grey & White"
+      ]
+    ],
+    "packs": "20 kg & 50 kg bags"
+  },
+  "myk-laticrete-303": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-adhesive/polymer-based-adhesives/myk-laticrete-303/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2025/02/LATICRETE-303_TDS-1-1.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg bag"
+      ],
+      [
+        "Colour",
+        "Grey"
+      ]
+    ],
+    "packs": "20 kg bag"
+  },
+  "myk-latapoxy-fast-clear": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/specialty-adhesive/latapoxy-fast-and-clear/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2025/10/LATAPOXY-FAST-CLEAR-TDS.pdf",
+    "specifications": []
+  },
+  "myk-dwa-215-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/specialty-adhesive/myk-laticrete-dwa-215-plus/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2025/03/DWA_215_PLUS_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "• 10kg (Part A: 2.5kg, Part B: 7.5kg)"
+      ],
+      [
+        "Colour",
+        "Off white"
+      ]
+    ],
+    "packs": "• 10kg (Part A: 2.5kg, Part B: 7.5kg)"
+  },
+  "myk-latapoxy-300": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/specialty-adhesive/latapoxy-300/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATAPOXY_300_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "5 Kg"
+      ]
+    ],
+    "packs": "5 Kg"
+  },
+  "myk-latapoxy-270": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/specialty-adhesive/latapoxy-270/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATAPOXY-270_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "1 Kg and 5 Kg"
+      ]
+    ],
+    "packs": "1 Kg and 5 Kg"
+  },
+  "myk-pua-212": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/specialty-adhesive/myk-laticrete-pua-212/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/PUA-212_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "10 kg, 8 Kg & 4 kg"
+      ]
+    ],
+    "packs": "10 kg, 8 Kg & 4 kg"
+  },
+  "myk-dwa-215": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/specialty-adhesive/myk-laticrete-dwa-215-plus/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE-DWA-215_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "10 kg & 20 kg"
+      ],
+      [
+        "Colour",
+        "Off white"
+      ]
+    ],
+    "packs": "10 kg & 20 kg"
+  },
+  "myk-latapoxy-310": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/specialty-adhesive/myk-laticrete-latapoxy-310/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATAPOXY-310_TDS.pdf",
+    "specifications": [
+      [
+        "Colour",
+        "Off White"
+      ]
+    ],
+    "packs": null
+  },
+  "myk-laticrete-320": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/stone-adhesives/myk-laticrete-320-thick-bed-adhesive/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE_320_TDS_2024.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "30 kg bags"
+      ],
+      [
+        "Colour",
+        "Grey and white"
+      ]
+    ],
+    "packs": "30 kg bags"
+  },
+  "myk-laticrete-500": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/epoxy-tile-grout/cementitious/myk-laticrete-500/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE-500-SANDED-GROUT_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "10 Kg bag."
+      ]
+    ],
+    "packs": "10 Kg bag."
+  },
+  "myk-laticrete-1776": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/epoxy-tile-grout/grout-admix/myk-laticrete-1776/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE-1776-GROUT-ADMIX-PLUS_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "20 ltr"
+      ]
+    ],
+    "packs": "20 ltr"
+  },
+  "myk-maxiseal-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-and-stone-care/sealers/maxiseal-plus/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/Maxiseal-PLUS_TDS.pdf",
+    "specifications": []
+  },
+  "myk-maxiseal-aqua": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-and-stone-care/sealers/maxiseal-aqua/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/Maxiseal-aqua_TDS.pdf",
+    "specifications": []
+  },
+  "myk-maxiseal": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-and-stone-care/sealers/maxiseal/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/Maxiseal_TDS.pdf",
+    "specifications": []
+  },
+  "myk-laticrete-190-sealer": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-and-stone-care/sealers/myk-laticrete-190/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE®-190-Sealer_TDS.pdf",
+    "specifications": []
+  },
+  "myk-preserva-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-and-stone-care/colour-gloss-enhancers/preserva-plus/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/Preserva-plus_TDS.pdf",
+    "specifications": []
+  },
+  "myk-preserva": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-and-stone-care/colour-gloss-enhancers/preserva/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/Preserva_TDS.pdf",
+    "specifications": []
+  },
+  "myk-clenza-marble": {
+    "sourceCheckedOn": "2026-12-16",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/CLENZA-Marble-Stone-Cleaner_TDS.pdf",
+    "specifications": []
+  },
+  "myk-clenza-glass": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/cleaning-solutions/clenza-glass-multi-surface-cleaner/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2025/05/CLENZA-Glass-Cleaner-TDS.pdf",
+    "specifications": []
+  },
+  "myk-clenza-eg": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/cleaning-solutions/clenza-eg/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/CLENZA-EG_TDS.pdf",
+    "specifications": []
+  },
+  "myk-clenza-ga": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/cleaning-solutions/clenza-ga/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/CLENZA-GA_TDS.pdf",
+    "specifications": []
+  },
+  "myk-aac-block-adhesive": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/aac-block-adhesive/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/AAC-BLOCK-ADHESIVE_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "40kg bag"
+      ]
+    ],
+    "packs": "40kg bag"
+  },
+  "myk-super-set": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/cement-additive/myk-latictrete-superset-iwp/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/MYKL-Superset-NF-3.pdf",
+    "specifications": []
+  },
+  "myk-superset-iwp": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/cement-additive/myk-latictrete-superset-iwp/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/MYK-LATICRETE-SUPERSET-IWP-TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "200ml, 1 Ltr, 5 Ltr & 20 Ltr"
+      ]
+    ],
+    "packs": "200ml, 1 Ltr, 5 Ltr & 20 Ltr"
+  },
+  "myk-laticrete-9237": {
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE-9237_TDS.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Packaging",
+        "5 Ltrs & 20 Ltrs pail."
+      ],
+      [
+        "Colour",
+        "Black"
+      ]
+    ],
+    "packs": "5 Ltrs & 20 Ltrs pail."
+  },
+  "myk-laticrete-325-high-flex": {
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE-325-High-Flex_TDS-2.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Packaging",
+        "5 kg, 20 kg & 50 kg bags"
+      ]
+    ],
+    "packs": "5 kg, 20 kg & 50 kg bags"
+  },
+  "myk-laticrete-325": {
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2025/02/LATICRETE-325-SW-Adhesive_TDS.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Packaging",
+        "50 kg bags"
+      ],
+      [
+        "Colour",
+        "Grey"
+      ]
+    ],
+    "packs": "50 kg bags"
+  },
+  "myk-laticrete-307": {
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE-307_TDS-3.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg & 50 kg bags"
+      ],
+      [
+        "Colour",
+        "Grey & White"
+      ]
+    ],
+    "packs": "20 kg & 50 kg bags"
+  },
+  "myk-laticrete-340": {
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE_340_TDS_2024.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Packaging",
+        "30 kg bags"
+      ],
+      [
+        "Colour",
+        "Grey and white"
+      ]
+    ],
+    "packs": "30 kg bags"
+  },
+  "myk-laticrete-600": {
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE-600-UNSANDED-GROUT_TDS.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Packaging",
+        "500 grams, 1 Kg & 10 Kg bag."
+      ]
+    ],
+    "packs": "500 grams, 1 Kg & 10 Kg bag."
   }
 }
