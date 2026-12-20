@@ -9,7 +9,7 @@
 | Cement | 8 | 0 | 8 |
 | Ready Mix Concrete (RMC) | 11 | 0 | 11 |
 | TMT Steel Bars | 15 | 5 | 20 |
-| Steel Fibre & Rebar Couplers | 5 | 0 | 5 |
+| Steel Fibre | 5 | 0 | 5 |
 | Shuttering Plywood | 0 | 1 | 1 |
 | Imported Pinewood (New Zealand) | 0 | 1 | 1 |
 | Waterproofing | 48 | 3 | 51 |

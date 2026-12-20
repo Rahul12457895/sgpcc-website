@@ -395,7 +395,7 @@ test('steel catalogue connects Bekaert and supports size-wise enquiries',async({
  const link=await page.getByRole('link',{name:'Size-wise enquiry'}).first().getAttribute('href')
  expect(new URL(link!).searchParams.get('text')).toBe('Hi SGPCC, I need JSW Neosteel 550D – sizes: ___, quantity: ___ MT')
  await page.goto('/brands/bekaert')
- await expect(page.getByRole('link',{name:'Part of our Steel Fibre & Rebar Couplers range →'})).toHaveAttribute('href','/categories/steel-fibre')
+ await expect(page.getByRole('link',{name:'Part of our Steel Fibre range →'})).toHaveAttribute('href','/categories/steel-fibre')
  await expect(page.locator('main a[href="/brands/tata-tiscon"]')).toBeVisible()
 })
 
