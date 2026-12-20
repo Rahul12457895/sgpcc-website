@@ -21,6 +21,7 @@ export const photoHosts = [
   'www.birlawhite.com',
   'www.drfixit.co.in',
   'www.finolexpipes.com',
+  'www.fosroc.com',
   'www.flowcrete.in',
   'www.jindalpanther.com',
   'www.jindalsteel.in',

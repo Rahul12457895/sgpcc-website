@@ -22,7 +22,7 @@ Checked counts include source searches with no exact match and Appendix A overla
 |---|---:|---:|---:|---:|---:|
 | UltraTech | 18 | 46 | 7 | 7 | 39 |
 | Sika | 35 | 153 | 30 | 67 | 83 |
-| Fosroc | 7 | 148 | 0 | 0 | 148 |
+| Fosroc | 7 | 148 | 5 | 5 | 138 |
 | Pidilite | 19 | 27 | 15 | 5 | 21 |
 | STP Limited | 9 | 28 | 0 | 3 | 25 |
 | MC-Bauchemie | 10 | 13 | 0 | 3 | 10 |

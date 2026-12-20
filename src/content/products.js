@@ -6,6 +6,7 @@ import {productCategories} from './product-categories.js'
 import {extraProducts2} from './extra-products-2.js'
 import {extraProducts} from './extra-products.js'
 import {rangeProducts} from './ranges.js'
+import {fosrocVerified} from './fosroc-verified.js'
 
 // SGPCC product catalogue – one entry per product we supply.
 // brand: must match `slug` in src/content/brands.js
@@ -212,7 +213,7 @@ function productKey({brand, name}) {
   return brand + ':' + model
 }
 
-const existing = [...products, ...rangeProducts, ...extraProducts]
+const existing = [...products, ...rangeProducts, ...extraProducts, ...fosrocVerified]
 const knownModels = new Set(existing.map(productKey))
 const knownSlugs = new Set(existing.map(item => item.slug))
 // Existing Finolex pages use shorter model slugs for the same products.
