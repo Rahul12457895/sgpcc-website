@@ -64,6 +64,9 @@ const websiteSchema = {
  potentialAction:{'@type':'SearchAction',target:'https://sgpcc.in/search?q={search_term_string}','query-input':'required name=search_term_string'},
 }
 export default function RootLayout({children}){return <html lang="en-IN"><body className={`${bodyFont.variable} ${headingFont.variable} bg-canvas text-ink antialiased`}><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(businessSchema).replace(/</g,'\\u003c')}}/><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(websiteSchema)}}/><EnquiryEvents/><MotionProvider><Header/><main id="main-content" className="min-h-[calc(100vh-76px)]">{children}</main><Footer/><MobileActions/></MotionProvider>
+  {/* Google Tag Manager (GTM-573GC2H9) */}
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-573GC2H9" height="0" width="0" style={{display:'none',visibility:'hidden'}}/></noscript>
+  <Script id="gtm" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});(function(d){var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-573GC2H9';d.head.appendChild(j);})(document);`}</Script>
   {process.env.VERCEL === '1' && (
     <>
       <Script src="/_vercel/insights/script.js" strategy="lazyOnload"/>
