@@ -24,7 +24,7 @@ export const services: Service[] = [
   category(0,'cement','Cement','Compare OPC, PPC, PSC and white cement for structural work, masonry and finishes.','/products/ultratech/ultratech-opc-53.jpg','Blocks'),
   category(0,'ready-mix-concrete','Ready Mix Concrete (RMC)','Choose ready-mix concrete for slabs, foundations and specialist pours. Plant coverage depends on site location.','/images/categories/ultratech-rmc.png','Truck'),
   category(0,'tmt-steel','TMT Steel Bars','Order reinforcement bars by grade and diameter, along with binding wire and steel mesh.','/images/categories/jsw-rebars.webp','Layers3'),
-  category(0,'steel-fibre','Steel Fibre','Steel fibre reinforcement for industrial slabs, precast elements, tunnels and shotcrete applications.','/products/bekaert/bekaert-dramix-flooring.jpg','Layers3'),
+  category(0,'steel-fibre','Steel Fibre','Steel fibre reinforcement for industrial slabs, precast elements, tunnels and shotcrete applications.','/products/bekaert/steel-fibres-500x500.webp','Layers3'),
   {...category(0,'shuttering-plywood','Shuttering Plywood','Film-faced shuttering plywood supplied in standard sizes for concrete formwork.','/products/sgpcc-group-plywood/beyond-film-faced-shuttering-plywood-1.webp','PanelsTopLeft'),
 },
   category(0,'pinewood','Imported Pinewood (New Zealand)','Imported New Zealand pinewood supplied in the sections, lengths and quantities required for your site.','/products/sgpcc-group-plywood/pinewood-batten-sgpcc-main.webp','PanelsTopLeft'),
