@@ -28,6 +28,6 @@ export function brandsForType(type) {
 // Send only the fields used by the interactive cards and carousels.
 export function displayItem({service, partner, ...item}) {
   const {slug, name, href, logo, order} = partner
-  delete item.source
+  for(const key of ['source','specifications','steps','coverage','limits','benefits','faqs','officialSourceUrl','datasheetUrl','sourceCheckedOn'])delete item[key]
   return {...item, categoryTitle:service.title, partner:{slug, name, href, logo, order}}
 }

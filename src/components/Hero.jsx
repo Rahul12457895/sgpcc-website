@@ -26,7 +26,7 @@ export default function Hero(){return <section className="hero-warm relative iso
 <div className="min-w-0 [container-type:inline-size]">
 
 {/* 1. Badge – now multi-brand */}
-<p className="type-overline max-sm:tracking-[0.08em] [@media(max-height:640px)_and_(max-width:500px)]:py-1 inline-flex items-center gap-2 rounded-full border border-[#E4D597] bg-white/80 px-3 py-2 text-ink"><BadgeCheck size={17} aria-hidden="true"/> Authorised dealer of {config.partnerBrandMinimum}+ brands · Bhiwadi, Rajasthan</p>
+<p className="type-overline max-sm:tracking-[0.08em] [@media(max-height:640px)_and_(max-width:500px)]:py-1 inline-flex items-center gap-2 rounded-full border border-[#E4D597] bg-white/80 px-3 py-2 text-ink"><BadgeCheck size={17} aria-hidden="true"/> Project supply from {config.partnerBrandMinimum}+ brands · Bhiwadi, Rajasthan</p>
 
 <h1 className="text-[min(9.5cqw,3.85rem)] leading-[1.09] tracking-[-0.04em] mt-4 [@media(max-height:640px)_and_(max-width:500px)]:mt-2 sm:mt-7 max-w-3xl font-extrabold text-ink">Building Materials<br/>for <span className="text-brand-maroon">Industrial &amp;<br/>Commercial Projects</span></h1>
 
@@ -38,7 +38,7 @@ export default function Hero(){return <section className="hero-warm relative iso
 
 {/* 2. Brand logo row – replaces the old "Authorized dealer / 15+ brands / Pan-India" text row */}
 <div className="mt-4 sm:mt-9 border-t border-[#E3DAB5] pt-5">
-<p className="mb-3 text-xs font-extrabold uppercase tracking-[0.14em] text-[#46546C]">Authorised dealer for</p>
+<p className="mb-3 text-xs font-extrabold uppercase tracking-[0.14em] text-[#46546C]">Product brands</p>
 <ul className="flex flex-wrap items-center gap-2 sm:gap-3">
 {heroBrands.map(b=><li key={b.name}><Link href={b.href} className="flex h-12 w-24 items-center justify-center rounded-lg border border-[#E3DAB5] bg-white p-2 sm:h-14 sm:w-28">
 <LogoImage src={b.logo} name={b.name} alt={b.name+' logo'} height="var(--hero-logo)" className="[--hero-logo:32px] sm:[--hero-logo:40px]" eager/></Link></li>)}

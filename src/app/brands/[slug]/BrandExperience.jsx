@@ -6,6 +6,7 @@ import {usePlayback} from '@/lib/usePlayback'
 import Image from 'next/image'
 import Link from 'next/link'
 import {ChevronLeft, ChevronRight, Pause, Play, Search} from 'lucide-react'
+import MoreProductLinks from '@/components/MoreProductLinks'
 import BrandLogo from '@/components/BrandLogo'
 import {SizeRange, SizeEnquiry} from '@/components/ProductSizes'
 import {whatsappHref} from '@/content/site.config'
@@ -149,6 +150,7 @@ export function BrandProducts({name,items,categories}){
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {(all?filtered:filtered.slice(0,12)).map(item=><Product key={item.slug} item={item}/>)}
       </div>
+      {!all&&<MoreProductLinks items={filtered}/>}
       {!filtered.length && <p role="status">No matching products. Try another category or search term.</p>}
       {!all && filtered.length>12 && <button className="mx-auto mt-8 block cursor-pointer rounded-xl bg-ink px-6 py-3 font-bold text-white" onClick={()=>setAll(true)}>Show all {filtered.length}</button>}
     </div>

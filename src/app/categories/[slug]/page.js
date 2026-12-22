@@ -1,5 +1,7 @@
 import {brandDirectory as brands} from '@/lib/catalogue'
 import {allProducts} from '@/content/products'
+import BulkSupply from '@/components/BulkSupply'
+import {buying} from '@/content/purchasing'
 import Link from 'next/link'
 import {notFound} from 'next/navigation'
 import config from '@/content/site.config'
@@ -18,7 +20,8 @@ export async function generateMetadata({ params }) {
   const { slug } = await params
   const s = getService(slug)
   if (!s) return {}
-  const {seoTitle:title,seoDescription:description}=s
+  const title=buying[slug][0]+' | SGPCC'
+  const description=s.seoDescription
   const image = s.image
   const imageAlt = s.imageAlt
   const url = `${config.siteUrl}${s.href}`
@@ -49,7 +52,14 @@ export default async function ServicePage({ params }) {
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/>
     <ProductListSchema items={items} heading="Products in this category"/>
     <Hero service={service} items={items} fallback={<CategoryPhoto service={service}/>}/>
+    <BulkSupply product={service.title} category={slug}/>
     <div className="container-responsive py-12 sm:py-16">
+      <section className="mb-10 max-w-3xl">
+        <h2 className="type-h3 font-bold">{buying[slug][0]}</h2>
+        <p className="my-3 leading-7">For a comparable quotation, include the {buying[slug][1]}.</p>
+        <p className="leading-7">{buying[slug][3]}</p>
+        <Link href="/industrial-supply-india" className="mt-3 inline-block font-bold text-brand-maroon underline">Check industrial supply regions →</Link>
+      </section>
       <CategoryProducts key={slug} items={items} enquiries={enquiries}/>
     </div>
     <CTAStrip subject={service.title}/>

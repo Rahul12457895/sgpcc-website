@@ -4,6 +4,7 @@ export { FLOORING_PATH } from './services'
 
 const config = {
   siteUrl: 'https://www.sgpcc.in',
+  flooringUrl: 'https://sgpccflooring.in/',
   company: {
     name: 'Shree Ganesh Plywood & Construction Chemicals',
     shortName: 'SGPCC',
@@ -28,7 +29,7 @@ const config = {
     email: 'info@sgpcc.in',
     whatsapp: '919610963333',
     offices: [
-      { city: 'Gurugram, Haryana', label: 'Branch Office', lines: ['3rd Floor, D-304, Tower-D', 'Anantraj Maceo, Sector-91', 'Gurugram, Haryana - 122505'], gstin: '06ADAFS2300N1ZA', lat: 28.4595, lng: 77.0266 },
+      { city: 'Gurugram, Haryana', label: 'Service area · No walk-ins', lines: ['3rd Floor, D-304, Tower-D', 'Anantraj Maceo, Sector-91', 'Gurugram, Haryana - 122505'], gstin: '06ADAFS2300N1ZA', lat: 28.4595, lng: 77.0266 },
       { city: 'Pune, Maharashtra', label: 'Branch Office', lines: ['Gat No. 97, Flat No. 504, Building No. 04', 'Woodsville Phase-1, Borhadewadi, Moshi', 'Pune, Maharashtra - 412105'], gstin: '27ADAFS2300N1Z6', lat: 18.698, lng: 73.8375 },
       { city: 'Delhi', label: 'Branch Office', lines: ['A-1161, 2nd Floor', 'Mayur Vihar Phase-III', 'Delhi - 110096'], lat: 28.6096, lng: 77.2953 },
     ],
@@ -72,8 +73,8 @@ const config = {
     { label: 'Contact', href: '/#contact' },
   ],
   seo: {
-    title: 'Building Materials Supplier & Authorised Dealer in India | SGPCC',
-    description: supplyDescription('SGPCC is an authorised dealer and distributor of 25+ building material brands for industrial and commercial projects.'),
+    title: 'Bulk Building Materials Supplier in India | SGPCC',
+    description: supplyDescription('Compare building materials from 25 brands for industrial and commercial projects.'),
   },
 }
 

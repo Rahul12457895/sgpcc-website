@@ -48,7 +48,7 @@ function ProductSpecs({product}) {
   return <div>
     <Uses uses={product.uses}/>
     {product.packs && <SizeRange product={product}/>}
-    {product.sizes && <div className="mt-5">
+    {product.sizes?.length>0 && <div className="mt-5">
       <table aria-label="Available sizes" className="w-full max-w-lg table-fixed rounded-xl bg-white/10 text-center text-sm font-bold">
         <caption className="mb-2 text-left text-xs font-bold uppercase tracking-wider">Available sizes</caption>
         <tbody><tr>{product.sizes.map(size =>
@@ -73,11 +73,12 @@ export default function Hero({service, brand, product, items, fallback}) {
       </div>
       <h1 className={`mt-5 text-balance font-extrabold leading-[1.06] tracking-[-.05em] ${title.length>20 ? 'text-[clamp(2rem,4vw,4rem)]' : 'text-[clamp(2.7rem,5.6vw,5.5rem)]'}`}>{title}</h1>
       <p className="mt-5 max-w-xl leading-7 text-slate-200 sm:text-lg sm:leading-8">{description}</p>
+      {product?.availability && <p className="mt-3 font-bold">{product.availability}{product.categoryImage && ' · Category photo for illustration'}</p>}
       {!items.length ? <p className="mt-6 font-semibold text-[#ffd453]">Full product range available – ask our team</p> : product ? <ProductSpecs product={product}/> : <div className={s.chips}>
         <a href="#catalogue-title"><Boxes/>{items.length} {items.length===1?'product':'products'}</a>
         {brand ? <Link href={service.href}><Layers/>{service.title}</Link>
           : <a href="#brand-filter"><Layers/>{count} {count===1?'brand':'brands'}</a>}
-        <span><CalendarDays/>Supplying since 1999</span>
+        <span><CalendarDays/>Project supply</span>
       </div>}
       <div className="mt-8">
         <Actions subject={product?.quoteName ?? title} label='Get quote'/>

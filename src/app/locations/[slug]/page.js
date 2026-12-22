@@ -66,9 +66,9 @@ export default async function LocationPage({params}) {
           <h2 className="type-h3 mt-9 font-extrabold">Service Area & Delivery Coordination</h2>
           <p className="body-copy mt-4">{area.coverage}</p>
         </div>
-        <aside className="card h-fit p-6 sm:p-8" aria-label={`${area.name} office and quotation details`}>
+        <aside className="card h-fit p-6 sm:p-8" aria-label={`${area.name} contact and quotation details`}>
           <MapPin size={25} className="text-brand-maroon" aria-hidden="true"/>
-          <h2 className="type-h3 mt-4 font-extrabold">{area.name} {office ? 'Branch Office' : 'Head Office'}</h2>
+          <h2 className="type-h3 mt-4 font-extrabold">{area.name} {office ? office.label : 'Head Office'}</h2>
           <p className="body-copy mt-4">{address}</p>
           <h3 className="mt-6 text-lg font-bold">What to Include in Your Enquiry</h3>
           <p className="body-copy mt-3">{area.quoteTip}</p>
@@ -77,6 +77,6 @@ export default async function LocationPage({params}) {
       </div>
     </section>
     <section className="border-t border-brand-border bg-canvas py-8"><div className="container-responsive"><h2 className="text-lg font-bold">Other Major Service Areas</h2><div className="mt-3 flex flex-wrap gap-3">{serviceAreas.filter(item => item.slug !== slug).map(item => <Link key={item.slug} href={`/locations/${item.slug}`} className="btn-secondary">{item.name}<ArrowUpRight size={16}/></Link>)}</div></div></section>
-    <QuoteSection heading={`Request a Project Quote in ${area.name}`} description={area.quoteTip}/>
+    <QuoteSection city={area.name} heading={`Request a Project Quote in ${area.name}`} description={area.quoteTip}/>
   </>
 }

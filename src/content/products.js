@@ -6,6 +6,7 @@ import {productCategories} from './product-categories.js'
 import {extraProducts2} from './extra-products-2.js'
 import {extraProducts} from './extra-products.js'
 import {rangeProducts} from './ranges.js'
+import {fosrocVerified} from './fosroc-verified.js'
 
 // SGPCC product catalogue – one entry per product we supply.
 // brand: must match `slug` in src/content/brands.js
@@ -212,7 +213,7 @@ function productKey({brand, name}) {
   return brand + ':' + model
 }
 
-const existing = [...products, ...rangeProducts, ...extraProducts]
+const existing = [...products, ...rangeProducts, ...extraProducts, ...fosrocVerified]
 const knownModels = new Set(existing.map(productKey))
 const knownSlugs = new Set(existing.map(item => item.slug))
 // Existing Finolex pages use shorter model slugs for the same products.
@@ -232,7 +233,15 @@ const newProducts = [...extraProducts2, ...extraProducts3].filter(item => {
   return true
 })
 
-export const allProducts = [...existing, ...newProducts].map(item => {
+import reviews from './reviews.json'
+import additions from './additions.json'
+
+export const allProducts = [...existing, ...newProducts, ...additions].map(original => {
+  const item = {...original,...reviews[original.slug]}
+  if (item.status === 'ready' && (
+    !item.sourceCheckedOn || !(item.officialSourceUrl || item.datasheetUrl) ||
+    !item.description || !item.uses?.length || !(item.specifications?.length >= 3)
+  )) throw new Error('Missing manufacturer evidence for ' + item.slug)
   const images = productImageUpdates[item.slug] ?? item.images ?? (item.image ? [item.image] : [])
   return {
     ...item,
@@ -262,6 +271,8 @@ function productPhoto({image, brand, slug}) {
 
 const gallerySlugs = new Set([...Object.keys(productImageUpdates), ...extraProducts3.map(p=>p.slug)])
 const catalogue = allProducts.flatMap(product => {
+  if (product.status === 'draft') return []
+  if (product.categoryImage && product.status === 'ready' && localFile(product.image)) return [product]
   const images = product.images.map((image, i) => productPhoto({
     image, brand: product.brand,
     slug: gallerySlugs.has(product.slug) || product.images.length > 1

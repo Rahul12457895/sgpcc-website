@@ -1,13 +1,13 @@
 import config from '@/content/site.config'
 
 export default function WhySGPCC(){
- const years=new Date().getFullYear()-1999
+
  const points=[
-  [`${years}+ years of trust`, 'Supplying projects since 1999 from Bhiwadi to sites across India.'],
-  ['Genuine, invoiced material', 'Sourced directly through authorised dealerships, with GST invoices on every order.'],
+  ['Project coordination', 'Supplying projects from Bhiwadi to sites across India.'],
+  ['Genuine, invoiced material', 'GST invoices on every order.'],
   [`${config.partnerBrandMinimum}+ brands, one quote`, 'Compare approved brands side by side in a single quotation.'],
   ['Technical support', 'Help choosing the right grade, product or system for your site conditions.'],
-  ['Direct-to-site delivery', 'Dispatch coordinated from 4 offices, scheduled to your work plan.'],
+  ['Direct-to-site delivery', 'Dispatch coordinated with your team, scheduled to your work plan.'],
  ]
  return <section id="why-sgpcc" aria-labelledby="why-sgpcc-title" className="section-pad bg-[#22254E] text-white">
   <div className="container-responsive">
@@ -22,7 +22,10 @@ export default function WhySGPCC(){
      </li>
     )}
    </ol>
-   <p className="mt-10 border-t border-white/20 pt-7 text-center font-semibold leading-7">Trusted by contractors, builders &amp; developers, industrial plants and architects.</p>
+   <div id="clients" className="mt-10 border-t border-white/20 pt-7">
+    <h3 className="text-xl font-bold">Enquiries by industry</h3>
+    <p className="mt-3 max-w-4xl leading-7 text-slate-200">For infrastructure, food, glass, consumer goods, paint, automotive, real estate and precast projects, include any approved brands or site-specific material restrictions with your enquiry.</p>
+   </div>
   </div>
  </section>
 }

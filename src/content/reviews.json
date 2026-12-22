@@ -1,0 +1,2479 @@
+{
+  "ultratech-ppc": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.ultratechcement.com/for-homebuilders/products/overview/ppc"
+  },
+  "ultratech-super": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.ultratechcement.com/for-homebuilders/products/overview/ultratech-super"
+  },
+  "ultratech-premium": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.ultratechcement.com/for-homebuilders/products/overview/ultratech-premium"
+  },
+  "ultratech-weather-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.ultratechcement.com/for-homebuilders/products/ultratech-building-solution/ultratech-weather-plus"
+  },
+  "ultratech-rmc-standard": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.ultratechcement.com/products/ready-mixed-concrete"
+  },
+  "sika-anchorfix-3030": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/anchoring-fixing/sika-anchorfix-3030.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/i/sika_anchorfix_-3030.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy resin"
+      ],
+      [
+        "Packaging",
+        "385 ml dual cartridge"
+      ],
+      [
+        "Shelf life",
+        "24 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Layer thickness",
+        "~8 mm max"
+      ],
+      [
+        "Storage temperature",
+        "+10 °C to +25 °C"
+      ]
+    ]
+  },
+  "sika-sikadur-20-crack-seal": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-repair/crack-repair/sikadur-20-crackseal.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/5/sikadur-20-crackseal.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy resin"
+      ],
+      [
+        "Colour",
+        "Yellowish"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~1.05 kg/L (Part A+B mixed)"
+      ]
+    ]
+  },
+  "sika-latex-super": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/repair-mortars/additives-for-mortars/sikalatex-super.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/7/sikalatex-super.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Styrene butadiene rubber emulsion"
+      ],
+      [
+        "Packaging",
+        "1 kg, 5 kg, 10 kg, 20 kg, 50 kg container"
+      ],
+      [
+        "Appearance / Colour",
+        "Liquid / Milky white"
+      ],
+      [
+        "Shelf life",
+        "18 months from date of production (see storage requirements)"
+      ],
+      [
+        "pH-value",
+        "8 ± 1"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max."
+      ]
+    ]
+  },
+  "sika-latex-power": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/repair-mortars/additives-for-mortars/sikalatex-power.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/2/sikalatex_power.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Styrene butadiene rubber (latex) emulsion"
+      ],
+      [
+        "Packaging",
+        "250 g, 500 g, 1 kg, 5 kg, 10 kg, 20 kg, 50 kg, 100 kg container"
+      ],
+      [
+        "Appearance / Colour",
+        "Liquid / Milky white"
+      ],
+      [
+        "Shelf life",
+        "18 months from date of production (see storage requirements)"
+      ],
+      [
+        "pH-value",
+        "8 ± 1"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max."
+      ]
+    ]
+  },
+  "sika-107-seal-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/waterproofing-systems/waterproofing-mortar/sikatop-107-sealplusin.html",
+    "datasheetUrl": "https://ind.sika.com/dms/getdocument.get/a95b7f0c-15f3-434b-800f-2ef904dbfe07/sikatop-107-sealplusin.pdf"
+  },
+  "sika-108-water-plug": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/waterproofing-systems/waterproofing-mortar/sika-monotop-108waterplugin.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/r/sika-monotop-108waterplugin.pdf"
+  },
+  "sika-cemcrete": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/waterproofing-systems/waterproofing-polymeradmixture/sika-cemcrete.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/o/sika_cemcrete.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Acrylic polymer and special additives"
+      ],
+      [
+        "Packaging",
+        "1 kg, 5 kg, 20 kg, 50 kg, 200 kg container"
+      ],
+      [
+        "Appearance / Colour",
+        "Liquid / Milky white"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~1.04 kg/L at +27 °C"
+      ],
+      [
+        "pH-value",
+        "~8"
+      ],
+      [
+        "Ambient air temperature",
+        "+10 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10 °C min. / +40 °C max."
+      ]
+    ]
+  },
+  "sika-coolcoat": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/roofing-systems/cool-roof/sika-coolcoat.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/8/sika_coolcoat.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Acrylic polymer dispersion"
+      ],
+      [
+        "Packaging",
+        "Sika® CoolCoat :10 kg x 1, 5kgx 2, 2kgx 2"
+      ],
+      [
+        "Colour",
+        "White & Grey Shade."
+      ],
+      [
+        "Density",
+        "~ 1.35 kg/l @ 27°C"
+      ],
+      [
+        "Ambient air temperature",
+        "+10 °C min/ +45 °C max"
+      ],
+      [
+        "Substrate temperature",
+        "+10 °C min/ +45 °C max"
+      ]
+    ]
+  },
+  "sika-coolcoat-primer": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/roofing-systems/cool-roof/sika-coolcoat-primer.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/k/sika_coolcoat_primer.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "1 kg X 2 and 2kg X 2 Pack"
+      ],
+      [
+        "Appearance / Colour",
+        "White Emulsion, Colourless after drying"
+      ],
+      [
+        "Density",
+        "1.05 kg/l"
+      ],
+      [
+        "Ambient air temperature",
+        "+ 8 °C min / + 45 °C min"
+      ],
+      [
+        "Substrate temperature",
+        "+ 8 °C min / + 45 °C min"
+      ]
+    ]
+  },
+  "sika-sikaflex-construction-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/joint-sealing/building-envelopesealants/sikaflex-construction.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/u/sikaflex_construction.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Sika i-Cure® polyurethane"
+      ],
+      [
+        "Packaging",
+        "300 ml cartridge"
+      ],
+      [
+        "Shelf life",
+        "15 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "(1.4 ± 0.1) kg/l"
+      ],
+      [
+        "Product declaration",
+        "EN 15651-1:2012"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +30 °C"
+      ]
+    ]
+  },
+  "sika-boom": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/joint-sealing/interior-joint-sealing/sika-boom.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/3/sika_boom_.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "1-Component polyurethane"
+      ],
+      [
+        "Packaging",
+        "250 ml can with rubber valve, 20 cans per box"
+      ],
+      [
+        "Colour",
+        "Light yellow"
+      ],
+      [
+        "Density",
+        "~20 kg/m3"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +25 °C"
+      ]
+    ]
+  },
+  "sika-sikaflex-pro-3": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/joint-sealing/floor-road-jointsealant/sikaflex-pro-3.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/7/sikaflex_pro-3.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Polyurethane i-Cure® Technology"
+      ],
+      [
+        "Packaging",
+        "300 ml cartridge"
+      ],
+      [
+        "Colour",
+        "Concrete grey"
+      ],
+      [
+        "Shelf life",
+        "15 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~1.35 kg/L"
+      ],
+      [
+        "Product declaration",
+        "EN 15651-4: PW EXT-INT CC 25 HM"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max. Minimum +3 °C above dew point temperature"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +25 °C"
+      ]
+    ]
+  },
+  "sika-multiseal-ap": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/joint-sealing/tapes-and-other-accessories/sika-multiseal-ap.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/b/sika-multiseal-ap.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Rubber modified bituminous tape"
+      ],
+      [
+        "Appearance / Colour",
+        "Matt grey, Terracotta"
+      ],
+      [
+        "Shelf life",
+        "24 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +45 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +45 °C max. Min. 3 °C above dew point temperature"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +25 °C"
+      ]
+    ]
+  },
+  "sika-sikasil-multiplus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/joint-sealing/tapes-and-other-accessories/sikasil-multiplus-t.html"
+  },
+  "sika-multiseal-t": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/joint-sealing/tapes-and-other-accessories/sika-multiseal-t.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/9/sika_multiseal_t.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified bitumen and aluminium film"
+      ],
+      [
+        "Shelf life",
+        "24 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +25 °C"
+      ]
+    ]
+  },
+  "sika-bond-124-instant-nails": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/joint-sealing/bonding/sikabond-124-instantnails.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/p/sikabond-124-instantnails.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Synthetic rubber"
+      ],
+      [
+        "Packaging",
+        "333 g cartridge, 12 cartridges per box"
+      ],
+      [
+        "Colour",
+        "Wood Brown"
+      ],
+      [
+        "Shelf life",
+        "18 months from the date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~1.20 kg/L"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +30 °C"
+      ]
+    ]
+  },
+  "sika-sikaflex-11-fc-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/joint-sealing/bonding/1671.html",
+    "datasheetUrl": "https://ind.sika.com/dms/getdocument.get/82399958-a00a-4f28-aba2-3c2f08b04c4f/sikaflex_-11_fc_.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "i -Cure technology polyurethane"
+      ],
+      [
+        "Packaging",
+        "300 ml cartridge"
+      ],
+      [
+        "Colour",
+        "concrete grey"
+      ],
+      [
+        "Shelf life",
+        "15 months from the date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~1.35 kg/L"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max. Minimum +3 °C above dew point temperature"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +25 °C"
+      ]
+    ]
+  },
+  "sika-107-seal": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/waterproofing-systems/waterproofing-mortar/sikatop-107-sealin.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/p/sikatop_seal-107in.pdf",
+    "specifications": [
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+10 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+10 °C min. / +40 °C max."
+      ]
+    ]
+  },
+  "sika-sikament-2004-ns": {
+    "name": "Sikament-2004 NS",
+    "group": "Concrete admixture",
+    "type": "Concrete admixture",
+    "description": "Sikament-2004 NS uses modified napthalene formaldehyde sulphonate for ready-mix concrete production.",
+    "uses": [
+      "Ready-mix concrete production"
+    ],
+    "category": "admixtures-curing",
+    "brand": "sika",
+    "slug": "sika-sikament-2004-ns",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Modified Napthalene Formaldehyde Sulphonate"
+      ],
+      [
+        "Packaging",
+        "275 kg/ Bulk supply"
+      ],
+      [
+        "Appearance / Colour",
+        "Dark Brown Liquid"
+      ],
+      [
+        "Density",
+        "~1.18 kg/l at 25°C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10°C to +40°C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/superplasticizers.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/k/sikament_-2004_ns.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
+  },
+  "sika-viscocrete-20-he": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/water-reducers/sika-viscocrete-20he.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/i/sika_viscocrete_-20he.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Aqueous solution of modified polycarboxylates"
+      ],
+      [
+        "Packaging",
+        "255 Kg Drum"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~1,09 kg/l at +20 °C"
+      ],
+      [
+        "pH-value",
+        "≥ 6"
+      ],
+      [
+        "Storage temperature",
+        "+10 °C to +40 °C"
+      ]
+    ]
+  },
+  "sika-grout-214-in": {
+    "name": "SikaGrout-214 IN",
+    "group": "High-strength non-shrink precision grout",
+    "type": "High-strength non-shrink precision grout",
+    "description": "SikaGrout-214 IN is a high-strength non-shrink precision grout. Its project applications include bearing seats and machine bases.",
+    "uses": [
+      "Bearing seats and machine bases"
+    ],
+    "category": "grouts-repair",
+    "brand": "sika",
+    "slug": "sika-grout-214-in",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Portland cement, special additives and aggregates"
+      ],
+      [
+        "Packaging",
+        "30 kg bag"
+      ],
+      [
+        "Appearance / Colour",
+        "Grey powder"
+      ],
+      [
+        "Shelf life",
+        "6 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "Mixed density : 2.15 kg/L"
+      ],
+      [
+        "Maximum grain size",
+        "Dmax: 2.36 mm"
+      ],
+      [
+        "Product declaration",
+        "ASTM C1107"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max."
+      ],
+      [
+        "Layer thickness",
+        "100 mm max."
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/grouting-anchoring/cementitious-grouting.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/2/sikagrout_-214_in.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
+  },
+  "sika-chapdur-in": {
+    "name": "Sika Chapdur (IN) Floor Hardener",
+    "group": "Floor hardeners",
+    "type": "Floor hardeners",
+    "description": "Spread this non-metallic dry shake over fresh concrete and trowel it into the slab. It produces a harder wearing surface that sheds less dust.",
+    "uses": [
+      "Warehouses and factories",
+      "Parking areas, garages and service stations",
+      "Shopping malls and public spaces"
+    ],
+    "category": "industrial-flooring",
+    "brand": "sika",
+    "slug": "sika-chapdur-in",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Type",
+        "Non-metallic mineral dry shake floor hardener"
+      ],
+      [
+        "Packaging",
+        "30 kg bag"
+      ],
+      [
+        "Colour",
+        "Natural concrete grey"
+      ],
+      [
+        "Bulk density",
+        "1.5 ± 0.1 kg/L at 27 °C"
+      ],
+      [
+        "Compressive strength",
+        "At least 70 N/mm²",
+        "IS 4031 Part 6"
+      ],
+      [
+        "Abrasion resistance",
+        "About 1.70 mm wear loss",
+        "IS 1237"
+      ],
+      [
+        "Surface hardness",
+        "8 to 9 Mohs",
+        "IS 13630 Part 13"
+      ],
+      [
+        "Application temperature",
+        "+5 °C to +35 °C"
+      ],
+      [
+        "Shelf life",
+        "12 months from production in the sealed original pack"
+      ],
+      [
+        "Storage",
+        "Dry, between +10 °C and +30 °C"
+      ]
+    ],
+    "officialSourceUrl": "https://ind.sika.com/en/construction/flooring/concrete-floor-screed.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/p/sika_chapdur_in_.pdf",
+    "seoName": "Sika Chapdur Floor Hardener",
+    "metaDescription": "Bulk Sika Chapdur (IN) non-metallic dry shake floor hardener in 30 kg bags for warehouses, factories and parking areas. Request a project quote from SGPCC.",
+    "coverage": [
+      [
+        "Light duty",
+        "3.5 to 4.0 kg/m²",
+        "117 to 134 bags of 30 kg per 1,000 m²"
+      ],
+      [
+        "Medium duty",
+        "4.5 to 5.0 kg/m²",
+        "150 to 167 bags of 30 kg per 1,000 m²"
+      ],
+      [
+        "Heavy duty",
+        "5.5 to 6.0 kg/m²",
+        "184 to 200 bags of 30 kg per 1,000 m²"
+      ]
+    ],
+    "coverageNote": "Bag counts are calculated from the data sheet consumption and rounded up, without wastage. Confirm the rate with your project engineer.",
+    "steps": [
+      "Allow bleed water to evaporate or remove it.",
+      "Distribute about 60% evenly and work it in.",
+      "Repeat with the remaining 40%.",
+      "Finish with a hand or power trowel.",
+      "Begin curing immediately."
+    ],
+    "limits": "For experienced professionals. Avoid air-entrained concrete and strong winds. Never wet the treated surface. Slight colour differences are normal.",
+    "quoteDetails": "floor area in m², duty level and concrete pour schedule",
+    "faqs": [
+      [
+        "How many bags are needed for 1,000 m²?",
+        "For medium duty at 4.5 to 5.0 kg/m², allow 150 to 167 bags before wastage."
+      ],
+      [
+        "Can it be used on an old concrete floor?",
+        "This dry shake needs fresh concrete. For an existing floor ask about a repair or coating system."
+      ]
+    ],
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
+  },
+  "sika-antisol-a4": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/concrete-essentials/curing-compounds/sika-antisol-a-4.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/2/sika_antisol_a-4.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Water-dispersed, acrylic copolymer"
+      ],
+      [
+        "Packaging",
+        "230kg"
+      ],
+      [
+        "Appearance / Colour",
+        "Milky white liquid"
+      ],
+      [
+        "Density",
+        "~ 1.01 kg/l @ 25°C"
+      ]
+    ]
+  },
+  "sika-separol": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-technologyadmixtures/concrete-essentials/mould-release-agents/sika-separol.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/h/sika_separol_.pdf",
+    "specifications": [
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~0,830 kg/l at 25°C"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +40 °C"
+      ]
+    ]
+  },
+  "sika-proof-312": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/waterproofing-systems/preformed-membrane/sikaproof-312-hdpesgin.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/e/sikaproof-312-hdpesgin.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "HDPE sheet membrane with adhesive layer and sand topping"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min. / +40 °C max"
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +40 °C max"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +30 °C"
+      ]
+    ]
+  },
+  "sika-ucrete-ud-200": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/dms/getdocument.get/44a9f15b-18d0-4059-87a8-39a8361ca5e9/pds-sika-ucrete-ud200.pdf",
+    "datasheetUrl": "https://ind.sika.com/dms/getdocument.get/44a9f15b-18d0-4059-87a8-39a8361ca5e9/pds-sika-ucrete-ud200.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Water-based polyurethane cement hybrid"
+      ],
+      [
+        "Layer thickness",
+        "~6–12 mm"
+      ],
+      [
+        "Storage temperature",
+        "+5 °C to +30 °C"
+      ]
+    ]
+  },
+  "sika-raintite": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/waterproofing-systems/waterproofing-polymeradmixture/sika-raintite-i.html",
+    "datasheetUrl": "https://ind.sika.com/dms/getdocument.get/5134e409-c54f-4409-9d00-9e1a7f510117/sika_raintite_i.pdf"
+  },
+  "sika-rustoff-100": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/concrete-protection/reinforcement-corrosionprotection/sika-rustoff-100.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/x/sika_rustoff-100.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "0.250 kg, 1 kg, 20 kg container"
+      ],
+      [
+        "Appearance / Colour",
+        "Clear liquid"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "~1.17 kg/L at +30 °C"
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min. / +50 °C max."
+      ]
+    ]
+  },
+  "sika-top-122-hs": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/repair-mortars/cementitious-mortars/sikatop-122-hs.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/8/sikatop_-122_hs.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "30 kg Bag"
+      ],
+      [
+        "Appearance / Colour",
+        "Grey Powder"
+      ],
+      [
+        "Bulk density",
+        "~ 1.3 kg/l @ 27 °C"
+      ],
+      [
+        "Ambient air temperature",
+        "+5 °C min/ +40 °C max"
+      ],
+      [
+        "Substrate temperature",
+        "+5 °C min/ +40 °C max"
+      ],
+      [
+        "Storage temperature",
+        "+5°C to +40°C"
+      ]
+    ]
+  },
+  "sika-hibond": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://ind.sika.com/en/construction/structural-bonding/epoxy-bonding-agent/sika-hibond.html",
+    "datasheetUrl": "https://ind.sika.com/dam/dms/in01/x/sika_hibond.pdf",
+    "specifications": [
+      [
+        "Chemical Base",
+        "Epoxy"
+      ],
+      [
+        "Packaging",
+        "600g System"
+      ],
+      [
+        "Shelf life",
+        "12 months from date of production (see storage requirements)"
+      ],
+      [
+        "Density",
+        "Mixed Density 1.68 kg/l at 30ºC"
+      ],
+      [
+        "Storage temperature",
+        "+5°C to +40°C"
+      ]
+    ]
+  },
+  "pidilite-lw-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.drfixit.co.in/products/dr-fixit-pidiproof-lw/detail",
+    "datasheetUrl": "https://www.drfixit.co.in/download-pdf?pdf_link=https%3A%2F%2Fdrfixit-stg.s3.ap-south-1.amazonaws.com%2Fassets%2Ffiles%2Flibraries%2F17881818446a957d5493881.pdf&file_name=17881818446a957d5493881.pdf"
+  },
+  "pidilite-pidicrete-urp": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.drfixit.co.in/products/dr-fixit-pidicrete-urp/detail",
+    "datasheetUrl": "https://www.drfixit.co.in/download-pdf?pdf_link=https%3A%2F%2Fdrfixit-stg.s3.ap-south-1.amazonaws.com%2Fassets%2Ffiles%2Flibraries%2F17881825606a95802025b2c.pdf&file_name=17881825606a95802025b2c.pdf"
+  },
+  "pidilite-raincoat-classic": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.drfixit.co.in/products/dr-fixit-raincoat-classic/detail",
+    "datasheetUrl": "https://www.drfixit.co.in/download-pdf?pdf_link=https%3A%2F%2Fdrfixit-stg.s3.ap-south-1.amazonaws.com%2Fassets%2Ffiles%2Flibraries%2F177554454969d4a8e5717ce.pdf&file_name=177554454969d4a8e5717ce.pdf"
+  },
+  "pidilite-roofseal-classic": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.drfixit.co.in/products/dr-fixit-roofseal-classic/detail",
+    "datasheetUrl": "https://www.drfixit.co.in/download-pdf?pdf_link=https%3A%2F%2Fdrfixit-stg.s3.ap-south-1.amazonaws.com%2Fassets%2Ffiles%2Flibraries%2F17887593256a9e4d1d4bbd4.pdf&file_name=17887593256a9e4d1d4bbd4.pdf"
+  },
+  "pidilite-fastflex": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.drfixit.co.in/products/dr-fixit-fastflex/detail",
+    "datasheetUrl": "https://www.drfixit.co.in/download-pdf?pdf_link=https%3A%2F%2Fdrfixit-stg.s3.ap-south-1.amazonaws.com%2Fassets%2Ffiles%2Flibraries%2F177554377669d4a5e0285d3.pdf&file_name=177554377669d4a5e0285d3.pdf"
+  },
+  "pidilite-bathseal-select": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.drfixit.co.in/products/dr-fixit-bathseal-select/detail",
+    "datasheetUrl": "https://www.drfixit.co.in/download-pdf?pdf_link=https%3A%2F%2Fdrfixit-stg.s3.ap-south-1.amazonaws.com%2Fassets%2Ffiles%2Flibraries%2F17881816646a957ca03f9c5.pdf&file_name=17881816646a957ca03f9c5.pdf"
+  },
+  "pidilite-crack-x": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.drfixit.co.in/products/dr-fixit-crack-x/detail",
+    "datasheetUrl": "https://www.drfixit.co.in/download-pdf?pdf_link=https%3A%2F%2Fdrfixit-stg.s3.ap-south-1.amazonaws.com%2Fassets%2Ffiles%2Flibraries%2F173260779767457f352ad34.pdf&file_name=173260779767457f352ad34.pdf"
+  },
+  "pidilite-plaster-master": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.drfixit.co.in/products/dr-fixit-plaster-master/detail",
+    "datasheetUrl": "https://www.drfixit.co.in/download-pdf?pdf_link=https%3A%2F%2Fdrfixit-stg.s3.ap-south-1.amazonaws.com%2Fassets%2Ffiles%2Flibraries%2F173260753767457e3184951.pdf&file_name=173260753767457e3184951.pdf"
+  },
+  "pidilite-polyplus-cp-admix": {
+    "name": "Dr. Fixit Polyplus CP Admix",
+    "group": "Waterproofing admixtures",
+    "type": "Waterproofing admixtures",
+    "description": "Mixed into concrete, this crystalline admixture reduces the passage of water through the concrete itself.",
+    "uses": [
+      "Integral concrete waterproofing"
+    ],
+    "category": "waterproofing",
+    "brand": "pidilite",
+    "slug": "pidilite-polyplus-cp-admix",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Type",
+        "Single-component crystalline admixture"
+      ],
+      [
+        "Packaging",
+        "20 kg bag"
+      ],
+      [
+        "Shelf life",
+        "12 months from manufacture"
+      ],
+      [
+        "Storage",
+        "Cool, dry and away from direct sunlight"
+      ]
+    ],
+    "officialSourceUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/154-dr-fixit-polyplus-cp-admix",
+    "datasheetUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/154-dr-fixit-polyplus-cp-admix",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
+  },
+  "pidilite-piditop-333": {
+    "name": "Dr. Fixit Piditop 333",
+    "group": "Floor hardeners",
+    "type": "Floor hardeners",
+    "description": "Piditop becomes part of the wearing surface of a freshly poured slab. Its graded aggregate helps the floor resist wear and impact.",
+    "uses": [
+      "Industrial floors",
+      "Commercial slabs"
+    ],
+    "category": "industrial-flooring",
+    "brand": "pidilite",
+    "slug": "pidilite-piditop-333",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Type",
+        "Non-metallic floor hardener"
+      ],
+      [
+        "Base",
+        "Portland cement, graded aggregates and polymer additives"
+      ],
+      [
+        "Packaging",
+        "25 kg bag"
+      ],
+      [
+        "Base concrete",
+        "At least 300 kg/m³ cement"
+      ],
+      [
+        "Site slump",
+        "75–100 mm"
+      ]
+    ],
+    "officialSourceUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/806-dr-fixit-piditop-333",
+    "datasheetUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/806-dr-fixit-piditop-333",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
+  },
+  "pidilite-curing-compound": {
+    "name": "Dr. Fixit Curing Compound",
+    "group": "Curing compounds",
+    "type": "Curing compounds",
+    "description": "A temporary film helps slow moisture loss while the concrete cures. Surface texture affects how far each litre goes.",
+    "uses": [
+      "Concrete curing"
+    ],
+    "category": "admixtures-curing",
+    "brand": "pidilite",
+    "slug": "pidilite-curing-compound",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Base",
+        "Water-based wax emulsion"
+      ],
+      [
+        "Colour",
+        "White"
+      ],
+      [
+        "Packaging",
+        "30 L"
+      ],
+      [
+        "Coverage",
+        "3–5 m²/L depending on surface"
+      ],
+      [
+        "Shelf life",
+        "24 months from manufacture"
+      ]
+    ],
+    "officialSourceUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/904-dr-fixit-curing-compound",
+    "datasheetUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/904-dr-fixit-curing-compound",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
+  },
+  "pidilite-pidiseal-ps43": {
+    "name": "Dr. Fixit Pidiseal PS43 Grey",
+    "group": "Joint sealants",
+    "type": "Joint sealants",
+    "description": "A flexible joint sealant for details where resistance to fuel is important. Include joint width and depth when requesting a quantity estimate.",
+    "uses": [
+      "Joint sealing"
+    ],
+    "category": "sealants-joints",
+    "brand": "pidilite",
+    "slug": "pidilite-pidiseal-ps43",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Components",
+        "Two"
+      ],
+      [
+        "Base",
+        "Polysulphide"
+      ],
+      [
+        "Colour",
+        "Grey"
+      ],
+      [
+        "Packaging",
+        "6.5 kg or 32 kg"
+      ]
+    ],
+    "officialSourceUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/543-dr-fixit-pidiseal-ps43-grey",
+    "datasheetUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/543-dr-fixit-pidiseal-ps43-grey",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
+  },
+  "pidilite-torchshield-p": {
+    "name": "Dr. Fixit Torchshield P 2050/3050/4050",
+    "group": "Membranes",
+    "type": "Membranes",
+    "description": "Torchshield P is a roll membrane for waterproofing. The thinner option has a longer roll, so specify both thickness and area.",
+    "uses": [
+      "Membrane waterproofing"
+    ],
+    "category": "waterproofing",
+    "brand": "pidilite",
+    "slug": "pidilite-torchshield-p",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "2 mm roll",
+        "15 m × 1 m"
+      ],
+      [
+        "3 mm roll",
+        "10 m × 1 m"
+      ],
+      [
+        "4 mm roll",
+        "10 m × 1 m"
+      ]
+    ],
+    "officialSourceUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/106-dr-fixit-torchshield-p-2050-3050-4050",
+    "datasheetUrl": "https://www.drfixit.co.in/resources/library/technical-data/large-projects/106-dr-fixit-torchshield-p-2050-3050-4050",
+    "categoryImage": true,
+    "image": "/images/categories/bekaert-floor.jpg",
+    "images": [
+      "/images/categories/bekaert-floor.jpg"
+    ],
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
+  },
+  "pidilite-roff-vitrofix-ultra": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.roff.in/products/roff-vitrofix-ultra-adhesive/"
+  },
+  "pidilite-roff-rainbow": {
+    "name": "Roff Rainbow Tile Mate (RTM)",
+    "group": "Tile grouts",
+    "type": "Tile grouts",
+    "description": "A coloured cement grout that fills gaps between tiles and helps resist water. It can be used on indoor and outdoor finishes.",
+    "uses": [
+      "Wall tile joints",
+      "Floor tile joints"
+    ],
+    "category": "tile-adhesives",
+    "brand": "pidilite",
+    "slug": "pidilite-roff-rainbow",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Base",
+        "Polymer-modified cement"
+      ],
+      [
+        "Pack sizes",
+        "500 g, 1 kg or 10 kg"
+      ],
+      [
+        "Classification",
+        "EN 13888 CG2W"
+      ]
+    ],
+    "officialSourceUrl": "https://www.roff.in/wp-content/uploads/2021/01/ROFF-RAINBOW-TILE-MATE-RTM-TDS-Download.pdf",
+    "datasheetUrl": "https://www.roff.in/wp-content/uploads/2021/01/ROFF-RAINBOW-TILE-MATE-RTM-TDS-Download.pdf"
+  },
+  "cipy-cipoxy-fc-110": {
+    "name": "Cipy Cipoxy FC 110",
+    "group": "Epoxy coatings",
+    "type": "Epoxy coatings",
+    "description": "This pigmented epoxy rolls onto primed concrete to form a hard glossy finish that resists abrasion.",
+    "uses": [
+      "Concrete topcoats"
+    ],
+    "category": "industrial-flooring",
+    "brand": "cipy",
+    "slug": "cipy-cipoxy-fc-110",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Type",
+        "Two-part solvent-based epoxy"
+      ],
+      [
+        "Packaging",
+        "5 L or 20 L"
+      ],
+      [
+        "Shelf life",
+        "Up to 12 months unopened"
+      ],
+      [
+        "Coverage at 100 µm",
+        "7–8 m²/L"
+      ]
+    ],
+    "officialSourceUrl": "https://www.drcipy.com/wp-content/uploads/2023/12/Cipoxy-FC-110-24.pdf",
+    "datasheetUrl": "https://www.drcipy.com/wp-content/uploads/2023/12/Cipoxy-FC-110-24.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
+  },
+  "cipy-cipoxy-sl-1000": {
+    "name": "Cipy Cipoxy SL 1000",
+    "group": "Epoxy flooring",
+    "type": "Epoxy flooring",
+    "description": "Cipoxy SL 1000 flows out to form a smooth floor surface. Pre-weighed components simplify batching at the site.",
+    "uses": [
+      "Self-levelling floors"
+    ],
+    "category": "industrial-flooring",
+    "brand": "cipy",
+    "slug": "cipy-cipoxy-sl-1000",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Type",
+        "Solvent-free epoxy"
+      ],
+      [
+        "Components",
+        "Four"
+      ],
+      [
+        "Thickness",
+        "1,000 µm"
+      ],
+      [
+        "EFNARC classification",
+        "Type 5"
+      ]
+    ],
+    "officialSourceUrl": "https://www.drcipy.com/wp-content/uploads/2021/07/CIPOXY-SL-1000-new-24.pdf",
+    "datasheetUrl": "https://www.drcipy.com/wp-content/uploads/2021/07/CIPOXY-SL-1000-new-24.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
+  },
+  "cipy-deckfloor-pu": {
+    "name": "Cipy DeckFloor PU",
+    "group": "Car park systems",
+    "type": "Car park systems",
+    "description": "A flexible broadcast floor system for car parks where tyres put the surface under repeated wear.",
+    "uses": [
+      "Car park decks"
+    ],
+    "category": "industrial-flooring",
+    "brand": "cipy",
+    "slug": "cipy-deckfloor-pu",
+    "sourceCheckedOn": "2026-12-16",
+    "status": "ready",
+    "specifications": [
+      [
+        "Binder",
+        "Modified polyurethane"
+      ],
+      [
+        "Build",
+        "Multiple layers with broadcast aggregate"
+      ],
+      [
+        "Finish",
+        "Slip resistant"
+      ],
+      [
+        "EFNARC classification",
+        "Type 4"
+      ]
+    ],
+    "officialSourceUrl": "https://www.drcipy.com/wp-content/uploads/2023/09/DECKFLOOR-PU-24.pdf",
+    "datasheetUrl": "https://www.drcipy.com/wp-content/uploads/2023/09/DECKFLOOR-PU-24.pdf",
+    "categoryImage": true,
+    "image": "/images/categories/flooring.jpg",
+    "images": [
+      "/images/categories/flooring.jpg"
+    ],
+    "hidden": false,
+    "availability": "Availability confirmed on enquiry"
+  },
+  "flowcrete-commercial-flooring": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "http://www.flowcrete.in/our-products/market-sectors/retail/"
+  },
+  "flowcrete-flowfast-mma": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "http://www.flowcrete.in/our-products/product-ranges/flowfast-fast-cure-mma/"
+  },
+  "flowcrete-isocrete-screeds": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "http://www.flowcrete.in/our-products/product-ranges/isocrete-floor-screeds/"
+  },
+  "flowcrete-mondeco-terrazzo": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "http://www.flowcrete.in/our-products/product-ranges/mondéco-seamless-terrazzo-flooring/"
+  },
+  "flowcrete-expressions": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "http://www.flowcrete.in/our-products/product-ranges/expressions-creative-flooring/"
+  },
+  "tata-tiscon-550sd": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://tatatiscon.co.in/tata-tiscon-550sd-tmt-rebar",
+    "specifications": [
+      [
+        "Grade",
+        "550SD"
+      ],
+      [
+        "Reference",
+        "IS 1786:2008"
+      ],
+      [
+        "Elongation",
+        "At least 16%"
+      ]
+    ]
+  },
+  "tata-tiscon-crs550d": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://tatatiscon.co.in/tata-tiscon-crs550d",
+    "specifications": [
+      [
+        "Grade",
+        "CRS550D"
+      ]
+    ]
+  },
+  "tata-tiscon-superlinks": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://tatatiscon.co.in/tata-tiscon-superlinks",
+    "specifications": [
+      [
+        "Stirrup variants",
+        "6 mm and 8 mm"
+      ],
+      [
+        "Hook length",
+        "65 mm"
+      ],
+      [
+        "Interlock angle",
+        "135°"
+      ]
+    ]
+  },
+  "tata-tiscon-gfx-superlinks": {
+    "officialSourceUrl": "https://tatatiscon.co.in/tata-tiscon-ultima-gfx-coated-superlinks",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Finish",
+        "GFX coating"
+      ]
+    ]
+  },
+  "jsw-neosteel-550d": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.jswneosteel.in/products/jsw-neosteel-550-d",
+    "specifications": [
+      [
+        "Grade",
+        "Fe 550D"
+      ]
+    ]
+  },
+  "jsw-neosteel-eds": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.jswneosteel.in/products/jsw-neosteel-eds",
+    "specifications": [
+      [
+        "Grade",
+        "Fe 550D"
+      ],
+      [
+        "Reference",
+        "IS 1786:2008"
+      ]
+    ]
+  },
+  "jsw-neosteel-600": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.jswneosteel.in/products/jsw-neosteel-600",
+    "specifications": []
+  },
+  "jsw-neosteel-crs": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.jswneosteel.in/products/jsw-neosteel-crs",
+    "specifications": [
+      [
+        "Grades",
+        "Fe 500D CRS, Fe 550D CRS, Fe 600 CRS and Fe 650 CRS"
+      ]
+    ]
+  },
+  "jsw-neosteel-fastbuild": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.jswneosteel.in/products/jsw-neosteel-fastbuild",
+    "specifications": [
+      [
+        "Grades",
+        "Fe 500D and Fe 550D"
+      ]
+    ]
+  },
+  "jsw-neostrands": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.jswneosteel.in/products/jsw-neostrands-lrpc",
+    "specifications": []
+  },
+  "jindal-panther-wire-mesh": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.jindalpanther.com/welded-wiremesh",
+    "specifications": []
+  },
+  "jindal-panther-binding-wire": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.jindalpanther.com/binding-wire",
+    "specifications": [
+      [
+        "Diameters",
+        "0.61, 0.71, 0.91 and 2.00 mm"
+      ],
+      [
+        "Packaging",
+        "25 kg bundles or 5 kg packs in a 30 kg bundle"
+      ]
+    ]
+  },
+  "jindal-panther-tmt": {
+    "officialSourceUrl": "https://www.jindalpanther.com/tmt-bar",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Range",
+        "6–50 mm"
+      ],
+      [
+        "Grades",
+        "Fe 500D, Fe 550D, Fe 600 and CRS"
+      ]
+    ]
+  },
+  "jindal-panther-cut-bend": {
+    "officialSourceUrl": "https://www.jindalpanther.com/cut-and-bend-rebar",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "kamdhenu-nxt": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.kamdhenulimited.com/product/kamdhenu-nxt",
+    "specifications": [
+      [
+        "Grade shown",
+        "Fe 550"
+      ],
+      [
+        "Minimum yield stress",
+        "565 N/mm²"
+      ],
+      [
+        "Maximum carbon",
+        "0.25%"
+      ]
+    ]
+  },
+  "kamdhenu-pas-10000": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.kamdhenulimited.com/product/kamdhenu-pas-10000",
+    "specifications": [
+      [
+        "Grade shown",
+        "Fe 550 D"
+      ],
+      [
+        "Minimum yield stress",
+        "565 N/mm²"
+      ],
+      [
+        "Maximum carbon",
+        "0.23%"
+      ]
+    ]
+  },
+  "kamdhenu-structural-steel": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.kamdhenulimited.com/product/kamdhenu-structural-steel",
+    "specifications": [
+      [
+        "Standard",
+        "IS 2062"
+      ]
+    ]
+  },
+  "rathi-tmt-bars": {
+    "officialSourceUrl": "https://shrirathigroup.com/products/7-star-550d-500d-500-grade-tmt-bar/",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Range",
+        "7 Star"
+      ],
+      [
+        "Grades",
+        "500, 500D and 550D"
+      ],
+      [
+        "Process",
+        "Tempcore"
+      ]
+    ],
+    "name": "Rathi TMT Bars",
+    "sizes": []
+  },
+  "rapid-tmt-bars": {
+    "officialSourceUrl": "https://sbfrapid.com/our-products/",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Diameter range",
+        "8–40 mm"
+      ],
+      [
+        "Grades listed",
+        "500, 500D, 550 and 550D"
+      ],
+      [
+        "550D carbon content",
+        "0.18–0.23%"
+      ]
+    ],
+    "name": "SBF Rapid TMT Bars",
+    "sizes": [],
+    "status": "ready",
+    "hidden": false,
+    "categoryImage": true,
+    "image": "/images/categories/tmt-steel.jpg",
+    "images": [
+      "/images/categories/tmt-steel.jpg"
+    ],
+    "availability": "Availability confirmed on enquiry"
+  },
+  "prime-gold-tmt-bars": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.primegoldgroup.com/tmt-bars",
+    "specifications": [],
+    "name": "Prime Gold TMT Bars",
+    "sizes": []
+  },
+  "gspl-tmt-bars": {
+    "officialSourceUrl": "https://geetaisteels.com/",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Product",
+        "GSPL TMT TMX"
+      ],
+      [
+        "Diameter range",
+        "8–32 mm"
+      ]
+    ],
+    "name": "GSPL TMT Bars",
+    "sizes": []
+  },
+  "kalika-tmt-bars": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://kalikasteels.com/tmt-bars/",
+    "specifications": [
+      [
+        "Cross sections",
+        "8, 10, 12, 16, 20, 25, 32, 36 and 40 mm"
+      ]
+    ],
+    "name": "Kalika Steel TMT Bars",
+    "sizes": []
+  },
+  "myk-laticrete-latafix-305": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-adhesive/thin-set-adhesives/myk-latafix-305/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATAFIX-305_TDS-2.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg & 50 kg bags"
+      ],
+      [
+        "Colour",
+        "Grey"
+      ],
+      [
+        "Classification",
+        "C1T (EN / ISO)"
+      ],
+      [
+        "Indian standard",
+        "IS 15477:2019 Type 1T"
+      ],
+      [
+        "Application",
+        "Interior"
+      ]
+    ],
+    "packs": "20 kg & 50 kg bags"
+  },
+  "myk-laticrete-315-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-adhesive/thin-set-adhesives/myk-laticrete-315-plus/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE-315-Plus_TDS-2.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg & 50 kg bags"
+      ],
+      [
+        "Colour",
+        "Grey and white"
+      ]
+    ],
+    "packs": "20 kg & 50 kg bags"
+  },
+  "myk-laticrete-335-maxi": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-adhesive/polymer-modified-thin-set-adhesives/myk-laticrete-335-maxi/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/10/LATICRETE-335-Maxi-20-kg_TDS-1.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg"
+      ],
+      [
+        "Colour",
+        "Grey and White"
+      ]
+    ],
+    "packs": "20 kg"
+  },
+  "myk-laticrete-sp-100-duo": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/epoxy-tile-grout/stainfree/myk-laticrete-sp-100-duo/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/SP_100_DUO_TDS.pdf",
+    "specifications": []
+  },
+  "myk-laticrete-111-73": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-adhesive/latex-fortified-thin-set-adhesives/myk-laticrete-111-73/"
+  },
+  "myk-laticrete-111-4237": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-adhesive/latex-fortified-thin-set-adhesives/myk-laticrete-111-4237/"
+  },
+  "myk-laticrete-345": {
+    "sourceCheckedOn": "2026-12-16",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2025/02/LATICRETE-345-Super-Flex_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "20kg & 50kg bags"
+      ],
+      [
+        "Colour",
+        "Grey / White"
+      ]
+    ],
+    "packs": "20kg & 50kg bags"
+  },
+  "myk-laticrete-335": {
+    "sourceCheckedOn": "2026-12-16",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2025/02/LATICRETE-335-Super-Flex_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg & 50 kg bags"
+      ],
+      [
+        "Colour",
+        "Grey and white"
+      ]
+    ],
+    "packs": "20 kg & 50 kg bags"
+  },
+  "myk-laticrete-313": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-adhesive/polymer-based-adhesives/laticrete-313-polymer-adhesive/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2026/01/LATICRETE-313_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg & 50 kg bags"
+      ],
+      [
+        "Colour",
+        "Grey & White"
+      ]
+    ],
+    "packs": "20 kg & 50 kg bags"
+  },
+  "myk-laticrete-303": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-adhesive/polymer-based-adhesives/myk-laticrete-303/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2025/02/LATICRETE-303_TDS-1-1.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg bag"
+      ],
+      [
+        "Colour",
+        "Grey"
+      ]
+    ],
+    "packs": "20 kg bag"
+  },
+  "myk-latapoxy-fast-clear": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/specialty-adhesive/latapoxy-fast-and-clear/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2025/10/LATAPOXY-FAST-CLEAR-TDS.pdf",
+    "specifications": []
+  },
+  "myk-dwa-215-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/specialty-adhesive/myk-laticrete-dwa-215-plus/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2025/03/DWA_215_PLUS_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "• 10kg (Part A: 2.5kg, Part B: 7.5kg)"
+      ],
+      [
+        "Colour",
+        "Off white"
+      ]
+    ],
+    "packs": "• 10kg (Part A: 2.5kg, Part B: 7.5kg)"
+  },
+  "myk-latapoxy-300": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/specialty-adhesive/latapoxy-300/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATAPOXY_300_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "5 Kg"
+      ]
+    ],
+    "packs": "5 Kg"
+  },
+  "myk-latapoxy-270": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/specialty-adhesive/latapoxy-270/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATAPOXY-270_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "1 Kg and 5 Kg"
+      ]
+    ],
+    "packs": "1 Kg and 5 Kg"
+  },
+  "myk-pua-212": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/specialty-adhesive/myk-laticrete-pua-212/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/PUA-212_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "10 kg, 8 Kg & 4 kg"
+      ]
+    ],
+    "packs": "10 kg, 8 Kg & 4 kg"
+  },
+  "myk-dwa-215": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/specialty-adhesive/myk-laticrete-dwa-215-plus/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE-DWA-215_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "10 kg & 20 kg"
+      ],
+      [
+        "Colour",
+        "Off white"
+      ]
+    ],
+    "packs": "10 kg & 20 kg"
+  },
+  "myk-latapoxy-310": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/specialty-adhesive/myk-laticrete-latapoxy-310/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATAPOXY-310_TDS.pdf",
+    "specifications": [
+      [
+        "Colour",
+        "Off White"
+      ]
+    ],
+    "packs": null
+  },
+  "myk-laticrete-320": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/stone-adhesives/myk-laticrete-320-thick-bed-adhesive/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE_320_TDS_2024.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "30 kg bags"
+      ],
+      [
+        "Colour",
+        "Grey and white"
+      ]
+    ],
+    "packs": "30 kg bags"
+  },
+  "myk-laticrete-500": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/epoxy-tile-grout/cementitious/myk-laticrete-500/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE-500-SANDED-GROUT_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "10 Kg bag."
+      ]
+    ],
+    "packs": "10 Kg bag."
+  },
+  "myk-laticrete-1776": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/epoxy-tile-grout/grout-admix/myk-laticrete-1776/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE-1776-GROUT-ADMIX-PLUS_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "20 ltr"
+      ]
+    ],
+    "packs": "20 ltr"
+  },
+  "myk-maxiseal-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-and-stone-care/sealers/maxiseal-plus/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/Maxiseal-PLUS_TDS.pdf",
+    "specifications": []
+  },
+  "myk-maxiseal-aqua": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-and-stone-care/sealers/maxiseal-aqua/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/Maxiseal-aqua_TDS.pdf",
+    "specifications": []
+  },
+  "myk-maxiseal": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-and-stone-care/sealers/maxiseal/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/Maxiseal_TDS.pdf",
+    "specifications": []
+  },
+  "myk-laticrete-190-sealer": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-and-stone-care/sealers/myk-laticrete-190/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE®-190-Sealer_TDS.pdf",
+    "specifications": []
+  },
+  "myk-preserva-plus": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-and-stone-care/colour-gloss-enhancers/preserva-plus/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/Preserva-plus_TDS.pdf",
+    "specifications": []
+  },
+  "myk-preserva": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/tile-and-stone-care/colour-gloss-enhancers/preserva/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/Preserva_TDS.pdf",
+    "specifications": []
+  },
+  "myk-clenza-marble": {
+    "sourceCheckedOn": "2026-12-16",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/CLENZA-Marble-Stone-Cleaner_TDS.pdf",
+    "specifications": []
+  },
+  "myk-clenza-glass": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/cleaning-solutions/clenza-glass-multi-surface-cleaner/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2025/05/CLENZA-Glass-Cleaner-TDS.pdf",
+    "specifications": []
+  },
+  "myk-clenza-eg": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/cleaning-solutions/clenza-eg/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/CLENZA-EG_TDS.pdf",
+    "specifications": []
+  },
+  "myk-clenza-ga": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/cleaning-solutions/clenza-ga/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/CLENZA-GA_TDS.pdf",
+    "specifications": []
+  },
+  "myk-aac-block-adhesive": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/aac-block-adhesive/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/AAC-BLOCK-ADHESIVE_TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "40kg bag"
+      ]
+    ],
+    "packs": "40kg bag"
+  },
+  "myk-super-set": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/cement-additive/myk-latictrete-superset-iwp/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/MYKL-Superset-NF-3.pdf",
+    "specifications": []
+  },
+  "myk-superset-iwp": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://myklaticrete.com/products/cement-additive/myk-latictrete-superset-iwp/",
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/MYK-LATICRETE-SUPERSET-IWP-TDS.pdf",
+    "specifications": [
+      [
+        "Packaging",
+        "200ml, 1 Ltr, 5 Ltr & 20 Ltr"
+      ]
+    ],
+    "packs": "200ml, 1 Ltr, 5 Ltr & 20 Ltr"
+  },
+  "myk-laticrete-9237": {
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE-9237_TDS.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Packaging",
+        "5 Ltrs & 20 Ltrs pail."
+      ],
+      [
+        "Colour",
+        "Black"
+      ]
+    ],
+    "packs": "5 Ltrs & 20 Ltrs pail."
+  },
+  "myk-laticrete-325-high-flex": {
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE-325-High-Flex_TDS-2.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Packaging",
+        "5 kg, 20 kg & 50 kg bags"
+      ]
+    ],
+    "packs": "5 kg, 20 kg & 50 kg bags"
+  },
+  "myk-laticrete-325": {
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2025/02/LATICRETE-325-SW-Adhesive_TDS.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Packaging",
+        "50 kg bags"
+      ],
+      [
+        "Colour",
+        "Grey"
+      ]
+    ],
+    "packs": "50 kg bags"
+  },
+  "myk-laticrete-307": {
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE-307_TDS-3.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Packaging",
+        "20 kg & 50 kg bags"
+      ],
+      [
+        "Colour",
+        "Grey & White"
+      ]
+    ],
+    "packs": "20 kg & 50 kg bags"
+  },
+  "myk-laticrete-340": {
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE_340_TDS_2024.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Packaging",
+        "30 kg bags"
+      ],
+      [
+        "Colour",
+        "Grey and white"
+      ]
+    ],
+    "packs": "30 kg bags"
+  },
+  "myk-laticrete-600": {
+    "datasheetUrl": "https://media.myklaticrete.com/mykl/2024/08/LATICRETE-600-UNSANDED-GROUT_TDS.pdf",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Packaging",
+        "500 grams, 1 Kg & 10 Kg bag."
+      ]
+    ],
+    "packs": "500 grams, 1 Kg & 10 Kg bag."
+  },
+  "supreme-aquagold": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/products/aquagold-upvc-high-pressure-plumbing-system",
+    "specifications": []
+  },
+  "supreme-swr": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/products/swr-drainage-system",
+    "specifications": [
+      [
+        "Pipe and fitting sizes",
+        "40–200 mm"
+      ],
+      [
+        "Pipe types",
+        "A and B"
+      ],
+      [
+        "Pipe standard",
+        "IS 13592"
+      ],
+      [
+        "Fitting standard",
+        "IS 14735"
+      ]
+    ]
+  },
+  "supreme-duraboard-hd100": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/ppd/product/duraboardhd100",
+    "specifications": []
+  },
+  "supreme-duravapourbarrier": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/ppd/product/duravapourbarrier",
+    "specifications": []
+  },
+  "supreme-lifelineplus-cpvc": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/plumbing/products/lifelineplus-c-pvc-hot-cold-water-system-ips-series",
+    "specifications": []
+  },
+  "supreme-hdpe-pipes": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/drainage/products/polyethylene-pipes-as-per-is-14333"
+  },
+  "supreme-flameguard-cpvc-sprinkler": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/fire-protection/products/flameguard-c-pvc-fire-sprinkler-system",
+    "specifications": []
+  },
+  "supreme-skyrise-swr": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/drainage/products/skyrise-hi-tech-low-noise-swr-drainage-system",
+    "specifications": [
+      [
+        "Size range",
+        "50–200 mm"
+      ],
+      [
+        "Standard",
+        "EN 1329"
+      ]
+    ]
+  },
+  "supreme-casing-pipes": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/borewell/products/casing-pipes-as-per-is-12818",
+    "specifications": [
+      [
+        "Standard",
+        "IS 12818"
+      ]
+    ]
+  },
+  "supreme-lifeline": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/products/lifeline-c-pvc-hot-cold-water-system-cts-series",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-upvc-astm-threaded-pipes": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/plumbing/products/upvc-high-pressure-astm-threaded-pipes",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-indo-green-ppr": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/plumbing/products/p-pr-pipes-fittings",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-silbond-solvent-cement": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/plumbing/products/silbond-solvent-cemets",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-upvc-pressure-pipes": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/agriculture/products/upvc-pressuer-pipes-fittings-solvent-weld-elastomeric-rubber-joints",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-serene-low-noise-drainage": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/drainage/products/serene",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Size range",
+        "40–200 mm"
+      ]
+    ]
+  },
+  "supreme-nu-drain-inspection-chambers": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/drainage/products/nu-drain-ultra-inspection-chambers",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-ultra-manhole-chambers": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/drainage/products/nu-drain-ultra-manholes",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-ultragard-manhole-covers": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/drainage/products/ultraguard-composite-covers-gratings",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-safegard-septic-tanks": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/waste-treatment-sanitation/products/safeguard-septic-tanks",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-siltank-water-tanks": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/water-tanks/products/siltank-overhead-water-tanks-loft-tanks",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Standard",
+        "IS 12701"
+      ]
+    ]
+  },
+  "supreme-amrutam-underground-tanks": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/water-tanks/products/amrutam-underground-water-storage-tanks",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-column-pipes": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/borewell/products/column-pipes-for-submersible-pumps-pvc",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-rainbow-rainwater-gutter": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/rainwater-harvesting/products/rainbow-roof-gutter-system",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "supreme-cableshield-conduit": {
+    "officialSourceUrl": "https://www.supreme.co.in/pipe/cable-protection/products/electrical-conduits-and-fittings",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "kryton-krystol-kim": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.kryton.in/products/krystol-internal-membrane-kim/",
+    "specifications": []
+  },
+  "kryton-krystol-t1": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.kryton.in/products/krystol-t1-2/",
+    "specifications": []
+  },
+  "kryton-krystol-plug": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.kryton.in/products/krystol-plug/",
+    "specifications": []
+  },
+  "kryton-hard-cem": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.kryton.in/products/hardcem/",
+    "specifications": []
+  },
+  "kryton-krystol-broadcast": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.kryton.in/products/krystol-broadcast/",
+    "specifications": []
+  },
+  "kryton-krystol-waterstop-grout": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.kryton.in/products/krystol-waterstop-grout-external/"
+  },
+  "kryton-kma": {
+    "officialSourceUrl": "https://www.kryton.in/products/krystol-mortar-admixture-kma/",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "finolex-cpvc": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.finolexpipes.com/plumbing-products/cpvc-pipes-and-fittings/",
+    "specifications": []
+  },
+  "finolex-swr": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.finolexpipes.com/plumbing-products/swr-pipes-fittings/",
+    "specifications": [
+      [
+        "Pipe sizes",
+        "75–160 mm"
+      ],
+      [
+        "Fittings",
+        "40–160 mm"
+      ],
+      [
+        "Standard",
+        "IS 13592"
+      ]
+    ]
+  },
+  "finolex-column": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.finolexpipes.com/agriculture-products/column-pipes/",
+    "specifications": [
+      [
+        "Diameter",
+        "25–100 mm"
+      ]
+    ]
+  },
+  "finolex-solvent-cement-primer": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.finolexpipes.com/plumbing-products/solvent-cement-plumbing-products/",
+    "specifications": []
+  },
+  "finolex-casing-pipes": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.finolexpipes.com/agriculture-products/casing-pipes/",
+    "specifications": [
+      [
+        "Size range",
+        "40–250 mm"
+      ],
+      [
+        "Standards",
+        "IS 12818 and ASTM D 1785 by variant"
+      ]
+    ]
+  },
+  "finolex-upvc-astm": {
+    "officialSourceUrl": "https://www.finolexpipes.com/plumbing-products/astm-pipes-fittings/",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "finolex-agriculture": {
+    "officialSourceUrl": "https://www.finolexpipes.com/agriculture-products/agriculture-pipes-fittings/",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Size range",
+        "20–400 mm"
+      ],
+      [
+        "Standard",
+        "IS 4985:2021"
+      ]
+    ]
+  },
+  "finolex-sewerage-pipes": {
+    "officialSourceUrl": "https://www.finolexpipes.com/plumbing-products/sewerage-pipes/",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": [
+      [
+        "Sizes",
+        "110, 160, 200, 250 and 315 mm"
+      ],
+      [
+        "Stiffness",
+        "SN-2, SN-4 and SN-8"
+      ],
+      [
+        "Standard",
+        "IS 15328"
+      ]
+    ]
+  },
+  "birla-white-white-cement": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.birlawhite.com/en/products/white-cement",
+    "specifications": [
+      [
+        "Packaging",
+        "1 kg, 5 kg, 25 kg and 50 kg"
+      ]
+    ]
+  },
+  "birla-white-wall-putty": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.birlawhite.com/en/products/wall-putty/wallcare-putty",
+    "specifications": []
+  },
+  "birla-white-textures": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.birlawhite.com/en/products/textures",
+    "specifications": [
+      [
+        "Finishes",
+        "Trowel and roller"
+      ],
+      [
+        "Packaging",
+        "20 kg and 25 kg"
+      ]
+    ]
+  },
+  "birla-white-activcoat-interior": {
+    "officialSourceUrl": "https://www.birlawhite.com/en/products/primer",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "birla-white-activcoat-exterior": {
+    "officialSourceUrl": "https://www.birlawhite.com/en/products/primer",
+    "sourceCheckedOn": "2026-12-16",
+    "specifications": []
+  },
+  "ultratech-opc-43": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.ultratechcement.com/for-homebuilders/products/overview/opc",
+    "specifications": [
+      [
+        "Cement type",
+        "Ordinary Portland cement"
+      ],
+      [
+        "Grade",
+        "43"
+      ],
+      [
+        "Minimum 28-day cube compressive strength",
+        "43 N/mm²"
+      ]
+    ],
+    "uses": [
+      "Normal-grade concrete",
+      "Masonry"
+    ],
+    "description": "UltraTech OPC 43 is an ordinary Portland cement for normal-grade concrete and masonry work.",
+    "quoteDetails": "cement grade, quantity in bags or tonnes, project location and delivery sequence",
+    "faqs": [
+      [
+        "What does grade 43 indicate?",
+        "It refers to a minimum cube strength of 43 N/mm² at 28 days. Specify the concrete mix grade separately."
+      ],
+      [
+        "Can I change the cement grade in my order?",
+        "Check the approved mix design with the project engineer before requesting a substitute."
+      ]
+    ]
+  },
+  "ultratech-opc-53": {
+    "sourceCheckedOn": "2026-12-16",
+    "officialSourceUrl": "https://www.ultratechcement.com/for-homebuilders/products/overview/opc",
+    "specifications": [
+      [
+        "Cement type",
+        "Ordinary Portland cement"
+      ],
+      [
+        "Grade",
+        "53"
+      ],
+      [
+        "Minimum 28-day cube compressive strength",
+        "53 N/mm²"
+      ]
+    ],
+    "uses": [
+      "Reinforced concrete",
+      "Precast and prestressed components",
+      "Slipform work"
+    ],
+    "description": "UltraTech OPC 53 develops strength quickly for structural concrete, including precast work and slipform construction.",
+    "quoteDetails": "cement grade, quantity in bags or tonnes, project location and delivery sequence",
+    "faqs": [
+      [
+        "What does grade 53 indicate?",
+        "It refers to a minimum cube strength of 53 N/mm² at 28 days. Specify the concrete mix grade separately."
+      ],
+      [
+        "Can I change the cement grade in my order?",
+        "Check the approved mix design with the project engineer before requesting a substitute."
+      ]
+    ],
+    "limits": "UltraTech advises against using this grade for mass concrete, non-structural work or harsh exposure conditions."
+  }
+}

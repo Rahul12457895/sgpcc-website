@@ -55,7 +55,7 @@ function OfficeCard({office}) {
     {gstin && <p className="mt-3 text-xs text-slate-500">GSTIN: {gstin}</p>}
     {head && <HeadOfficeLinks/>}
     <a href={directionsHref(address)} target="_blank" rel="noopener noreferrer"
-      aria-label={`Get directions to the ${head ? 'Bhiwadi head office' : city + ' branch office'} (opens Google Maps in a new tab)`}
+      aria-label={`Get directions to the ${head ? 'Bhiwadi head office' : city + ' address'} (opens Google Maps in a new tab)`}
       className="mt-auto self-start pt-5 text-sm font-bold text-brand-maroon hover:underline">
       Get directions <span aria-hidden="true">→</span>
     </a>
@@ -87,15 +87,15 @@ function MapPanel() {
       <a href="https://openmaptiles.org/" target="_blank" rel="noopener noreferrer">© OpenMapTiles</a>
       <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap</a>
     </div>
-    <p className="text-center text-xs text-slate-copy">Markers show approximate city locations. Use Get directions for the full office address.</p>
+    <p className="text-center text-xs text-slate-copy">Markers show approximate city locations. Use Get directions for the listed address.</p>
   </div>
 }
 
 export default function Contact() {
   return <section id="locations" className="bg-canvas" aria-labelledby="contact-title">
     <div className="container-responsive py-12 sm:py-16">
-      <h2 className="text-center text-[clamp(1.75rem,3vw,2.5rem)] font-extrabold leading-tight text-ink" id="contact-title">Our Offices</h2>
-      <p className="body-copy mx-auto mt-3 max-w-2xl text-center">Head office in Bhiwadi with branches in Gurugram, Pune and Delhi – supplying factories, warehouses and commercial projects across India.</p>
+      <h2 className="text-center text-[clamp(1.75rem,3vw,2.5rem)] font-extrabold leading-tight text-ink" id="contact-title">Contact locations</h2>
+      <p className="body-copy mx-auto mt-3 max-w-2xl text-center">Head office in Bhiwadi with addresses in Pune and Delhi. We supply to Gurugram – supplying factories, warehouses and commercial projects across India.</p>
       <div id="contact" className="mt-8 grid gap-5 sm:auto-rows-fr sm:grid-cols-2 lg:grid-cols-4">
         {offices.map(office => <OfficeCard key={office.city} office={office}/>)}
       </div>

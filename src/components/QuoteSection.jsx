@@ -5,9 +5,9 @@ import QuoteForm from '@/components/QuoteForm'
 import {getService} from '@/lib/services'
 
 const trustPoints=[
- `Authorised dealer of ${config.partnerBrandMinimum}+ brands`,
+ `Compare ${config.partnerBrandMinimum}+ brands`,
  'GST invoice on every order',
- 'Supplying projects since 1999',
+ 'Project supply across India',
 ]
 const phoneLabels=['Sales','Customer support','Projects']
 
@@ -48,7 +48,7 @@ function HomeQuote({id}){
  </section>
 }
 
-export default function QuoteSection({id='quote',homepage=false,defaultService='',heading='Ready to discuss your next project?',description='Send the material category, quantity and project location. Our team will review your requirements.'}){
+export default function QuoteSection({city='',id='quote',homepage=false,defaultService='',heading='Ready to discuss your next project?',description='Send the material category, quantity and project location. Our team will review your requirements.'}){
  if(homepage) return <HomeQuote id={id}/>
  const category=defaultService==='flooring'?'industrial-flooring':defaultService
- return <section id={id} aria-labelledby={`${id}-title`} className="brand-pattern relative section-pad bg-[#22254E]"><div className="absolute inset-0 bg-[#22254E]/95" aria-hidden="true"/><div className="container-responsive relative grid items-start gap-10 lg:grid-cols-[.85fr_1.15fr] lg:gap-16"><div className="text-white"><p className="type-overline text-[#F9DB69]">Your next step</p><h2 id={`${id}-title`} className="type-h2 mt-3 font-extrabold">{heading}</h2><p className="mt-5 text-base leading-8 text-[#E5E7F1]">{description}</p><div className="mt-7 flex flex-wrap gap-3"><WhatsAppButton service={defaultService==='flooring'?'Industrial Flooring':getService(category)?.title || 'Building Materials'}/><a className="btn-dark" href={`tel:${config.contacts.phones[0].number.replace(/\s/g,'')}`}><Phone size={18}/>Call sales</a></div><p className="mt-8 text-sm leading-7 text-[#E5E7F1]">Product availability, pricing and delivery timings are confirmed in the quotation.</p><ul className="mt-4 space-y-1 text-sm text-[#E5E7F1]">{config.contacts.phones.map(p=><li key={p.number}><a href={`tel:${p.number.replace(/\s/g,'')}`} className="tabular-nums underline underline-offset-2 hover:text-white">{p.number}</a> · {p.label}</li>)}</ul></div><QuoteForm defaultService={category}/></div></section>}
+ return <section id={id} aria-labelledby={`${id}-title`} className="brand-pattern relative section-pad bg-[#22254E]"><div className="absolute inset-0 bg-[#22254E]/95" aria-hidden="true"/><div className="container-responsive relative grid items-start gap-10 lg:grid-cols-[.85fr_1.15fr] lg:gap-16"><div className="text-white"><p className="type-overline text-[#F9DB69]">Your next step</p><h2 id={`${id}-title`} className="type-h2 mt-3 font-extrabold">{heading}</h2><p className="mt-5 text-base leading-8 text-[#E5E7F1]">{description}</p><div className="mt-7 flex flex-wrap gap-3"><WhatsAppButton service={defaultService==='flooring'?'Industrial Flooring':getService(category)?.title || 'Building Materials'}/><a className="btn-dark" href={`tel:${config.contacts.phones[0].number.replace(/\s/g,'')}`}><Phone size={18}/>Call sales</a></div><p className="mt-8 text-sm leading-7 text-[#E5E7F1]">Product availability, pricing and delivery timings are confirmed in the quotation.</p><ul className="mt-4 space-y-1 text-sm text-[#E5E7F1]">{config.contacts.phones.map(p=><li key={p.number}><a href={`tel:${p.number.replace(/\s/g,'')}`} className="tabular-nums underline underline-offset-2 hover:text-white">{p.number}</a> · {p.label}</li>)}</ul></div><QuoteForm defaultService={category} city={city}/></div></section>}

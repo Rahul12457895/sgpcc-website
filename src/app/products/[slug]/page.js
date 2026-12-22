@@ -1,6 +1,8 @@
 import {supplyDescription, productOffer} from '@/content/supply-seo'
+import BulkSupply from '@/components/BulkSupply'
 import Link from 'next/link'
 import {notFound} from 'next/navigation'
+import ProductGuide from '@/components/ProductGuide'
 import BrandGrid from '@/components/BrandGrid'
 import Hero, {CTAStrip} from '@/components/catalogue/Hero'
 import {Cards} from '@/components/catalogue/Experience'
@@ -23,13 +25,13 @@ async function getProduct(params) {
 export async function generateMetadata({params}) {
   const product = await getProduct(params)
   const {name, image, href} = product
-  const title = `${name} – Buy at Dealer Price, Pan-India Delivery | SGPCC`
-  const description = supplyDescription(`Get a quote for ${name} from SGPCC, an authorised dealer and distributor.`)
+  const title = (product.seoName || name)+' Bulk Supplier in India | SGPCC'
+  const description = product.metaDescription || supplyDescription(`Request a bulk quote for ${name} from SGPCC.`)
   const url = config.siteUrl + href
   const photo = new URL(image, config.siteUrl).href
   return {
     title:{absolute:title}, description, keywords:product.keywords, alternates:{canonical:url},
-    openGraph:{type:'website', title, description, url, images:[{url:photo, alt:name + ' – supplied by SGPCC'}]},
+    openGraph:{type:'website', title, description, url, images:[{url:photo, alt:product.categoryImage ? product.service.title : name + ' – supplied by SGPCC'}]},
     twitter:{card:'summary_large_image', title, description, images:[photo]},
   }
 }
@@ -45,15 +47,17 @@ export default async function ProductPage({params}) {
       ...(product.keywords && {keywords:product.keywords}),
       ...(product.packs && {additionalProperty:{'@type':'PropertyValue', name:'Pack sizes', value:product.packs}}),
       manufacturer:{'@type':'Organization', name:partner.name, url:partner.url},
-      image:product.images.length>1 ? product.images.map(src=>new URL(src, config.siteUrl).href) : new URL(image, config.siteUrl).href,
+      image:product.categoryImage ? undefined : product.images.length>1 ? product.images.map(src=>new URL(src, config.siteUrl).href) : new URL(image, config.siteUrl).href,
   }
-  const related = catalogue.filter(p => p.brand === product.brand && p.slug !== slug)
-    .sort((a,b) => Number(b.group === group) - Number(a.group === group)).slice(0,3).map(displayItem)
+  const related = catalogue.filter(p => p.slug !== slug && (p.category === product.category || p.brand===product.brand))
+    .sort((a,b) => Number(b.brand === product.brand) - Number(a.brand === product.brand) || Number(b.group === group) - Number(a.group === group)).slice(0,3).map(displayItem)
 
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema).replace(/</g,'\\u003c')}}/>
     <Hero service={service} brand={partner} product={product} items={[displayItem(product)]}/>
+    <BulkSupply product={product.quoteName} category={product.category}/>
     <div id="product-range" className="container-responsive space-y-12 py-12 text-ink sm:py-16">
+      <ProductGuide product={product}/>
       <nav aria-label="Product range" className="flex flex-wrap gap-x-8 gap-y-4 rounded-2xl border border-brand-border bg-white p-6">
           <Link className="font-bold text-brand-maroon hover:underline" href={partner.href}>All {partner.name} products →</Link>
           <Link className="font-bold text-brand-maroon hover:underline" href={service.href}>{service.title} →</Link>

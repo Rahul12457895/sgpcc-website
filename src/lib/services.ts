@@ -15,7 +15,7 @@ function category(section:number, slug:string, title:string, shortDescription:st
     slug, title, category:slug, section:categoryGroups[section], shortDescription, icon,
     href:'/categories/'+slug, image, imageAlt:title+' – SGPCC supply',
     hue:['#444791','#A1282F','#20766D'][section],
-    seoTitle:title+' Supplier & Dealer in India | SGPCC',
+    seoTitle:title+' Bulk Supplier in India | SGPCC',
     seoDescription:supplyDescription(title+' from SGPCC. '+shortDescription),
   }
 }
@@ -24,10 +24,10 @@ export const services: Service[] = [
   category(0,'cement','Cement','Compare OPC, PPC, PSC and white cement for structural work, masonry and finishes.','/products/ultratech/ultratech-opc-53.jpg','Blocks'),
   category(0,'ready-mix-concrete','Ready Mix Concrete (RMC)','Choose ready-mix concrete for slabs, foundations and specialist pours. Plant coverage depends on site location.','/images/categories/ultratech-rmc.png','Truck'),
   category(0,'tmt-steel','TMT Steel Bars','Order reinforcement bars by grade and diameter, along with binding wire and steel mesh.','/images/categories/jsw-rebars.webp','Layers3'),
-  category(0,'steel-fibre','Steel Fibre & Rebar Couplers','Explore steel fibre reinforcement and prefabricated links for industrial slabs and concrete structures.','/products/bekaert/bekaert-dramix-precast.jpg','Layers3'),
-  {...category(0,'shuttering-plywood','Shuttering Plywood','Ask for film-faced shuttering plywood in standard sizes for concrete formwork.','/images/categories/shuttering-plywood.webp','PanelsTopLeft'),
-    plywoodOptions:[{name:'Beyond Pro',weightKg:30},{name:'Beyond Pro Max',weightKg:34}]},
-  category(0,'pinewood','Imported Pinewood (New Zealand)','Specify the section, length and quantity of imported pinewood required for your site.','/images/categories/pinewood.webp','PanelsTopLeft'),
+  category(0,'steel-fibre','Steel Fibre','Steel fibre reinforcement for industrial slabs, precast elements, tunnels and shotcrete applications.','/products/bekaert/steel-fibres-500x500.webp','Layers3'),
+  {...category(0,'shuttering-plywood','Shuttering Plywood','Film-faced shuttering plywood supplied in standard sizes for concrete formwork.','/products/sgpcc-group-plywood/beyond-film-faced-shuttering-plywood-1.webp','PanelsTopLeft'),
+},
+  category(0,'pinewood','Imported Pinewood (New Zealand)','Imported New Zealand pinewood supplied in the sections, lengths and quantities required for your site.','/products/sgpcc-group-plywood/pinewood-batten-sgpcc-main.webp','PanelsTopLeft'),
   category(1,'waterproofing','Waterproofing','Protect foundations, roofs and wet areas with membranes, coatings, crystalline systems and underlay sheets.','/products/stp-limited/stp-waterproofing-membranes.jpg','FlaskConical'),
   category(1,'admixtures-curing','Concrete Admixtures, Curing & Shuttering Oil','Control workability, setting time and moisture retention with admixtures, curing compounds and release agents.','/products/mc-bauchemie/mc-admixtures.jpg','FlaskConical'),
   category(1,'industrial-flooring','Industrial Flooring','Specify epoxy, PU, floor hardeners, screeds and protective systems for factories, warehouses and car parks.','/images/categories/bekaert-floor.jpg','Grid2X2'),

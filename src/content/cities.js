@@ -192,7 +192,7 @@ const hubs = [
   },
 ]
 
-const offices = [{city:'Bhiwadi',lat:config.contacts.lat,lng:config.contacts.lng}, ...config.contacts.offices]
+const offices = [{city:'Bhiwadi',lat:config.contacts.lat,lng:config.contacts.lng}, ...config.contacts.offices.filter(o=>!o.city.startsWith("Gurugram"))]
 function nearestOffice([lat,lng]) {
   const rad = Math.PI / 180
   return offices.map(office => {

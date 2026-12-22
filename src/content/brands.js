@@ -2,7 +2,7 @@ import config from './site.config'
 
 // Keep the homepage display order and use the configured logos and official URLs.
 const catalogue = [
-  { order: 1, slug: 'ultratech', color: '#F4C400', colorDark: '#1B1B1B', name: 'UltraTech Cement', category: 'cement', note: 'Authorised non-trade dealer – availability and RMC plant serviceability confirmed per project.' },
+  { order: 1, slug: 'ultratech', color: '#F4C400', colorDark: '#1B1B1B', name: 'UltraTech Cement', category: 'cement', note: 'Confirm the sales territory and RMC plant coverage for your project PIN code.' },
   { order: 2, slug: 'sika', color: '#E30613', colorDark: '#7A0A10', accent: '#FFC800', name: 'Sika', category: 'chemicals' },
   { order: 3, slug: 'fosroc', color: '#E2231A', colorDark: '#671410', name: 'Fosroc', category: 'chemicals' },
   { order: 4, slug: 'pidilite', color: '#0054A6', colorDark: '#032B57', name: 'Pidilite', category: 'chemicals' },

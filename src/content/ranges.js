@@ -495,7 +495,7 @@ const ranges = [
   {brand:'sgpcc-group-plywood', products:[
     {
       slug:"shuttering-plywood", name:"Beyond Film Faced Shuttering Plywood", group:"Formwork",
-      description:"Our own red film-faced shuttering plywood, marketed by SGPCC Group since 1999. All glue line, 100% waterproof bonding and IS 4990 marked, for clean concrete finishes and repeated pours. Supplied pan-India in 8x4 ft sheets.",
+      description:"Beyond film-faced shuttering plywood is used to form concrete slabs, walls and beams. Send the sheet schedule for a project quote.",
       uses:["RCC slab & beam formwork", "Column & wall shutters", "Repeated concrete pours"],
       sizes:["12 mm", "18 mm"],
       source:"https://www.sgpcc.in/",
@@ -506,7 +506,7 @@ const ranges = [
     },
     {
       slug:"pinewood", name:"Imported Pinewood Battens & Runners (all sizes)", group:"Site timber",
-      description:"Seasoned New Zealand imported pinewood in all section sizes and lengths, cut to your site list. Bulk stock is kept at our warehouse and loaded straight onto trucks for delivery anywhere in India.",
+      description:"Imported pinewood battens and runners for site work. Share your cutting list so the team can check available sections and lengths.",
       uses:["Shuttering runners & formwork framing", "Props support & scaffolding", "Site carpentry & packaging"],
       source:"https://www.sgpcc.in/",
       images:[

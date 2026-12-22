@@ -32,8 +32,8 @@ export default function Dealerships({brands}){
  <div className="container-responsive">
 
   <p className="type-overline text-brand-maroon">Manufacturers &amp; product brands</p>
-  <h2 className="mt-3 max-w-3xl text-[clamp(2rem,4vw,3.25rem)] font-extrabold leading-[1.08] tracking-[-0.03em] text-ink">Authorised Dealers &amp; Distributors</h2>
-  <p className="mt-4 max-w-2xl text-base leading-7 text-[#46546C] sm:text-lg">{brands.length} leading manufacturers, one supplier. Every brand below is supplied under an authorised dealership or distributorship.</p>
+  <h2 className="mt-3 max-w-3xl text-[clamp(2rem,4vw,3.25rem)] font-extrabold leading-[1.08] tracking-[-0.03em] text-ink">Building material brands</h2>
+  <p className="mt-4 max-w-2xl text-base leading-7 text-[#46546C] sm:text-lg">{brands.length} leading manufacturers, one supplier. Choose a brand to explore its products and request a project quote.</p>
 
   <BrandWall brands={brands}/>
 

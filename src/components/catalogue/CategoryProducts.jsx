@@ -3,6 +3,7 @@
 import {whatsappHref} from '@/content/site.config'
 import Link from 'next/link'
 import {useState} from 'react'
+import MoreProductLinks from '@/components/MoreProductLinks'
 import BrandLogo from '@/components/BrandLogo'
 import {Cards} from './Experience'
 import BrandTiles from './BrandTiles'
@@ -50,6 +51,7 @@ export default function CategoryProducts({items, enquiries}) {
     <section aria-labelledby="catalogue-title" className="mt-12">
       <h2 id="catalogue-title" className="text-3xl font-extrabold text-ink sm:text-4xl">Products in this category</h2>
       <BrandGroups groups={Object.values(Object.groupBy(expanded ? visible : visible.slice(0,12),item=>item.brand))}/>
+      {!expanded&&<MoreProductLinks items={visible}/>}
       {!expanded && visible.length>12 && <button type="button" onClick={()=>setExpanded(true)}
         className="mx-auto mt-8 block cursor-pointer rounded-xl bg-ink px-6 py-3 font-bold text-white">Show all {visible.length}</button>}
       <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
