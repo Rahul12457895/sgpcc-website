@@ -9,7 +9,7 @@ import {serviceAreas} from '@/content/service-areas'
 import {buildingMaterials as services} from '@/lib/services'
 
 const {company, contacts} = config
-const flooringUrl = process.env.NEXT_PUBLIC_FLOORING_URL?.trim()
+const flooringUrl = process.env.NEXT_PUBLIC_FLOORING_URL?.trim() || config.flooringUrl
 const companyLinks = [
   ['Home', '/'],
   ['Brands', '/#partners'],

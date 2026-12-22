@@ -10,7 +10,7 @@ import CategoryPhoto from './CategoryPhoto'
 import {SearchButton,SearchOverlay} from './ProductSearch'
 import {buildingMaterials as services,categoryGroups} from '@/lib/services'
 
-const flooringUrl=process.env.NEXT_PUBLIC_FLOORING_URL?.trim()
+const flooringUrl=process.env.NEXT_PUBLIC_FLOORING_URL?.trim() || config.flooringUrl
 
 function FlooringLink({mobile=false}){
  const style=mobile?'mobile-link w-full gap-1':'nav-link whitespace-nowrap gap-1'

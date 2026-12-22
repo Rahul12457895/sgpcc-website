@@ -4,6 +4,7 @@ export { FLOORING_PATH } from './services'
 
 const config = {
   siteUrl: 'https://www.sgpcc.in',
+  flooringUrl: 'https://sgpccflooring.in/',
   company: {
     name: 'Shree Ganesh Plywood & Construction Chemicals',
     shortName: 'SGPCC',
