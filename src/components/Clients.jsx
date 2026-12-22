@@ -27,7 +27,6 @@ const clients=[
  ['nitigya-buildcon','Nitigya Buildcon'],
  ['rr-infra-projects','RR Infra Projects'],
  ['sticon-construction','Sticon Construction'],
- ['parsons-nutritionals','Parsons Nutritionals'],
  ['royal-construction','Royal Construction'],
  ['sky-dream-project','Sky Dream Project'],
  ['sns-infra','SNS Infra'],
